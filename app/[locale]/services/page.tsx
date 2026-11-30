@@ -40,7 +40,10 @@ export default async function ServicesPage() {
               rest: tPaths('join.titleTwo'),
             },
             description: tPaths('join.description'),
-            button: { label: tPaths('join.button'), href: '/opportunities' },
+            button: {
+              label: tPaths('join.button'),
+              href: '/job-opportunities',
+            },
           },
           {
             title: {

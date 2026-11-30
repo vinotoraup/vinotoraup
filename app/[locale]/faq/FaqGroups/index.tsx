@@ -76,8 +76,8 @@ export default async function FaqGroups() {
                       answer={t.rich(`${group.key}.questions.${key}.answer`, {
                         link: (chunks) => (
                           <Link
-                            href="/opportunities"
-                            className="inline text-prime underline underline-offset-2"
+                            href="/job-opportunities"
+                            className="inline text-prime underline underline-offset-4"
                           >
                             {chunks}
                           </Link>

@@ -10,6 +10,7 @@ import {
   RevealWords,
 } from '@/components/Motion';
 import { wordsDuration } from '@/components/Motion/timing';
+import { roleAnchors, type RoleKey } from '@/data/jobRoles';
 import JobRole from './JobRole';
 
 // Current Openings: the usual head, then the openings as an accordion
@@ -20,12 +21,12 @@ import JobRole from './JobRole';
 const TITLE_DELAY = 100;
 const COPY_GAP = 200;
 
-const roles = [
-  { key: 'customerRelations' },
-  { key: 'salesRepresentative' },
-  { key: 'administrativeAssistant' },
-  { key: 'teamLeader' },
-];
+// Order of the openings; anchors in data/jobRoles.
+
+const roles = (Object.keys(roleAnchors) as RoleKey[]).map((key) => ({
+  key,
+  anchor: roleAnchors[key],
+}));
 
 export default async function OpportunitiesOpenings() {
   const t = await getTranslations('OpportunitiesOpenings');
@@ -62,9 +63,10 @@ export default async function OpportunitiesOpenings() {
 
         <RevealItem delay={copyDelay}>
           <Accordion>
-            {roles.map(({ key }, index) => (
+            {roles.map(({ key, anchor }, index) => (
               <JobRole
                 key={key}
+                anchor={anchor}
                 number={String(index + 1).padStart(2, '0')}
                 area={t(`roles.${key}.area`)}
                 title={t(`roles.${key}.title`)}

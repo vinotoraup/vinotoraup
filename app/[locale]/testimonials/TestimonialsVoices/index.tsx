@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { getTranslations } from 'next-intl/server';
 import Title from '@/components/Title';
 import Description from '@/components/Description';
@@ -23,16 +24,6 @@ const CARD_DELAY = 100;
 const CARD_STAGGER = 100;
 
 const voices = ['amelia', 'daniel', 'sophie', 'oliver'];
-
-/** "Amelia Foster" → "AF". */
-function initials(name: string) {
-  return name
-    .split(' ')
-    .filter(Boolean)
-    .map((part) => part[0])
-    .join('')
-    .toUpperCase();
-}
 
 export default async function TestimonialsVoices() {
   const t = await getTranslations('TestimonialsVoices');
@@ -96,15 +87,16 @@ export default async function TestimonialsVoices() {
                   {t(`voices.${key}.quote`)}
                 </Description>
 
-                {/* Avatar: 48 px Tertialy circle with the initials (Body/
-                    Medium), beside the name and role, 16 px apart. */}
+                {/* Avatar: 48 px round photo (192 px source), beside the name
+                    and role, 16 px apart. */}
                 <div className="flex items-center gap-4">
-                  <span
-                    aria-hidden
-                    className="flex size-12 shrink-0 items-center justify-center rounded-3xl bg-tertiary text-base leading-6 font-medium text-prime"
-                  >
-                    {initials(t(`voices.${key}.name`))}
-                  </span>
+                  <Image
+                    src={`/images/testimonials/${key}.png`}
+                    alt=""
+                    width={48}
+                    height={48}
+                    className="size-12 shrink-0 rounded-full bg-tertiary object-cover"
+                  />
                   <div>
                     <p className="text-base leading-6 font-medium text-prime">
                       {t(`voices.${key}.name`)}

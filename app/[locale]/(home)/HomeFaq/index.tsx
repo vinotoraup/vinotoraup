@@ -66,8 +66,8 @@ export default async function HomeFaq() {
                     // Not drawn in the mockup; underlined so it reads as a link.
                     link: (chunks) => (
                       <Link
-                        href="/opportunities"
-                        className="inline text-prime underline underline-offset-2"
+                        href="/job-opportunities"
+                        className="inline text-prime underline underline-offset-4"
                       >
                         {chunks}
                       </Link>

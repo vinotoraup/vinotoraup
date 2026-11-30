@@ -17,7 +17,7 @@ const pageLink = (href: string) =>
 
 // Rich tags available in section text.
 const tags = {
-  opportunities: pageLink('/opportunities'),
+  opportunities: pageLink('/job-opportunities'),
   workWithUs: pageLink('/work-with-us'),
   quote: pageLink('/request-a-quote'),
   privacy: pageLink('/privacy-notice'),

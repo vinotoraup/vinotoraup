@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { getPageMetadata } from '@/i18n/metadata';
 import PageHero from '@/components/PageHero';
-import OpportunitiesOpenings from '@/app/[locale]/opportunities/OpportunitiesOpenings';
-import OpportunitiesFit from '@/app/[locale]/opportunities/OpportunitiesFit';
-import OpportunitiesApply from '@/app/[locale]/opportunities/OpportunitiesApply';
+import OpportunitiesOpenings from '@/app/[locale]/job-opportunities/OpportunitiesOpenings';
+import OpportunitiesFit from '@/app/[locale]/job-opportunities/OpportunitiesFit';
+import OpportunitiesApply from '@/app/[locale]/job-opportunities/OpportunitiesApply';
 import PageCta from '@/components/PageCta';
 
 export function generateMetadata(): Promise<Metadata> {

@@ -12,6 +12,8 @@ import { cn } from 'cn';
 type AccordionContextValue = {
   openId: string | null;
   toggle: (id: string) => void;
+  /** Opens the row (no-op if it already is). */
+  show: (id: string) => void;
 };
 
 const AccordionContext = createContext<AccordionContextValue | null>(null);
@@ -28,8 +30,15 @@ export function useAccordionItem() {
   const open = context ? context.openId === id : ownOpen;
   const toggle = () =>
     context ? context.toggle(id) : setOwnOpen((value) => !value);
+  const show = () => (context ? context.show(id) : setOwnOpen(true));
 
-  return { open, toggle, buttonId: `${id}-button`, panelId: `${id}-panel` };
+  return {
+    open,
+    toggle,
+    show,
+    buttonId: `${id}-button`,
+    panelId: `${id}-panel`,
+  };
 }
 
 /**
@@ -209,6 +218,7 @@ export default function Accordion({ children, className }: AccordionProps) {
       value={{
         openId,
         toggle: (id) => setOpenId((current) => (current === id ? null : id)),
+        show: (id) => setOpenId(id),
       }}
     >
       <div className={cn('space-y-2', className)}>{children}</div>

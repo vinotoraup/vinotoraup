@@ -104,7 +104,7 @@ export default async function WorkWithUsJoin() {
             // Right on desktop, left on tablet and phone.
             className="flex lg:justify-end"
           >
-            <Button size="cta" render={<Link href="/opportunities" />}>
+            <Button size="cta" render={<Link href="/job-opportunities" />}>
               {t('button')}
               <ArrowRight16 color="currentColor" />
             </Button>

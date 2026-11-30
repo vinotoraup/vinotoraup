@@ -215,7 +215,7 @@ export default function ApplyForm({
                 <Link
                   href="/privacy-notice"
                   target="_blank"
-                  className="inline underline underline-offset-2"
+                  className="inline underline underline-offset-4"
                 >
                   {chunks}
                 </Link>

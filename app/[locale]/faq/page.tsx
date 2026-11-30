@@ -30,7 +30,7 @@ export default async function FaqPage() {
       <PageCta
         title={{ highlight: tJoin('titleOne'), rest: tJoin('titleTwo') }}
         description={tJoin('description')}
-        button={{ label: tJoin('button'), href: '/opportunities' }}
+        button={{ label: tJoin('button'), href: '/job-opportunities' }}
         secondaryButton={{ label: tJoin('secondaryButton') }}
         columns="lg:grid-cols-[664fr_520fr]"
         tone="light"

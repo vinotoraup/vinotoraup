@@ -117,17 +117,25 @@ export default function Header() {
 
     update();
     observer.observe(header);
+    // Moving up when the page scrolls changes where it ends but not its
+    // size, so re-measure once that 150 ms move is over.
+    const moved = window.setTimeout(update, 160);
 
-    return () => observer.disconnect();
-  }, []);
+    return () => {
+      observer.disconnect();
+      window.clearTimeout(moved);
+    };
+  }, [scrolled]);
 
   return (
     <header
       ref={headerRef}
       className={cn(
-        // Fixed on every page; PageHero is laid out for it.
-        'fixed inset-x-0 top-6 z-50 py-2 transition-colors duration-150',
-        scrolled && 'bg-background/80'
+        // Fixed on every page; PageHero is laid out for it. 24 px from the
+        // top at rest, at the very top (with a Background 80% fill) once the
+        // page scrolls.
+        'fixed inset-x-0 z-50 py-2 transition-[top,background-color] duration-150',
+        scrolled ? 'top-0 bg-background/80' : 'top-6'
       )}
     >
       <div className="container md:max-lg:px-6.25">
@@ -148,28 +156,51 @@ export default function Header() {
               ref={menuRef}
               id="header-menu"
               className={cn(
-                'max-lg:fixed max-lg:inset-x-0 max-lg:top-24.5 max-lg:bottom-0 max-lg:z-2 max-lg:bg-background max-lg:w-55 flex gap-10 lg:items-center lg:gap-6 bg-background/80 lg:rounded-2xl lg:p-2 lg:pl-5 max-lg:flex-col max-lg:w-full max-lg:px-3.25 max-lg:pt-8',
+                'max-lg:fixed max-lg:inset-x-0 max-lg:bottom-0 max-lg:z-2 max-lg:bg-background max-lg:w-55 flex gap-10 lg:items-center lg:gap-6 bg-background/80 lg:rounded-2xl lg:p-2 lg:pl-5 max-lg:flex-col max-lg:w-full max-lg:px-3.25 max-lg:pt-8',
+                // Opens right under the bar: 98 px from the top at rest,
+                // 74 once the header has moved to the top.
+                scrolled ? 'max-lg:top-18.5' : 'max-lg:top-24.5',
                 !open && 'max-lg:hidden'
               )}
             >
-              <NavigationMenu className="flex-none">
-                <NavigationMenuList className="gap-x-6 gap-y-10 lg:gap-y-4 max-lg:flex-col max-lg:items-start">
+              {/* Burger menu (below desktop): full-width rows 4 px apart,
+                  each 14 px top and bottom with a Prime 15% bottom rule;
+                  Mobile/H3 label (24/28, −0.2) on the left, 20 px arrow on
+                  the right. */}
+              <NavigationMenu className="flex-none max-lg:w-full max-lg:max-w-none">
+                <NavigationMenuList className="gap-x-6 gap-y-1 lg:gap-y-4 max-lg:w-full max-lg:flex-col max-lg:items-stretch">
                   {menu.map((item, index) => (
                     <NavigationMenuItem key={item.id} {...stagger(index)}>
                       <NavigationMenuLink
                         active={pathname === item.href}
-                        className="gap-1.5 py-2 text-base leading-4 font-normal tracking-[-0.3px] text-prime transition-all duration-150 hover:text-secondary"
+                        className="gap-1.5 py-2 text-base leading-4 font-normal tracking-[-0.3px] text-prime transition-all duration-150 hover:text-secondary max-lg:justify-between max-lg:border-b max-lg:border-prime/15 max-lg:py-3.5 max-lg:text-2xl max-lg:leading-7 max-lg:tracking-[-0.2px]"
                         render={<Link href={item.href} />}
                       >
-                        {/* Active page: 6 px Prime square before the label,
-                            6 px from it, vertically centred. */}
-                        {pathname === item.href ? (
-                          <span
-                            aria-hidden
-                            className="size-1.5 shrink-0 bg-prime"
+                        <span className="flex items-center gap-1.5">
+                          {/* Active page: 6 px Prime square before the
+                              label, 6 px from it, vertically centred. */}
+                          {pathname === item.href ? (
+                            <span
+                              aria-hidden
+                              className="size-1.5 shrink-0 bg-prime"
+                            />
+                          ) : null}
+                          {tMenu(item.id)}
+                        </span>
+
+                        <svg
+                          width="20"
+                          height="20"
+                          viewBox="0 0 20 20"
+                          fill="none"
+                          aria-hidden
+                          className="size-5 shrink-0 lg:hidden"
+                        >
+                          <path
+                            d="M18.1947 10.5009L11.8949 16.8668C11.7635 16.9996 11.5854 17.0741 11.3997 17.0741C11.2139 17.0741 11.0358 16.9996 10.9044 16.8668C10.7731 16.7341 10.6993 16.5541 10.6993 16.3664C10.6993 16.1787 10.7731 15.9987 10.9044 15.866L16.0099 10.7078H2.29995C2.11431 10.7078 1.93627 10.6332 1.80499 10.5006C1.67372 10.3679 1.59998 10.188 1.59998 10.0004C1.59998 9.81285 1.67372 9.63293 1.80499 9.50028C1.93627 9.36763 2.11431 9.29311 2.29995 9.29311H16.0099L10.9044 4.13492C10.7731 4.00219 10.6993 3.82218 10.6993 3.63448C10.6993 3.44678 10.7731 3.26677 10.9044 3.13404C11.0358 3.00132 11.2139 2.92676 11.3997 2.92676C11.5854 2.92676 11.7635 3.00132 11.8949 3.13404L18.1947 9.50001C18.2598 9.5657 18.3114 9.64371 18.3466 9.72958C18.3818 9.81544 18.4 9.90749 18.4 10.0004C18.4 10.0934 18.3818 10.1854 18.3466 10.2713C18.3114 10.3572 18.2598 10.4352 18.1947 10.5009Z"
+                            fill="currentColor"
                           />
-                        ) : null}
-                        {tMenu(item.id)}
+                        </svg>
                       </NavigationMenuLink>
                     </NavigationMenuItem>
                   ))}
@@ -179,8 +210,10 @@ export default function Header() {
               <Button
                 nativeButton={false}
                 style={stagger(menu.length).style}
+                // Desktop: outlined, 42 px. Burger menu: filled Prime, 52 px,
+                // full width, text and arrow at the ends.
                 className={cn(
-                  'h-10.5 px-4 text-base leading-4 font-medium text-prime md:min-w-0 max-md:w-auto',
+                  'h-10.5 px-4 text-base leading-4 font-medium text-prime md:min-w-0 max-lg:h-13 max-lg:w-full max-lg:justify-between max-lg:border-prime max-lg:bg-prime max-lg:text-background max-lg:hover:bg-prime-hover',
                   stagger(menu.length).className
                 )}
                 variant="secondary"

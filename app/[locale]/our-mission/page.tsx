@@ -26,7 +26,7 @@ export default async function OurMissionPage() {
           </>
         }
         description={t('description')}
-        button={{ label: t('button'), href: '/opportunities' }}
+        button={{ label: t('button'), href: '/job-opportunities' }}
       />
       <OurMissionValues />
       <OurMissionCareer />

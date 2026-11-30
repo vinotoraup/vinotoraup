@@ -29,7 +29,7 @@ export default async function WorkWithUsPage() {
           </>
         }
         description={t('description')}
-        button={{ label: t('button'), href: '/opportunities' }}
+        button={{ label: t('button'), href: '/job-opportunities' }}
       />
       <WorkWithUsCulture />
       <WorkWithUsDevelopment />
@@ -44,7 +44,10 @@ export default async function WorkWithUsPage() {
               rest: tPaths('join.titleTwo'),
             },
             description: tPaths('join.description'),
-            button: { label: tPaths('join.button'), href: '/opportunities' },
+            button: {
+              label: tPaths('join.button'),
+              href: '/job-opportunities',
+            },
           },
           {
             title: {

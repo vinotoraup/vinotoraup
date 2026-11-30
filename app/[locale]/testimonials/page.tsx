@@ -34,7 +34,7 @@ export default async function TestimonialsPage() {
       <PageCta
         title={{ highlight: tJoin('titleOne'), rest: tJoin('titleTwo') }}
         description={[tJoin('descriptionOne'), tJoin('descriptionTwo')]}
-        button={{ label: tJoin('button'), href: '/opportunities' }}
+        button={{ label: tJoin('button'), href: '/job-opportunities' }}
       />
     </>
   );

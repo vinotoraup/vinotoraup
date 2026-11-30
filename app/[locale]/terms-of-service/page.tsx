@@ -56,7 +56,7 @@ export default async function TermsOfServicePage() {
               website: (chunks) => (
                 <a
                   href={websiteUrl}
-                  className="inline underline underline-offset-2"
+                  className="inline underline underline-offset-4"
                 >
                   {chunks}
                 </a>

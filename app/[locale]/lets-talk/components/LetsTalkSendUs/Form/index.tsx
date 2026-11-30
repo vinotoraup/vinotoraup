@@ -177,7 +177,7 @@ export default function LetsTalkSendUsForm() {
                 privacy: (chunks) => (
                   <Link
                     href="/privacy-notice"
-                    className="inline underline underline-offset-2"
+                    className="inline underline underline-offset-4"
                   >
                     {chunks}
                   </Link>

@@ -13,6 +13,7 @@ import {
   RevealWords,
 } from '@/components/Motion';
 import { wordsDuration } from '@/components/Motion/timing';
+import { roleAnchors, type RoleKey } from '@/data/jobRoles';
 
 // Careers at Vintora: head like Growth Opportunities, then "Featured
 // Roles:" cards.
@@ -26,7 +27,7 @@ const COPY_GAP = 200;
 const ROLE_DELAY = 100;
 const ROLE_STAGGER = 100;
 
-const roles = [
+const roles: RoleKey[] = [
   'customerRelations',
   'salesRepresentative',
   'administrativeAssistant',
@@ -98,8 +99,9 @@ export default async function HomeCareers() {
                   {t(`roles.${role}.description`)}
                 </Description>
 
+                {/* Opens this role on the openings page. */}
                 <Link
-                  href="/opportunities"
+                  href={`/job-opportunities#${roleAnchors[role]}`}
                   className="flex w-fit items-center gap-2 py-2 text-base leading-4 font-medium text-prime"
                 >
                   <span className="relative after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-left after:scale-x-0 after:bg-current after:transition-transform after:duration-250 group-hover/role:after:scale-x-100 group-active/role:after:scale-x-100 motion-reduce:after:transition-none">
@@ -118,7 +120,7 @@ export default async function HomeCareers() {
             // Right on desktop, left on tablet and phone.
             className="flex lg:justify-end"
           >
-            <Button size="cta" render={<Link href="/opportunities" />}>
+            <Button size="cta" render={<Link href="/job-opportunities" />}>
               {t('button')}
               <ArrowRight16 color="currentColor" />
             </Button>

@@ -1,6 +1,6 @@
 'use client';
 
-import { useRef, type ReactNode } from 'react';
+import { useEffect, useRef, type ReactNode } from 'react';
 import { useReducedMotion } from 'motion/react';
 import { cn } from 'cn';
 import { Button } from '@/components/ui/button';
@@ -16,6 +16,8 @@ import {
 } from '@/components/Accordion';
 
 type JobRoleProps = {
+  /** Anchor id: /job-opportunities#<anchor> opens this card and scrolls to it. */
+  anchor: string;
   number: string;
   area: string;
   title: string;
@@ -55,6 +57,7 @@ const copy =
  * Apply button and the toggle. Opening the row reveals more details.
  */
 export default function JobRole({
+  anchor,
   number,
   area,
   title,
@@ -63,17 +66,13 @@ export default function JobRole({
   lists,
   applyLabel,
 }: JobRoleProps) {
-  const { open, toggle, buttonId, panelId } = useAccordionItem();
+  const { open, toggle, show, buttonId, panelId } = useAccordionItem();
   const cardRef = useRef<HTMLDivElement>(null);
   const reduceMotion = useReducedMotion();
 
-  // Opening a card scrolls it into view once it has expanded, keeping it
-  // clear of the fixed header.
-  const onToggle = () => {
-    const opening = !open;
-    toggle();
-    if (!opening) return;
-
+  // Once expanded, bring the card into view below the fixed header (always
+  // when `force`, otherwise only if it sticks out of the viewport).
+  const scrollIntoViewSoon = (force = false) => {
     window.setTimeout(
       () => {
         const card = cardRef.current;
@@ -88,7 +87,7 @@ export default function JobRole({
         const rect = card.getBoundingClientRect();
         const offTop = rect.top < headerBottom;
         const offBottom = rect.bottom > window.innerHeight;
-        if (!offTop && !offBottom) return;
+        if (!force && !offTop && !offBottom) return;
 
         window.scrollTo({
           top: window.scrollY + rect.top - headerBottom - 16,
@@ -99,13 +98,30 @@ export default function JobRole({
     );
   };
 
+  const onToggle = () => {
+    const opening = !open;
+    toggle();
+    if (opening) scrollIntoViewSoon();
+  };
+
+  // Arriving at /job-opportunities#<anchor> (e.g. from a home page role card):
+  // open this card and scroll to it. Runs once, on arrival.
+  useEffect(() => {
+    if (window.location.hash !== `#${anchor}`) return;
+    show();
+    scrollIntoViewSoon(true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   return (
     // Always White. Padding 48 desktop, 36/32 tablet, 28/24 phone.
     // A flex column so that, on phones, the Apply button can sit under the
     // summary while closed and move to the very end once opened (order).
     <div
       ref={cardRef}
-      className="flex flex-col rounded-2xl border border-prime/15 bg-white px-6 py-7 md:px-8 md:py-9 lg:p-12"
+      id={anchor}
+      // Fallback offset for the browser's own jump to the anchor.
+      className="scroll-mt-[calc(var(--header-offset,106px)+16px)] flex flex-col rounded-2xl border border-prime/15 bg-white px-6 py-7 md:px-8 md:py-9 lg:p-12"
     >
       {/* Top row, 16 px apart: number and area tag on the left; Apply and
           the toggle on the right (two equal columns). On phones only the

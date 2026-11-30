@@ -10,7 +10,11 @@ export const menu: MenuItem[] = [
   { id: 'our-mission', href: '/our-mission', label: 'Our Mission' },
   { id: 'services', href: '/services', label: 'Services' },
   { id: 'testimonials', href: '/testimonials', label: 'Testimonials' },
-  { id: 'opportunities', href: '/opportunities', label: 'Job Opportunities' },
+  {
+    id: 'opportunities',
+    href: '/job-opportunities',
+    label: 'Job Opportunities',
+  },
   { id: 'faq', href: '/faq', label: 'FAQ' },
   { id: 'work-with-us', href: '/work-with-us', label: 'Work With Us' },
 ];
@@ -48,7 +52,7 @@ export const footerColumns: FooterColumn[] = [
   {
     id: 'careers',
     links: [
-      { id: 'jobOpportunities', href: '/opportunities' },
+      { id: 'jobOpportunities', href: '/job-opportunities' },
       { id: 'faq', href: '/faq' },
       { id: 'workWithUs', href: '/work-with-us' },
     ],
