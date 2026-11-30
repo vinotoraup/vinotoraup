@@ -46,7 +46,7 @@ export default async function ServicesBehind() {
             className="block size-20 md:size-24 lg:size-28.5"
           />
 
-          <div className="flex flex-col items-start gap-5 md:gap-6">
+          <div className="space-y-5 md:space-y-6">
             <RevealItem distance={0}>
               <SectionTop text={t('sectionTop')} hasSeparator={false} />
             </RevealItem>

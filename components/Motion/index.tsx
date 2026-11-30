@@ -91,8 +91,29 @@ const fadeUp: Variants = {
   }),
 };
 
-/** Rise in px: one value, or a separate one for phones and tablet-up. */
-type Distance = number | { mobile: number; tabletUp: number };
+/**
+ * Rise in px: one value, or a separate one for phones and tablet-up, with
+ * an optional tablet-only (768–1023) value that overrides tabletUp there.
+ */
+export type Distance =
+  number | { mobile: number; tabletUp: number; tablet?: number };
+
+/**
+ * Resolves a Distance for the current breakpoint. The first render can't
+ * know the breakpoint (it matches the server), so callers remount with
+ * `key` once it does, to start from the right offset.
+ */
+function useRise(distance: Distance) {
+  const isTabletUp = useIsTabletUp();
+  const isDesktop = useIsDesktop();
+  if (typeof distance === 'number') return { rise: distance, key: undefined };
+  const rise = !isTabletUp
+    ? distance.mobile
+    : !isDesktop && distance.tablet !== undefined
+      ? distance.tablet
+      : distance.tabletUp;
+  return { rise, key: `${isTabletUp}-${isDesktop}` };
+}
 
 type FadeProps = ComponentPropsWithoutRef<typeof m.div> & {
   /** Start delay, in ms. */
@@ -116,20 +137,12 @@ export function RevealItem({
   pulse = false,
   ...props
 }: FadeProps) {
-  const isTabletUp = useIsTabletUp();
-  const rise =
-    typeof distance === 'number'
-      ? distance
-      : isTabletUp
-        ? distance.tabletUp
-        : distance.mobile;
+  const { rise, key } = useRise(distance);
 
   return (
     <m.div
-      // The first render can't know the breakpoint (it matches the server),
-      // so a responsive rise remounts once it does, to start from the
-      // right offset.
-      key={typeof distance === 'number' ? undefined : String(isTabletUp)}
+      // A responsive rise remounts once the breakpoint is known.
+      key={key}
       variants={fadeUp}
       custom={{ delay, distance: rise, duration, from, pulse }}
       {...props}
@@ -310,6 +323,8 @@ type RevealWordsProps = {
   delay?: number;
   /** Gap between consecutive words, in ms. */
   stagger?: number;
+  /** How far each word rises, in px. */
+  distance?: Distance;
 };
 
 /**
@@ -320,11 +335,15 @@ export function RevealWords({
   parts,
   delay = 0,
   stagger: gap = WORD_STAGGER,
+  distance = DISTANCE,
 }: RevealWordsProps) {
   const words = splitWords(parts);
+  const { rise, key } = useRise(distance);
 
   return (
     <m.span
+      // A responsive rise remounts once the breakpoint is known.
+      key={key}
       data-word=""
       variants={{
         hidden: {},
@@ -342,7 +361,7 @@ export function RevealWords({
             data-word=""
             className={className}
             variants={{
-              hidden: { opacity: 0, y: DISTANCE },
+              hidden: { opacity: 0, y: rise },
               visible: {
                 opacity: 1,
                 y: 0,

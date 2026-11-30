@@ -1,7 +1,8 @@
-import { getLocale, getTranslations } from 'next-intl/server';
-import TermsHero from '@/app/[locale]/terms-of-service/components/TermsHero';
-import TermsContent from '@/app/[locale]/terms-of-service/components/TermsContent';
-import { getPrivacyPolicy } from '@/data/privacy-policy';
+import { getTranslations } from 'next-intl/server';
+import PageHero from '@/components/PageHero';
+import LegalLayout from '@/components/LegalLayout';
+import LegalIntro from '@/components/LegalLayout/LegalIntro';
+import LegalSections from '@/components/LegalLayout/LegalSections';
 import type { Metadata } from 'next';
 import { getPageMetadata } from '@/i18n/metadata';
 
@@ -9,32 +10,39 @@ export function generateMetadata(): Promise<Metadata> {
   return getPageMetadata('privacy-notice');
 }
 
-export default async function PrivacyNoticePage() {
-  const locale = await getLocale();
-  const t = await getTranslations('PrivacyHero');
+// Sections listed under "On this page" (ids match the content blocks).
+const TOC = [
+  'whoWeAre',
+  'scope',
+  'collect',
+  'use',
+  'legalGrounds',
+  'recruitment',
+  'sharing',
+  'retention',
+  'security',
+  'transfers',
+  'rights',
+  'cookies',
+  'thirdParty',
+  'children',
+  'changes',
+  'contact',
+];
 
-  const websiteUrl =
-    locale === 'es' ? 'https://vinotoraup.com/es' : 'https://vinotoraup.com';
+export default async function PrivacyNoticePage() {
+  const t = await getTranslations('PrivacyHero');
+  const tPage = await getTranslations('PrivacyPage');
+  const toc = TOC.map((id) => ({ id, label: tPage(`toc.${id}`) }));
 
   return (
     <>
-      <TermsHero
-        title={t('title')}
-        description={[
-          t.rich('descriptionIntro', {
-            website: (chunks) => (
-              <a
-                href={websiteUrl}
-                className="inline underline underline-offset-2"
-              >
-                {chunks}
-              </a>
-            ),
-          }),
-          ...(t.raw('description') as string[]),
-        ]}
-      />
-      <TermsContent sections={getPrivacyPolicy(locale)} />
+      {/* No button here. */}
+      <PageHero title={t('title')} description={t('description')} />
+      <LegalLayout toc={toc}>
+        <LegalIntro paragraphs={tPage.raw('intro') as string[]} />
+        <LegalSections namespace="PrivacyPage" toc={toc} />
+      </LegalLayout>
     </>
   );
 }

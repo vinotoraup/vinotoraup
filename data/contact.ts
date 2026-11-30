@@ -4,8 +4,10 @@ export const contact = {
   address: '[INSERT ADDRESS]',
 };
 
+// Anchor of the old Let's Talk form (that page goes in the final cleanup).
 export const contactFormId = 'start-the-conversation';
-export const contactFormHref = `/lets-talk#${contactFormId}`;
+// Contact links lead to the Request a Quote page itself (no #anchor).
+export const contactFormHref = '/request-a-quote';
 
 export const socials = [
   {
@@ -24,4 +26,3 @@ export const socials = [
     href: 'https://www.facebook.com',
   },
 ];
-

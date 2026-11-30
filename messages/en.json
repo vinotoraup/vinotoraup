@@ -36,7 +36,10 @@
     "terms-conditions": "Terms of Service",
     "privacy-policy": "Privacy Notice",
     "refund-policy": "Refund Policy",
-    "cookie-policy": "Cookie Notice"
+    "cookie-policy": "Cookie Notice",
+    "tag": "Legal",
+    "nav": "Legal pages",
+    "onThisPage": "On this page"
   },
   "Meta": {
     "home": {
@@ -98,6 +101,10 @@
     "work-with-us": {
       "title": "Work With Us | Vintora",
       "description": "Build a career at Vintora in customer experience, sales, and business operations."
+    },
+    "request-a-quote": {
+      "title": "Request a Quote | Vintora",
+      "description": "Tell us about your company’s needs and discuss customer experience and operational outsourcing with Vintora."
     }
   },
   "HomeHero": {
@@ -555,32 +562,21 @@
     "link": "Explore Coverage"
   },
   "TermsHero": {
-    "title": "Terms of Service",
-    "descriptionIntro": "These Terms of Service apply to the website at <website>vinotoraup.com</website> and to inquiries about the services presented there.",
-    "description": [
-      "By using the website or sending an inquiry, you agree to the terms that apply to those activities. If you become a client, the services will also be subject to the written agreement made between your business and Vinotoraup."
-    ]
+    "titleStart": "Terms of",
+    "titleHighlight": "Service",
+    "description": "These Terms of Service (“Terms”) govern access to and use of the Vintora website <website>vinotoraup.com</website>, including its informational content, recruitment features, contact forms, and business enquiry facilities."
   },
   "PrivacyHero": {
     "title": "Privacy Notice",
-    "descriptionIntro": "This Privacy Notice explains how Vinotoraup collects and uses personal data when you visit <website>vinotoraup.com</website>, send an inquiry, or communicate with us about our services.",
-    "description": [
-      "The privacy rules that apply to you may depend on your location and how your information is processed."
-    ]
+    "description": "This Privacy Notice explains how Vintora collects, uses, stores, shares, and protects personal data when individuals visit our website, explore career opportunities, submit job applications, make business enquiries, or communicate with our representatives."
   },
   "CookieHero": {
     "title": "Cookie Notice",
-    "descriptionIntro": "This Cookie Notice explains how Vinotoraup may use cookies and similar technologies on <website>vinotoraup.com</website>.",
-    "description": [
-      "The technologies used on the website may support its operation, security, language settings, and other features. Their availability depends on the website’s configuration."
-    ]
+    "description": "This Cookie Notice explains how the Vintora website <website>vinotoraup.com</website> may use cookies and similar technologies to support website functionality, maintain security, remember visitor preferences, and operate configured features."
   },
   "RefundHero": {
     "title": "Refund Policy",
-    "description": [
-      "This Refund Policy explains how Vinotoraup reviews refund requests, billing errors, credits, and payments when services are changed or ended.",
-      "Vinotoraup provides call center outsourcing services to businesses. Each engagement may involve preparation, staffing, training, reserved capacity, and ongoing customer support. The treatment of a payment therefore depends on the work agreed, the work completed, and the terms of the relevant engagement."
-    ]
+    "description": "This Refund Policy explains how Vintora considers payment adjustments, billing corrections, cancellations, credits, and refund requests relating to its business outsourcing services."
   },
   "OurMissionHero": {
     "titleStart": "Creating Value Through",
@@ -1120,6 +1116,68 @@
       "button": "Discuss Your Business Needs"
     }
   },
+  "RequestQuoteHero": {
+    "titleStart": "Let’s Discuss Your",
+    "titleHighlight": "Business Requirements",
+    "descriptionOne": "Looking for an outsourcing partner? Vintora provides customer experience and operational services to help organisations manage essential business functions.",
+    "descriptionTwo": "Tell us about your company’s needs, and let’s explore how our expertise could align with your objectives."
+  },
+  "QuoteForm": {
+    "sectionTop": "Tell Us What You Need",
+    "titleOne": "Share",
+    "titleTwo": "Your Enquiry",
+    "description": "Complete the form below with a few details about your organisation and the services you’re interested in. This information will help us better understand your request and the type of assistance you require.",
+    "form": {
+      "required": "(required)",
+      "optional": "(optional)",
+      "fullName": {
+        "label": "Full Name",
+        "placeholder": "Enter your full name",
+        "error": "Please enter your full name."
+      },
+      "company": {
+        "label": "Company Name",
+        "placeholder": "Enter your company name"
+      },
+      "email": {
+        "label": "Email Address",
+        "placeholder": "Enter your email address",
+        "error": "Please enter a valid email address."
+      },
+      "phone": {
+        "label": "Phone Number",
+        "placeholder": "Enter your contact number",
+        "error": "Please enter your phone number."
+      },
+      "service": {
+        "label": "Service of Interest",
+        "placeholder": "Select a service",
+        "error": "Please choose a service."
+      },
+      "services": {
+        "customerExperience": "Customer Experience",
+        "salesEngagement": "Sales & Client Engagement",
+        "administrativeOperations": "Administrative Operations",
+        "technicalAssistance": "Technical Assistance",
+        "multipleServices": "Multiple Services",
+        "other": "Other / Not Sure Yet"
+      },
+      "requirements": {
+        "label": "Your Requirements",
+        "placeholder": "Briefly describe the services or assistance your company is looking for."
+      },
+      "consent": {
+        "label": "Privacy Consent",
+        "text": "I agree to the processing of my personal data as described in the <privacy>Privacy Notice</privacy>.",
+        "error": "Please agree to the processing of your personal data."
+      },
+      "submit": "Submit Enquiry"
+    },
+    "success": {
+      "title": "Request Received!",
+      "description": "Thank you for contacting Vintora. Your enquiry has been submitted. Our team may get in touch to clarify your requirements and discuss possible next steps."
+    }
+  },
   "ApplyDialog": {
     "title": "Take the Next Step With Vintora",
     "description": "Interested in joining our team? Complete the form below to apply for your chosen position.",
@@ -1180,6 +1238,880 @@
     "success": {
       "title": "Application Received!",
       "description": "Thank you for your interest in Vintora. Your application has been submitted. If your profile matches the requirements of the selected position, our recruitment team may contact you regarding the next steps."
+    }
+  },
+  "TermsPage": {
+    "toc": {
+      "about": "About Vintora",
+      "websiteUse": "Website Use",
+      "careers": "Career Information and Vacancies",
+      "applications": "Job Applications",
+      "enquiries": "Business Enquiries and Quotations",
+      "agreements": "Business Service Agreements",
+      "fees": "Fees and Payments",
+      "ip": "Intellectual Property",
+      "availability": "Information and Website Availability",
+      "thirdParty": "Third-Party Resources",
+      "confidentiality": "Confidentiality and Personal Data",
+      "liability": "Liability",
+      "changes": "Changes to These Terms",
+      "law": "Governing Law",
+      "contact": "Contact"
+    },
+    "intro": [
+      "Vintora operates in customer experience and business process outsourcing (BPO), providing services to organisations across different operational functions. The website also introduces potential candidates to career opportunities, professional development, and employment-related information.",
+      "By accessing or using the website, visitors agree to comply with these Terms to the extent permitted by applicable law. Certain activities, including commercial engagements and employment arrangements, may be subject to additional agreements or conditions.",
+      "Please read these Terms carefully before using the website or submitting information through its forms."
+    ],
+    "sections": {
+      "about": [
+        "Vintora provides business outsourcing services across customer experience, sales and client engagement, administrative operations, and technical assistance. These activities help organisations meet operational requirements through defined services and professional collaboration.",
+        "Alongside its commercial activities, Vintora presents information about its organisational culture, professional roles, potential career paths, and recruitment opportunities. Visitors can review available positions, learn about relevant responsibilities, and submit applications through designated website features.",
+        "Information published on the website is intended to provide a general overview of Vintora and its activities. It does not constitute a binding commitment to deliver particular services, provide employment, or guarantee professional advancement.",
+        "The nature, availability, and conditions of any business relationship or employment arrangement are determined through the relevant agreements, recruitment procedures, and applicable legal requirements."
+      ],
+      "websiteUse": [
+        "Visitors may access the website for lawful purposes, including reviewing company information, exploring business services, considering employment opportunities, and submitting enquiries.",
+        "Users are expected to interact with the website responsibly and provide accurate information when completing forms or communicating with Vintora.",
+        "The following activities are prohibited:",
+        {
+          "list": [
+            "Submitting false, fraudulent, misleading, or unlawful information.",
+            "Attempting to access restricted systems, accounts, databases, or confidential materials without authorisation.",
+            "Introducing viruses, malicious software, or other technologies intended to damage or disrupt website functionality.",
+            "Interfering with the security, availability, or performance of the website.",
+            "Collecting information through unauthorised automated methods.",
+            "Impersonating another individual, company, or authorised representative.",
+            "Uploading content that infringes intellectual property, privacy, confidentiality, or other legally protected rights.",
+            "Using website features to send abusive, discriminatory, threatening, or otherwise unlawful communications."
+          ]
+        },
+        "Vintora may investigate suspected misuse and take reasonable measures to protect its website, information, and users. Such measures may include restricting access, removing inappropriate submissions, or reporting unlawful conduct to relevant authorities where appropriate.",
+        "Visitors remain responsible for ensuring that their use of the website complies with applicable laws and regulations."
+      ],
+      "careers": [
+        "The <opportunities>Job Opportunities</opportunities> and <workWithUs>Work With Us</workWithUs> pages provide information about professional positions, employment-related requirements, workplace expectations, and possible career development within Vintora.",
+        "Vacancy listings may include job titles, descriptions, responsibilities, qualifications, and other relevant criteria. These details help candidates evaluate whether a position aligns with their background and interests.",
+        "Vintora may update, modify, suspend, or withdraw vacancy listings in response to recruitment needs, organisational changes, or other relevant circumstances.",
+        "The publication of a vacancy does not constitute an employment offer or guarantee that a position will remain available for a particular period.",
+        "References to professional development, specialist responsibilities, supervisory positions, or leadership opportunities describe potential career directions rather than guaranteed outcomes.",
+        "Any advancement within the organisation depends on factors such as individual qualifications, relevant experience, performance, operational requirements, and the availability of suitable positions.",
+        "Employment conditions, where applicable, will be established through the relevant recruitment process and employment documentation."
+      ],
+      "applications": [
+        "Candidates may express interest in available positions by submitting applications through the forms provided on the <opportunities>Job Opportunities</opportunities> page.",
+        "Applicants should ensure that all submitted information is accurate, relevant, and reasonably up to date. This includes personal contact details, employment history, educational qualifications, professional experience, CVs, and supporting documents.",
+        "Candidates must have the right to provide any information or materials included in their applications. Do not submit documents belonging to third parties without appropriate authorization.",
+        "Vintora may review applications against the requirements of the relevant position and contact selected candidates to request additional information or discuss potential next steps.",
+        "Submitting an application does not guarantee:",
+        {
+          "list": [
+            "An invitation to an interview.",
+            "Advancement to a subsequent recruitment stage.",
+            "An offer of employment.",
+            "Placement in a particular department or position.",
+            "Future promotion or access to a specific career path."
+          ]
+        },
+        "An employment relationship is established only through the legally applicable recruitment and employment arrangements.",
+        "Applicants are encouraged not to include unnecessary sensitive personal information in their CVs, portfolios, or additional comments.",
+        "Personal information submitted during recruitment is handled according to the <privacy>Privacy Notice</privacy> and applicable data protection requirements."
+      ],
+      "enquiries": [
+        "The <quote>Request a Quote</quote> page allows organisation representatives to contact Vintora about potential outsourcing services.",
+        "Business enquiries may include company identification details, professional contact information, requested service categories, operational requirements, and other information relevant to the proposed cooperation.",
+        "Visitors submitting enquiries on behalf of an organisation should have appropriate authority to communicate the relevant information.",
+        "Vintora may use the submitted details to understand the request, seek clarification, discuss possible service arrangements, or prepare a commercial proposal.",
+        "Submitting an enquiry does not automatically:",
+        {
+          "list": [
+            "Establish a contractual relationship.",
+            "Confirm that a requested service is available.",
+            "Guarantee acceptance of a proposed engagement.",
+            "Create an obligation to provide services.",
+            "Establish a payment obligation."
+          ]
+        },
+        "Any quotation or proposal may be subject to additional conditions, commercial discussions, availability considerations, and formal acceptance procedures.",
+        "Visitors should avoid providing unnecessary confidential information, financial credentials, or sensitive personal data through general enquiry forms."
+      ],
+      "agreements": [
+        "The delivery of outsourcing services is governed by separately agreed commercial arrangements between Vintora and the relevant business client.",
+        "These arrangements may take the form of a service agreement, accepted proposal, statement of work, order form, or another legally valid document.",
+        "Depending on the engagement, such documentation may address:",
+        {
+          "list": [
+            "The scope and description of agreed services.",
+            "Operational responsibilities and procedures.",
+            "Applicable service requirements and performance expectations.",
+            "Communication and reporting arrangements.",
+            "Pricing, invoicing, payment schedules, and relevant taxes.",
+            "Contract duration, renewal, and termination provisions.",
+            "Confidentiality, information security, and data protection.",
+            "Procedures for modifying the scope of services.",
+            "Other mutually agreed commercial conditions."
+          ]
+        },
+        "Clients may be required to provide relevant instructions, information, materials, and cooperation reasonably necessary for the agreed services.",
+        "Each party is responsible for meeting the obligations assigned to it under the applicable agreement and law.",
+        "Where specific contractual provisions conflict with these website Terms concerning the delivery of contracted services, the relevant commercial agreement takes precedence to the extent of that conflict.",
+        "Website descriptions do not replace the terms of an individually agreed business engagement."
+      ],
+      "fees": [
+        "Fees for Vintora’s outsourcing services are determined through the relevant quotation, proposal, commercial agreement, or other accepted contractual documentation.",
+        "Pricing may depend on the type of service, its scope, duration, operational requirements, and other factors agreed between the parties.",
+        "Payment arrangements may specify invoicing procedures, due dates, currencies, applicable taxes, and the consequences of late or incomplete payment.",
+        "Unless expressly stated otherwise, information published on the website does not represent a binding price offer.",
+        "Changes to commercial arrangements, including modifications to agreed services or payment conditions, are subject to the applicable contractual terms.",
+        "Billing discrepancies, payment disputes, cancellations, refunds, and account credits are addressed according to the relevant agreement, the <refund>Refund Policy</refund> where applicable, and mandatory legal requirements.",
+        "Submitting a job application or requesting information about available vacancies does not create an obligation to pay Vintora for recruitment-related services."
+      ],
+      "ip": [
+        "The Vintora website contains materials protected by intellectual property and related laws. These may include written content, visual elements, photographs, graphics, logos, brand identifiers, page layouts, and other original materials.",
+        "Unless otherwise indicated, these materials belong to Vintora or are used with permission from their respective rights holders.",
+        "Visitors may access and view website content for legitimate personal, professional, recruitment, or business evaluation purposes.",
+        "Without appropriate authorisation, users must not:",
+        {
+          "list": [
+            "Reproduce or republish protected website materials.",
+            "Distribute substantial portions of the content.",
+            "Modify or commercially exploit protected assets.",
+            "Use Vintora’s name, logo, or branding misleadingly.",
+            "Claim ownership of materials belonging to Vintora or third parties."
+          ]
+        },
+        "Permitted uses under applicable law, including relevant statutory exceptions, remain unaffected.",
+        "Materials created, supplied, or exchanged as part of a separate business engagement are subject to the intellectual property arrangements established in the relevant agreement.",
+        "Submitting a CV, portfolio, or other document does not transfer ownership of that material to Vintora. Applicants must, however, have the necessary rights to submit such materials for recruitment consideration."
+      ],
+      "availability": [
+        "Vintora aims to maintain relevant, clear, and reasonably accurate information about its operations, recruitment activities, and business services.",
+        "However, published content may be updated to reflect changing circumstances, including new vacancies, revised service descriptions, organisational developments, or website improvements.",
+        "Information may occasionally contain inaccuracies, omissions, or outdated details. Where appropriate, Vintora may correct or revise such content.",
+        "The website may also experience temporary interruptions due to maintenance, technical difficulties, system updates, security measures, or circumstances beyond reasonable control.",
+        "While reasonable efforts may be made to maintain functionality, uninterrupted access and complete freedom from technical errors cannot be guaranteed.",
+        "Visitors should not interpret general website information as a promise of:",
+        {
+          "list": [
+            "Particular commercial results.",
+            "Guaranteed service availability.",
+            "Employment or interview selection.",
+            "Specific career progression.",
+            "Continued availability of an advertised vacancy."
+          ]
+        },
+        "Specific commitments arise only where established through applicable agreements or legal obligations."
+      ],
+      "thirdParty": [
+        "The website may contain links to external platforms, websites, professional resources, or services operated by third parties.",
+        "Such resources may support technical functionality, recruitment activities, communications, document submission, or other website features.",
+        "External providers may apply their own terms, privacy notices, and operational procedures.",
+        "Vintora does not control independent third-party websites and cannot guarantee the accuracy, security, availability, or completeness of their content.",
+        "Visitors are encouraged to review the applicable conditions before using external services or submitting personal information to them.",
+        "Nothing in this section excludes responsibilities that Vintora may have under applicable law when selecting, engaging, or using third-party providers."
+      ],
+      "confidentiality": [
+        "Website communications may involve personal, professional, or commercially sensitive information.",
+        "Recruitment applications may contain contact details, employment history, qualifications, and supporting documents. Business enquiries may include organisational information, operational requirements, or preliminary commercial discussions.",
+        "Vintora recognises the importance of handling such information responsibly and in accordance with applicable confidentiality and data protection obligations.",
+        "Information submitted through website forms may be accessed by authorised personnel and relevant service providers where necessary for legitimate recruitment, communication, technical, or business purposes.",
+        "Visitors should not submit passwords, payment credentials, identity documents, or other unnecessary sensitive information through general website forms.",
+        "Additional confidentiality obligations may apply under separate commercial agreements or other relevant documentation.",
+        "Our <privacy>Privacy Notice</privacy> provides further information about the collection, use, retention, sharing, and protection of personal data, together with the rights available to individuals."
+      ],
+      "liability": [
+        "The website provides general information about Vintora, its business activities, professional environment, and recruitment opportunities.",
+        "To the extent permitted by applicable law, Vintora does not guarantee that website content will always be complete, current, uninterrupted, or suitable for every visitor’s individual requirements.",
+        "Vintora does not accept responsibility for decisions made solely in reliance on general website descriptions where no separate legally binding commitment has been established, subject to applicable law.",
+        "Visitors are responsible for assessing the relevance of published information to their circumstances and for providing accurate details through website forms.",
+        "The availability of a recruitment feature does not create an obligation to interview, employ, or otherwise engage an applicant.",
+        "Liability arising from contracted outsourcing services may be addressed in the applicable commercial agreement, including any lawful limitations, exclusions, or allocation of responsibilities.",
+        "Nothing in these Terms excludes or restricts liability for fraud, fraudulent misrepresentation, or any other matter for which liability cannot lawfully be excluded or limited.",
+        "Mandatory statutory rights and protections remain unaffected."
+      ],
+      "changes": [
+        "Vintora may revise these Terms to reflect developments in website functionality, business services, recruitment procedures, operational practices, or legal requirements.",
+        "Updates may include changes to the information provided, available website features, or conditions governing visitor interactions.",
+        "We will publish the latest version on the website with an updated effective date.",
+        "Visitors are encouraged to review the Terms periodically, particularly before submitting new information or entering into commercial discussions.",
+        "Changes to existing service contracts or employment arrangements remain subject to the applicable agreements and legal requirements. Publication of revised website Terms does not automatically amend such arrangements."
+      ],
+      "law": [
+        "The interpretation and application of these Terms are subject to the laws applicable to Vintora and the relevant website activities.",
+        "The appropriate governing law and jurisdiction depend on the legal entity operating the website, applicable mandatory legislation, and the circumstances of the relevant relationship.",
+        "Separate commercial agreements may specify the governing law, competent courts, or dispute resolution procedures applicable to particular outsourcing engagements.",
+        "Employment-related matters are subject to the relevant employment arrangements and mandatory legal protections.",
+        "Nothing in these Terms limits statutory rights, remedies, or jurisdictional protections that cannot lawfully be restricted.",
+        "Any provision found to be invalid or unenforceable under applicable law will be treated accordingly without automatically affecting the enforceability of the remaining provisions."
+      ],
+      "contact": [
+        "For enquiries relating to these Terms, website content, or potential business cooperation, please get in touch with Vintora through the <quote>Request a Quote</quote> page or the official contact details published on the website.",
+        "For questions about available positions or recruitment, please visit the <opportunities>Job Opportunities</opportunities> page and use the designated application facilities.",
+        "Privacy-related questions and requests concerning personal information should be directed to the contact details provided in our <privacy>Privacy Notice</privacy>."
+      ]
+    }
+  },
+  "PrivacyPage": {
+    "intro": [
+      "Vintora recognises the importance of protecting personal information and is committed to handling it responsibly, transparently, and in accordance with applicable data protection legislation.",
+      "This Notice describes the categories of information that may be processed, the purposes for which it is used, the circumstances in which it may be disclosed, and the rights available to individuals.",
+      "Please review this Notice before submitting personal information through our website or other communication channels."
+    ],
+    "toc": {
+      "whoWeAre": "Who We Are",
+      "scope": "Scope of This Notice",
+      "collect": "Information We Collect",
+      "use": "How We Use Personal Data",
+      "legalGrounds": "Legal Grounds for Processing",
+      "recruitment": "Recruitment Data and Candidate Rights",
+      "sharing": "Sharing Personal Information",
+      "retention": "Data Retention",
+      "security": "Data Security",
+      "transfers": "International Data Transfers",
+      "rights": "Your Privacy Rights",
+      "cookies": "Cookies and Tracking Technologies",
+      "thirdParty": "Third-Party Websites",
+      "children": "Children’s Privacy",
+      "changes": "Changes to This Notice",
+      "contact": "Contact and Privacy Requests"
+    },
+    "sections": {
+      "whoWeAre": [
+        "Vintora operates in customer experience and business process outsourcing (BPO), providing services to organisations across customer relations, sales and client engagement, administrative operations, and technical assistance.",
+        "Alongside its commercial activities, Vintora presents information about professional development, recruitment, and career opportunities within the organisation.",
+        "For personal data processed through our website, recruitment activities, business enquiries, and associated communications, Vintora determines the purposes and means of processing and acts as the data controller where applicable.",
+        "We are responsible for handling this information in accordance with relevant data protection requirements and providing individuals with information about how their personal data is used.",
+        "<b>Website:</b> <url>https://vinotoraup.com/</url>",
+        "For questions concerning personal information or privacy-related requests, visitors may contact Vintora through the contact form on the <quote>Request a Quote</quote> page.",
+        "Where Vintora processes personal data on behalf of a business client, its role and responsibilities may differ depending on the relevant contractual arrangements and applicable legislation."
+      ],
+      "scope": [
+        "This Privacy Notice applies to personal information collected or otherwise processed through Vintora’s website and related communications.",
+        "It covers activities including:",
+        {
+          "list": [
+            "Visiting and navigating website pages.",
+            "Browsing available vacancies and career-related information.",
+            "Submitting employment applications through the <opportunities>Job Opportunities</opportunities> page.",
+            "Uploading CVs, portfolios, and supporting documents.",
+            "Communicating with recruitment representatives.",
+            "Requesting information about outsourcing services.",
+            "Completing the <quote>Request a Quote</quote> form.",
+            "Participating in business correspondence or preliminary discussions.",
+            "Using website features involving cookies or similar technologies.",
+            "Submitting privacy-related enquiries or exercising applicable data protection rights."
+          ]
+        },
+        "The Notice applies to candidates, website visitors, business contacts, and other individuals whose personal information is processed for the purposes described.",
+        "Separate privacy information may apply where additional processing activities are introduced, including specific employment arrangements or services conducted on behalf of commercial clients.",
+        "Where Vintora processes information under the documented instructions of another organisation, the respective responsibilities of the parties may be established through a service agreement, data processing agreement, or other appropriate contractual documentation."
+      ],
+      "collect": [
+        "The categories of personal data collected depend on the nature of your interaction with Vintora and the information you choose to provide.",
+        {
+          "heading": "3.1 Recruitment and Job Application Information"
+        },
+        "When applying for a position through the <opportunities>Job Opportunities</opportunities> page, candidates may be asked to provide:",
+        {
+          "list": [
+            "Full name.",
+            "Email address.",
+            "Telephone number.",
+            "Position applied for.",
+            "CV or résumé.",
+            "Portfolio or additional supporting documents, where relevant.",
+            "Employment history and previous professional responsibilities.",
+            "Educational background and qualifications.",
+            "Relevant professional capabilities and experience.",
+            "Additional comments or information included in the application.",
+            "Details supplied during subsequent recruitment communications."
+          ]
+        },
+        "Where the recruitment process requires further assessment, additional information may be requested in accordance with applicable law and the requirements of the relevant position.",
+        "Applicants should ensure that submitted information is accurate, relevant, and reasonably up to date.",
+        "Vintora encourages candidates not to include unnecessary sensitive personal information, identification documents, financial credentials, or unrelated confidential materials in their applications.",
+        {
+          "heading": "3.2 Business Enquiry Information"
+        },
+        "When a representative of an organisation submits an enquiry through the <quote>Request a Quote</quote> page, the information collected may include:",
+        {
+          "list": [
+            "Full name and professional contact details.",
+            "Company or organisation name.",
+            "Business email address.",
+            "Telephone number, where provided.",
+            "Service categories of interest.",
+            "Operational requirements and requested assistance.",
+            "Additional information included in the enquiry.",
+            "Subsequent correspondence relating to the proposed cooperation."
+          ]
+        },
+        "This information helps us understand commercial enquiries, assess relevant requirements, and facilitate appropriate business communications.",
+        "Individuals submitting information on behalf of an organisation should ensure they are authorized to disclose the relevant details.",
+        {
+          "heading": "3.3 Website and Technical Information"
+        },
+        "When visitors access the website, certain technical information may be collected automatically through the website’s systems and configured technologies.",
+        "Depending on the tools used, this may include:",
+        {
+          "list": [
+            "Internet Protocol (IP) address.",
+            "Browser type and version.",
+            "Device and operating system information.",
+            "Language preferences.",
+            "Pages visited and navigation activity.",
+            "Dates and times of website interactions.",
+            "Referring websites or traffic sources.",
+            "Technical errors and diagnostic information.",
+            "Security-related records.",
+            "Cookie identifiers or similar technical data, where applicable."
+          ]
+        },
+        "Such information may be necessary for website operation, security, troubleshooting, and other purposes described in this Notice.",
+        {
+          "heading": "3.4 Communications and Correspondence"
+        },
+        "When individuals communicate with Vintora, we may process information contained in emails, website messages, application enquiries, or other correspondence.",
+        "This may include contact details, the subject of the communication, information voluntarily provided, and records of relevant responses.",
+        "Please avoid including personal information that is not necessary for your communication."
+      ],
+      "use": [
+        "Vintora processes personal information for specific and legitimate purposes connected with recruitment, commercial activities, website management, and applicable legal obligations.",
+        {
+          "heading": "4.1 Recruitment and Candidate Assessment"
+        },
+        "Information submitted by candidates may be used to:",
+        {
+          "list": [
+            "Receive and register applications for available positions.",
+            "Review qualifications and professional backgrounds.",
+            "Assess suitability against relevant vacancy requirements.",
+            "Contact applicants regarding their submissions.",
+            "Arrange interviews or other recruitment-related discussions.",
+            "Request clarification or additional relevant documentation.",
+            "Maintain appropriate records of recruitment decisions.",
+            "Administer the selection process.",
+            "Meet applicable employment and legal obligations.",
+            "Establish, exercise, or defend legal claims where necessary."
+          ]
+        },
+        "Only authorised personnel and relevant service providers with a legitimate need to process it should access recruitment information.",
+        "Submission of an application does not guarantee an interview, employment offer, or progression to another recruitment stage.",
+        {
+          "heading": "4.2 Business Communications and Service Enquiries"
+        },
+        "Information submitted by business representatives may be used to:",
+        {
+          "list": [
+            "Receive and assess commercial enquiries.",
+            "Understand requested outsourcing functions.",
+            "Clarify operational needs.",
+            "Prepare or discuss quotations and proposals.",
+            "Communicate regarding potential cooperation.",
+            "Establish and administer commercial relationships.",
+            "Maintain records of relevant business correspondence.",
+            "Perform agreed contractual obligations where applicable.",
+            "Meet legal, regulatory, accounting, or contractual requirements."
+          ]
+        },
+        "Information collected for a particular enquiry will not automatically be treated as permission to use contact details for unrelated marketing activities.",
+        {
+          "heading": "4.3 Website Administration and Security"
+        },
+        "Technical information may be processed to:",
+        {
+          "list": [
+            "Operate and maintain website functionality.",
+            "Support application and enquiry forms.",
+            "Identify technical difficulties.",
+            "Investigate suspicious or unauthorised activity.",
+            "Prevent misuse of website features.",
+            "Maintain the security and integrity of systems.",
+            "Improve accessibility and usability.",
+            "Understand website performance where permitted.",
+            "Respond to technical incidents or service interruptions."
+          ]
+        },
+        "Where analytics or other optional technologies are used, their operation will be subject to applicable privacy and consent requirements.",
+        {
+          "heading": "4.4 Legal and Administrative Purposes"
+        },
+        "Personal information may also be processed where reasonably necessary to comply with legal obligations, maintain appropriate records, respond to lawful requests, or establish and protect legal rights.",
+        "Processing for these purposes will be limited to what is necessary and permitted under the applicable circumstances."
+      ],
+      "legalGrounds": [
+        "Where applicable data protection legislation requires a lawful basis, Vintora processes personal information only where an appropriate basis has been identified.",
+        "The legal basis depends on the nature, purpose, and circumstances of the relevant activity.",
+        {
+          "heading": "Steps Before Entering Into a Contract"
+        },
+        "Certain information may be processed where necessary to take steps requested by an individual before entering into a contract.",
+        "This may apply to appropriate pre-contractual activities connected with employment or commercial arrangements.",
+        {
+          "heading": "Performance of a Contract"
+        },
+        "Where a contractual relationship has been established, information may be processed where necessary to fulfil obligations arising under that agreement.",
+        {
+          "heading": "Legitimate Interests"
+        },
+        "Personal data may be processed where necessary for legitimate organisational interests, provided the rights and freedoms of the individuals concerned do not override those interests.",
+        "Such interests may include recruitment administration, business correspondence, website security, preventing misuse, and managing professional relationships.",
+        {
+          "heading": "Compliance With Legal Obligations"
+        },
+        "Certain information may need to be processed or retained to comply with applicable employment, accounting, regulatory, or other legal requirements.",
+        {
+          "heading": "Consent"
+        },
+        "Where required, Vintora may rely on valid consent for specific processing activities.",
+        "This may include certain optional tracking technologies or particular uses of recruitment information beyond the original application purpose.",
+        "Consent must be freely given, specific, informed, and capable of withdrawal in accordance with applicable law.",
+        {
+          "heading": "Legal Claims"
+        },
+        "Personal information may be processed where necessary to establish, exercise, or defend legal claims, subject to the applicable legal framework.",
+        "Different legal bases may apply to separate processing activities involving the same information.",
+        "Providing an acknowledgement of this Privacy Notice does not, by itself, establish consent as the lawful basis for all processing."
+      ],
+      "recruitment": [
+        "Vintora’s recruitment activities involve the collection and assessment of information relating to individuals interested in joining the organisation.",
+        "Candidates submit applications through the <opportunities>Job Opportunities</opportunities> page, where they can select a relevant position and provide the requested details.",
+        {
+          "heading": "Application Assessment"
+        },
+        "Candidate information may be reviewed to understand professional experience, qualifications, interests, and suitability for the selected role.",
+        "Assessments should be based on relevant recruitment criteria and conducted in accordance with applicable employment and data protection requirements.",
+        {
+          "heading": "Communication With Applicants"
+        },
+        "Vintora may contact candidates to request additional information, discuss their professional background, arrange an interview, or explain further recruitment steps.",
+        "Not every submitted application will necessarily result in further communication or progression.",
+        {
+          "heading": "Supporting Documents"
+        },
+        "We process CVs, portfolios, and other materials for recruitment purposes.",
+        "Candidates should submit only documents relevant to the position and avoid disclosing unnecessary confidential information belonging to previous employers or third parties.",
+        {
+          "heading": "Applications for Future Vacancies"
+        },
+        "If Vintora wishes to retain information for consideration in future recruitment activities beyond the original application, it must establish an appropriate legal basis.",
+        "Candidates will be provided with any additional information or choice required by applicable legislation.",
+        {
+          "heading": "Candidate Data Requests"
+        },
+        "Applicants may contact the designated privacy representative to enquire about the processing of their personal information or exercise rights available under relevant data protection laws.",
+        "Requests will be assessed according to applicable legal requirements, including any relevant limitations or exceptions."
+      ],
+      "sharing": [
+        "Vintora may disclose personal data to authorised recipients where necessary for the purposes described in this Notice and where an appropriate legal basis or other lawful justification applies.",
+        "Depending on the circumstances, recipients may include:",
+        {
+          "heading": "Internal Personnel"
+        },
+        "Authorised employees involved in recruitment, business communications, administration, technical operations, or other relevant organisational functions.",
+        "Restrict access based on the individual’s responsibilities and the purpose for which the information is required.",
+        {
+          "heading": "Technical and Service Providers"
+        },
+        "External providers may assist with website hosting, electronic communications, application processing, information storage, security, or other technical functions.",
+        "Where such providers act as processors on Vintora’s behalf, appropriate contractual arrangements and safeguards must be established as required by law.",
+        {
+          "heading": "Recruitment-Related Providers"
+        },
+        "If Vintora uses external recruitment platforms, assessment services, or application-management providers, relevant candidate information may be processed through those systems for legitimate recruitment purposes.",
+        "The roles and responsibilities of those providers will depend on the services implemented.",
+        {
+          "heading": "Professional Advisers"
+        },
+        "Information may be shared with authorised legal, accounting, technical, or other professional advisers where reasonably necessary.",
+        {
+          "heading": "Public Authorities"
+        },
+        "Disclosure may be required or permitted in response to lawful requests from courts, regulators, supervisory authorities, or other competent bodies.",
+        {
+          "heading": "Corporate Transactions"
+        },
+        "Where legally permitted and relevant, information may be disclosed in connection with a merger, acquisition, restructuring, or transfer of business assets, subject to appropriate safeguards.",
+        "Vintora does not sell personal data submitted through its recruitment or business enquiry forms.",
+        "Personal information should not be disclosed to unrelated parties without an appropriate purpose and lawful basis."
+      ],
+      "retention": [
+        "Vintora retains personal information only for as long as reasonably necessary to fulfil the purposes for which it was collected, subject to applicable legal, contractual, and operational requirements.",
+        "Retention periods may vary according to the category of information and the circumstances of its processing.",
+        {
+          "heading": "Recruitment Records"
+        },
+        "Candidate information is retained for the period reasonably necessary to administer the relevant recruitment process and meet applicable legal obligations.",
+        "Where longer retention is proposed for future vacancies, an appropriate legal basis and relevant privacy information must be established.",
+        "Retention arrangements may also consider legitimate recordkeeping requirements and potential employment-related claims.",
+        {
+          "heading": "Business Enquiries"
+        },
+        "Information submitted through the <quote>Request a Quote</quote> page may be retained. At the same time, an enquiry is being considered, during relevant correspondence, and for any additional period justified by applicable commercial or legal requirements.",
+        "Where an enquiry results in a contractual relationship, relevant records may be retained according to the associated business obligations.",
+        {
+          "heading": "Contractual and Financial Records"
+        },
+        "Information connected with invoices, commercial agreements, payments, and other business documentation may be subject to statutory retention requirements.",
+        {
+          "heading": "Website and Technical Information"
+        },
+        "Technical records may be retained according to the needs of website administration, security, troubleshooting, and applicable legal obligations.",
+        {
+          "heading": "Deletion and Disposal"
+        },
+        "When personal information is no longer required, delete, anonymise, or securely dispose of it as appropriate.",
+        "Where information must be preserved for legal reasons, access and further use should be restricted to the extent required by applicable law.",
+        "Information about applicable retention arrangements may be requested through Vintora’s privacy contact."
+      ],
+      "security": [
+        "Vintora recognises that protecting personal information is essential to responsible recruitment, business communication, and website administration.",
+        "Vintora should implement appropriate technical and organisational safeguards based on the nature of the information, the risks involved, and applicable legal requirements.",
+        "Depending on the relevant systems and circumstances, these measures may include:",
+        {
+          "list": [
+            "Controls restricting access to authorised personnel.",
+            "Appropriate authentication and account-management procedures.",
+            "Secure handling of electronic communications.",
+            "Measures intended to protect submitted documents.",
+            "Technical monitoring and incident management.",
+            "Appropriate safeguards for information shared with service providers.",
+            "Internal procedures for responsible handling of personal data.",
+            "Secure deletion or disposal practices where applicable."
+          ]
+        },
+        "Pay special attention to recruitment documents, which may contain detailed personal and professional information.",
+        "Limit access to candidate records to individuals involved in legitimate recruitment activities.",
+        "Business enquiry information should likewise be handled according to its sensitivity and intended purpose.",
+        "Although appropriate safeguards can reduce risks, no method of electronic communication, storage, or transmission can be guaranteed completely secure.",
+        "Visitors are encouraged to avoid submitting unnecessary sensitive information through general website forms.",
+        "Where a personal data breach occurs, Vintora will assess the incident and fulfil any applicable notification or response obligations."
+      ],
+      "transfers": [
+        "Vintora may engage service providers or communicate with authorised recipients operating in different countries.",
+        "Consequently, certain personal data may be processed or accessed outside the country in which it was originally collected.",
+        "Such arrangements may arise through website hosting, electronic communications, recruitment systems, technical administration, or commercial activities.",
+        "Where international transfers are subject to restrictions under applicable data protection legislation, Vintora must establish an appropriate legal transfer mechanism.",
+        "Depending on the relevant circumstances and jurisdiction, safeguards may include:",
+        {
+          "list": [
+            "Transfers to countries recognised as providing adequate data protection.",
+            "Approved contractual safeguards.",
+            "Other legally recognised transfer mechanisms.",
+            "Additional measures where necessary."
+          ]
+        },
+        "The appropriate approach depends on the countries involved, the recipients, the nature of the information, and the applicable legal framework.",
+        "Individuals may request further information about relevant international transfer arrangements through the designated privacy contact."
+      ],
+      "rights": [
+        "Depending on the law applicable to the processing of your information, you may have certain rights relating to your personal data.",
+        "These rights may include:",
+        {
+          "heading": "Right of Access"
+        },
+        "You may request confirmation of whether personal information concerning you is being processed and obtain access to relevant data, subject to applicable conditions.",
+        {
+          "heading": "Right to Rectification"
+        },
+        "You may request correction of inaccurate information or completion of incomplete records.",
+        {
+          "heading": "Right to Erasure"
+        },
+        "You may request deletion of personal data where the relevant legal conditions are satisfied.",
+        "Certain information may need to be retained where a valid legal obligation or other lawful justification applies.",
+        {
+          "heading": "Right to Restriction"
+        },
+        "In specified circumstances, you may request that the processing of your personal information be limited.",
+        {
+          "heading": "Right to Object"
+        },
+        "You may object to certain processing activities, including processing based on legitimate interests, where the applicable legal requirements are met.",
+        {
+          "heading": "Right to Data Portability"
+        },
+        "Where legally applicable, you may request receipt or transfer of relevant personal data in a structured, commonly used, and machine-readable format.",
+        {
+          "heading": "Right to Withdraw Consent"
+        },
+        "Where processing relies on consent, you may withdraw that consent at any time.",
+        "Withdrawal does not affect the lawfulness of processing carried out before it was withdrawn.",
+        {
+          "heading": "Rights Relating to Automated Decisions"
+        },
+        "Where applicable, individuals may have rights relating to decisions based solely on automated processing that produce legal or similarly significant effects.",
+        {
+          "heading": "Right to Lodge a Complaint"
+        },
+        "You may have the right to submit a complaint to the relevant data protection supervisory authority if you believe your information has been processed unlawfully.",
+        {
+          "heading": "Exercising Your Rights"
+        },
+        "Requests can be submitted through the privacy contact identified in this Notice.",
+        "Vintora may request information reasonably necessary to verify identity, identify relevant records, or assess the request.",
+        "Vintora will respond within the timeframes required by applicable legislation, subject to lawful extensions or exceptions."
+      ],
+      "cookies": [
+        "The Vintora website may use cookies and similar technologies to support technical functionality, website preferences, security, and other configured purposes.",
+        "Cookies may help with features such as:",
+        {
+          "list": [
+            "Maintaining essential website operations.",
+            "Supporting secure form functionality.",
+            "Remembering language selections.",
+            "Storing cookie preferences.",
+            "Identifying technical errors.",
+            "Assessing website performance where applicable."
+          ]
+        },
+        "Additional technologies may be introduced where appropriate and legally permitted.",
+        "Certain cookies may be necessary for the website to function, while others may require visitor consent.",
+        "Where applicable law requires prior consent, non-essential technologies should not be activated before obtaining that consent.",
+        "Visitors may be offered controls to accept, reject, or manage optional cookie categories.",
+        "Further information about cookie purposes, categories, duration, and available controls is provided in our <cookies>Cookie Notice</cookies>."
+      ],
+      "thirdParty": [
+        "Vintora’s website may contain links to external websites, recruitment services, professional platforms, or other resources.",
+        "These services may operate independently and apply their own privacy notices, terms, and data-processing practices.",
+        "When visitors follow an external link, information they provide to the destination website may be handled by the relevant third-party operator.",
+        "Vintora does not control independent third-party privacy practices and cannot guarantee how external websites manage personal information.",
+        "Visitors should review the applicable privacy documentation before submitting personal data to another service.",
+        "Where Vintora directly engages a third-party provider to process information on its behalf, appropriate contractual and legal safeguards must be established according to the provider’s role."
+      ],
+      "children": [
+        "Vintora’s website is primarily intended for professional, recruitment, and business-related audiences.",
+        "The website is not designed to collect personal information from children through its general business enquiry features.",
+        "Recruitment-related eligibility requirements, including any applicable minimum age conditions, must comply with relevant employment and data protection laws.",
+        "Vintora does not knowingly seek personal information from children where there is no appropriate lawful basis for processing it.",
+        "If information is identified as having been submitted without a valid legal basis, it will be assessed and handled in accordance with applicable requirements.",
+        "Parents, guardians, or other authorised individuals may contact Vintora regarding relevant privacy concerns where permitted by law."
+      ],
+      "changes": [
+        "Vintora may update this Privacy Notice to reflect changes in its website, recruitment activities, business processes, service providers, technologies, or legal obligations.",
+        "Updates may be necessary when new website features are introduced, processing activities change, or additional privacy information is required.",
+        "We will make the revised version available on the website, along with an updated effective date.",
+        "Where applicable legislation requires additional notification or consent in relation to a material change in processing, the necessary steps will be taken.",
+        "Visitors are encouraged to review this Notice periodically to remain informed about how personal information is handled.",
+        "Changes to this Notice do not remove rights or protections established under applicable law."
+      ],
+      "contact": [
+        "If you have questions about this Privacy Notice, wish to exercise your data protection rights, or need further information about how your personal information is handled, please get in touch with Vintora through the contact form on our website.",
+        "<b>Website:</b> <url>https://vinotoraup.com/</url>",
+        "<b>Contact Form:</b> <quote>Request a Quote</quote>",
+        "When submitting a privacy-related enquiry, please provide sufficient information to help us identify the relevant records and understand your request.",
+        "We may request additional details where reasonably necessary to verify your identity or process your enquiry. All requests will be handled in accordance with applicable data protection legislation."
+      ]
+    }
+  },
+  "RefundPage": {
+    "intro": [
+      "Vintora provides customer experience and business process outsourcing (BPO) solutions to organisations. The services determine commercial arrangements agreed between Vintora and each business client."
+    ],
+    "toc": {
+      "scope": "Scope of This Policy",
+      "fees": "Service Fees and Payment Arrangements",
+      "whenRefund": "When a Refund May Be Considered",
+      "provided": "Services Already Provided",
+      "cancellation": "Cancellation of Services",
+      "changesServices": "Changes to Agreed Services",
+      "incorrect": "Incorrect or Duplicate Payments",
+      "request": "Submitting a Refund Request",
+      "review": "Review and Resolution",
+      "approved": "Approved Refunds and Credits",
+      "disputes": "Payment Disputes",
+      "changes": "Changes to This Policy",
+      "contact": "Contact"
+    },
+    "sections": {
+      "scope": [
+        "This Policy applies to payments for Vintora’s B2B services unless different terms are established in an applicable service agreement, quotation, accepted proposal, or other binding commercial document.",
+        "Where specific contractual conditions apply, they take precedence to the extent permitted by law.",
+        "Submitting a <quote>Request a Quote</quote> enquiry does not create a payment obligation.",
+        "Job applications submitted through the Vintora website are not subject to service fees under this Policy."
+      ],
+      "fees": [
+        "Fees are established according to the relevant commercial agreement and may depend on the scope, duration, and operational requirements of the services provided.",
+        "The agreed terms determine payment schedules, invoicing procedures, and other financial conditions.",
+        "A payment is not automatically refundable simply because a client later decides to modify or discontinue a service."
+      ],
+      "whenRefund": [
+        "A refund, partial reimbursement, account credit, or billing correction may be considered where:",
+        {
+          "list": [
+            "A duplicate payment has been received.",
+            "An invoicing or payment error has occurred.",
+            "An agreed service has not been delivered in accordance with applicable contractual obligations.",
+            "The parties agree to an appropriate adjustment.",
+            "The relevant agreement or applicable law requires a refund."
+          ]
+        },
+        "Each request is assessed according to its circumstances."
+      ],
+      "provided": [
+        "Fees relating to completed services are generally treated in accordance with the applicable commercial agreement.",
+        "Where an engagement has been partially fulfilled, any adjustment to remaining fees will depend on the services delivered, outstanding obligations, and relevant contractual provisions.",
+        "Nothing in this Policy removes rights or remedies that cannot lawfully be excluded."
+      ],
+      "cancellation": [
+        "Business clients may request cancellation or termination in accordance with the notice periods, procedures, and conditions set out in their service agreements.",
+        "Cancellation does not automatically remove payment obligations relating to services already delivered or other valid contractual charges.",
+        "The Company will review any outstanding balance, prepaid amount, or applicable credit under the relevant terms."
+      ],
+      "changesServices": [
+        "Requests to amend service scope, duration, or other commercial arrangements are subject to agreement between the parties.",
+        "Changes may affect future fees, but do not automatically result in refunds for previously delivered services.",
+        "Any agreed financial adjustment should be documented through the relevant commercial arrangements."
+      ],
+      "incorrect": [
+        "If a client identifies a possible billing error, they should notify Vintora and provide the relevant invoice or payment details.",
+        "We will review the information and determine whether a correction is necessary.",
+        "Where an error is confirmed, the appropriate resolution may involve a revised invoice, account credit, or refund."
+      ],
+      "request": [
+        "To request a payment review, please provide:",
+        {
+          "list": [
+            "Company name.",
+            "Contact person’s name and business email.",
+            "Relevant invoice or payment reference.",
+            "Amount being disputed or requested.",
+            "Reason for the request.",
+            "Supporting information, where applicable."
+          ]
+        },
+        "Requests should be submitted through the designated business contact channel or the <quote>Request a Quote</quote> page, clearly identifying the matter as a billing or refund enquiry."
+      ],
+      "review": [
+        "Refund requests are considered in relation to the relevant contract, payment history, services delivered, and applicable legal obligations.",
+        "Additional documentation or clarification may be requested where reasonably necessary.",
+        "Submitting a request does not guarantee a refund."
+      ],
+      "approved": [
+        "Where a monetary refund is approved, the repayment method and applicable arrangements will be determined according to the relevant agreement, payment circumstances, and legal requirements.",
+        "Where appropriate, an account credit or invoice correction may be agreed instead of a monetary refund.",
+        "Processing times may depend on the payment method and financial institutions involved."
+      ],
+      "disputes": [
+        "Clients are encouraged to contact Vintora if they believe an invoice or payment is incorrect.",
+        "Vintora will address any payment dispute according to applicable commercial agreements, payment-provider procedures, and legal requirements.",
+        "Nothing in this Policy restricts statutory rights that cannot lawfully be waived."
+      ],
+      "changes": [
+        "Vintora may revise this Policy to reflect changes in commercial arrangements, business activities, or applicable requirements.",
+        "Vintora will publish updated terms on the website <site>vinotoraup.com</site>. Existing contractual obligations remain governed by the applicable agreements and law."
+      ],
+      "contact": [
+        "For questions concerning service payments, billing adjustments, cancellations, or refunds, contact Vintora through the <quote>Request a Quote</quote> page."
+      ]
+    }
+  },
+  "CookiePage": {
+    "intro": [
+      "It also explains the choices available to visitors regarding cookies and related technologies."
+    ],
+    "toc": {
+      "whatAre": "What Are Cookies?",
+      "similar": "Similar Technologies",
+      "howUse": "How Vintora May Use Cookies",
+      "essential": "Essential Cookies",
+      "preference": "Preference Cookies",
+      "analytics": "Analytics and Performance Cookies",
+      "marketing": "Marketing Cookies",
+      "thirdParty": "Cookies Used by Third Parties",
+      "consent": "Cookie Consent and Preferences",
+      "browser": "Managing Cookies Through Your Browser",
+      "duration": "Cookie Duration",
+      "personalData": "Personal Data and Cookies",
+      "international": "International Processing",
+      "changes": "Changes to This Notice",
+      "contact": "Contact"
+    },
+    "sections": {
+      "whatAre": [
+        "Cookies are small data files that websites may store on or access from a visitor’s device.",
+        "They can help websites operate correctly, remember selected preferences, maintain security, and support certain technical functions.",
+        "Cookies may remain active only during a browsing session or be stored for a longer period, depending on their purpose and configuration."
+      ],
+      "similar": [
+        "Websites may also use local storage, scripts, tags, pixels, and comparable technologies.",
+        "Where these technologies store or access information on a visitor’s device, they may be subject to similar privacy and consent requirements."
+      ],
+      "howUse": [
+        "Depending on the website’s technical configuration, cookies may be used to:",
+        {
+          "list": [
+            "Support essential website functions.",
+            "Maintain security and prevent misuse.",
+            "Enable enquiry and application forms to operate.",
+            "Remember language preferences.",
+            "Store privacy and cookie choices.",
+            "Identify technical errors.",
+            "Assess website performance where analytics are implemented.",
+            "Support other disclosed functions where legally permitted."
+          ]
+        },
+        "Not every category described below is necessarily active on the website."
+      ],
+      "essential": [
+        "Essential cookies support functions necessary for the website or a feature specifically requested by the visitor.",
+        "These may include security measures, form functionality, and mechanisms that remember cookie preferences.",
+        "Where permitted by applicable law, strictly necessary cookies may operate without prior consent.",
+        "Disabling these technologies through browser settings may affect certain website features."
+      ],
+      "preference": [
+        "Preference cookies may remember selected settings, such as the preferred website language.",
+        "Where implemented, these technologies can help maintain a consistent browsing experience across visits.",
+        "The use of preference cookies will follow applicable consent and exemption requirements."
+      ],
+      "analytics": [
+        "If analytics tools are used, they may provide information about website traffic, navigation patterns, technical issues, and page performance.",
+        "Such information may help identify areas for improvement and understand how visitors interact with website content.",
+        "Where prior consent is required, the relevant technologies will remain inactive until valid consent has been provided."
+      ],
+      "marketing": [
+        "If Vintora uses advertising or campaign measurement technologies, related cookies may help evaluate promotional activities or support relevant advertising functions.",
+        "These technologies will be disclosed and subject to applicable consent requirements.",
+        "This section does not indicate that advertising trackers are currently active."
+      ],
+      "thirdParty": [
+        "Some website features may rely on external providers supporting hosting, security, form processing, analytics, or other technical functions.",
+        "Where such providers use cookies or similar technologies, their role and the relevant tracking purposes should be identified in the website’s cookie information.",
+        "Third-party technologies remain subject to applicable privacy and consent requirements."
+      ],
+      "consent": [
+        "Where required by law, Vintora will request consent before enabling non-essential cookies or comparable technologies.",
+        "Visitors should be able to make an informed choice regarding the relevant categories.",
+        "Where a cookie preference tool is implemented, it may allow visitors to accept, reject, or manage optional technologies.",
+        "Consent may be withdrawn or changed through the available preference controls."
+      ],
+      "browser": [
+        "Most web browsers provide settings that allow users to view, restrict, block, or delete cookies.",
+        "Browser settings operate separately from any consent controls provided by the website.",
+        "Blocking certain technologies may affect features that rely on them."
+      ],
+      "duration": [
+        "A cookie’s lifespan depends on its function and technical configuration.",
+        "Session cookies generally expire when the relevant browsing session ends. Persistent cookies may remain for a defined period or until removed.",
+        "Specific cookie names, providers, purposes, and durations should be provided in the website’s current cookie inventory or preference interface."
+      ],
+      "personalData": [
+        "Information collected through cookies may constitute personal data under applicable data protection laws.",
+        "Depending on the technology, this may include device identifiers, IP addresses, browser details, selected settings, or information about website interactions.",
+        "Where personal data is processed, our <privacy>Privacy Notice</privacy> provides additional information about relevant rights and safeguards."
+      ],
+      "international": [
+        "Certain website technologies may involve providers operating in different countries.",
+        "Where cookie-related personal data is transferred internationally, applicable transfer requirements and safeguards must be observed."
+      ],
+      "changes": [
+        "This Notice may be updated when website features, technologies, service providers, or applicable legal requirements change.",
+        "The latest version will be published on the Vintora website at <site>vinotoraup.com</site>."
+      ],
+      "contact": [
+        "If you have questions about cookies, privacy preferences, or how related personal data is handled, please contact Vintora through the contact form on our <quote>Request a Quote</quote> page.",
+        "When submitting your enquiry, please provide sufficient details to help us understand your request. We will review privacy-related enquiries in accordance with applicable data protection requirements."
+      ]
     }
   }
 }

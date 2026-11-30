@@ -50,7 +50,7 @@ export default async function FaqGroups() {
             <div className="grid gap-8 md:gap-10 lg:grid-cols-[424fr_760fr] lg:gap-20">
               {/* Desktop: the title column sticks 24 px under the fixed
                   header while the list scrolls past. */}
-              <div className="flex flex-col items-start gap-5 md:gap-6 lg:sticky lg:top-[calc(var(--header-offset,106px)+24px)] lg:self-start">
+              <div className="space-y-5 md:space-y-6 lg:sticky lg:top-[calc(var(--header-offset,106px)+24px)] lg:self-start">
                 <RevealItem distance={0}>
                   <SectionTop
                     text={t(`${group.key}.sectionTop`)}

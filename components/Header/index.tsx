@@ -13,7 +13,7 @@ import {
   NavigationMenuList,
 } from '@/components/ui/navigation-menu';
 import { menu } from '@/data/menu';
-import { contactFormHref, contactFormId } from '@/data/contact';
+import { contactFormHref } from '@/data/contact';
 import LocaleSwitcher from '@/components/LocaleSwitcher';
 import ArrowRight16 from '@/components/Icons/ArrowRight16';
 
@@ -184,18 +184,7 @@ export default function Header() {
                   stagger(menu.length).className
                 )}
                 variant="secondary"
-                render={
-                  <Link
-                    href={contactFormHref}
-                    onClick={() => {
-                      if (pathname === '/lets-talk') {
-                        document
-                          .getElementById(contactFormId)
-                          ?.scrollIntoView();
-                      }
-                    }}
-                  />
-                }
+                render={<Link href={contactFormHref} />}
               >
                 {tHeader('quote')}
                 <ArrowRight16 color="currentColor" />

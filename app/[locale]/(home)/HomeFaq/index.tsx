@@ -42,7 +42,7 @@ export default async function HomeFaq() {
             right, the button sits under the title on the left. Row 1 is
             sized by the intro alone, so the button stays 24 px below it. */}
         <div className="grid gap-8 md:gap-10 lg:grid-cols-[424fr_760fr] lg:grid-rows-[auto_1fr] lg:gap-x-20 lg:gap-y-6">
-          <div className="flex flex-col items-start gap-5 md:gap-6 lg:col-start-1 lg:row-start-1">
+          <div className="space-y-5 md:space-y-6 lg:col-start-1 lg:row-start-1">
             <RevealItem distance={0}>
               <SectionTop text={t('sectionTop')} hasSeparator={false} />
             </RevealItem>

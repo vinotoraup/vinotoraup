@@ -9,6 +9,7 @@ export type MetaPage =
   | 'opportunities'
   | 'faq'
   | 'work-with-us'
+  | 'request-a-quote'
   | 'use-cases'
   | 'handoff'
   | 'people'

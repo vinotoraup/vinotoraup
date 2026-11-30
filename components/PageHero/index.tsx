@@ -12,7 +12,8 @@ const RISE = 8;
 type PageHeroProps = {
   /** H1 content. Wrap the highlighted part in a <span> (Secondary). */
   title: ReactNode;
-  description: ReactNode;
+  /** One paragraph, or several (16 px apart). */
+  description: ReactNode | ReactNode[];
   /** Optional CTA on the right; the intro keeps its 720 px width either way. */
   button?: { label: ReactNode; href: string };
   /** Background video; defaults to the home page one. */
@@ -48,10 +49,17 @@ export default function PageHero({
         </FadeUp>
 
         <div className="flex flex-wrap items-end justify-between gap-8">
-          <FadeUp distance={RISE}>
-            <Description className="max-w-154 text-lg leading-[120%] tracking-[-0.2px] lg:max-w-180 lg:text-2xl lg:leading-[110%] lg:tracking-[-0.5px]">
-              {description}
-            </Description>
+          <FadeUp distance={RISE} className="max-w-154 space-y-4 lg:max-w-180">
+            {(Array.isArray(description) ? description : [description]).map(
+              (paragraph, index) => (
+                <Description
+                  key={index}
+                  className="text-lg leading-[120%] tracking-[-0.2px] lg:text-2xl lg:leading-[110%] lg:tracking-[-0.5px]"
+                >
+                  {paragraph}
+                </Description>
+              )
+            )}
           </FadeUp>
 
           {button ? (

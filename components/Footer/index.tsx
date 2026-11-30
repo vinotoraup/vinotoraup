@@ -3,9 +3,8 @@
 import { animate, useReducedMotion } from 'motion/react';
 import * as m from 'motion/react-m';
 import { useTranslations } from 'next-intl';
-import { Link, usePathname } from '@/i18n/navigation';
+import { Link } from '@/i18n/navigation';
 import { footerColumns } from '@/data/menu';
-import { contactFormHref, contactFormId } from '@/data/contact';
 import ArrowUp from '@/components/Icons/ArrowUp';
 import Image from 'next/image';
 import Wordmark from './Wordmark';
@@ -19,7 +18,6 @@ export default function Footer() {
   const tMenu = useTranslations('Menu');
   const tFooter = useTranslations('Footer');
   const tLegal = useTranslations('Legal');
-  const pathname = usePathname();
   const reduceMotion = useReducedMotion();
 
   // Back to top: a smooth 800 ms scroll (instant for reduced motion).
@@ -84,17 +82,6 @@ export default function Footer() {
                         href={link.href}
                         // UI/Footer link: 20/110% desktop, 16/24 below.
                         className="group/link text-base leading-6 font-medium text-prime lg:text-xl lg:leading-[110%]"
-                        onClick={() => {
-                          // Already on the form's page: just scroll to it.
-                          if (
-                            link.href === contactFormHref &&
-                            pathname === '/lets-talk'
-                          ) {
-                            document
-                              .getElementById(contactFormId)
-                              ?.scrollIntoView();
-                          }
-                        }}
                       >
                         <span className={linkUnderline}>
                           {column.id === 'legal'
