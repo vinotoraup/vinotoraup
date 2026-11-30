@@ -1082,7 +1082,7 @@
     "journeys": {
       "browse": {
         "title": "Browse Available Positions",
-        "description": "Visit the Job Opportunities page to see current vacancies and learn about their responsibilities."
+        "description": "Visit the <link>Job Opportunities page</link> to see current vacancies and learn about their responsibilities."
       },
       "requirements": {
         "title": "Review the Requirements",
@@ -1090,7 +1090,7 @@
       },
       "apply": {
         "title": "Submit Your Application",
-        "description": "Complete the application form provided on the Job Opportunities page and include the requested information."
+        "description": "Complete the application form provided on the <link>Job Opportunities page</link> and include the requested information."
       }
     }
   },

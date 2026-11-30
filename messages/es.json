@@ -1082,7 +1082,7 @@
     "journeys": {
       "browse": {
         "title": "Consulta los puestos disponibles",
-        "description": "Visita la página de ofertas de empleo para ver las vacantes actuales y conocer sus responsabilidades."
+        "description": "Visita la <link>página de ofertas de empleo</link> para ver las vacantes actuales y conocer sus responsabilidades."
       },
       "requirements": {
         "title": "Revisa los requisitos",
@@ -1090,7 +1090,7 @@
       },
       "apply": {
         "title": "Envía tu candidatura",
-        "description": "Completa el formulario de candidatura de la página de ofertas de empleo e incluye la información solicitada."
+        "description": "Completa el formulario de candidatura de la <link>página de ofertas de empleo</link> e incluye la información solicitada."
       }
     }
   },

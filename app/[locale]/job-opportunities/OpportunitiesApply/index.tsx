@@ -1,5 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import { cn } from 'cn';
+import { Link } from '@/i18n/navigation';
 import Title from '@/components/Title';
 import Description from '@/components/Description';
 import SectionTop from '@/components/SectionTop';
@@ -77,9 +78,15 @@ export default async function OpportunitiesApply() {
 
               <Description className={cn('text-base leading-6', inverts)}>
                 {t.rich(`steps.${key}.description`, {
-                  // Button names inside the copy, e.g. Apply for This Role.
+                  // "Apply for This Role": medium weight, links to Request a
+                  // Quote; underlined, in the row's text colour.
                   strong: (chunks) => (
-                    <strong className="font-medium">{chunks}</strong>
+                    <Link
+                      href="/request-a-quote"
+                      className="inline font-medium underline underline-offset-4"
+                    >
+                      {chunks}
+                    </Link>
                   ),
                 })}
               </Description>

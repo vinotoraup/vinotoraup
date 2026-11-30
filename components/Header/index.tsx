@@ -151,7 +151,11 @@ export default function Header() {
             />
           </Link>
 
-          <div className="lg:max-xl:order-3 flex items-center gap-3">
+          {/* 1024–1279 px: logo left, languages right, the menu centred on
+              a second row (this group wraps under them). */}
+          <LocaleSwitcher className="hidden lg:max-xl:order-2 lg:max-xl:grid" />
+
+          <div className="lg:max-xl:order-3 lg:max-xl:w-full lg:max-xl:justify-center flex items-center gap-3">
             <div
               ref={menuRef}
               id="header-menu"
@@ -224,7 +228,8 @@ export default function Header() {
               </Button>
             </div>
 
-            <LocaleSwitcher className="max-lg:hidden" />
+            {/* From 1280 px: languages at the end of the single row. */}
+            <LocaleSwitcher className="max-xl:hidden" />
           </div>
 
           <div className="lg:hidden flex shrink-0 items-center gap-3">

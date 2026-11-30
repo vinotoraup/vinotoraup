@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { getTranslations } from 'next-intl/server';
 import Title from '@/components/Title';
 import Description from '@/components/Description';
@@ -28,6 +29,13 @@ const ROW_SLIDE = { mobile: 16, tabletUp: 40 };
 const QUOTE_GAP = 200;
 
 const departments = ['customerRelations', 'commercial', 'management'];
+
+// Photos in /images/testimonials, by department.
+const avatars: Record<string, string> = {
+  customerRelations: 'chloe',
+  commercial: 'ethan',
+  management: 'grace',
+};
 
 export default async function TestimonialsDepartments() {
   const t = await getTranslations('TestimonialsDepartments');
@@ -82,9 +90,20 @@ export default async function TestimonialsDepartments() {
                   <Title as="h4" className="mb-2 text-[28px] leading-[31px]">
                     {t(`departments.${key}.department`)}
                   </Title>
-                  <p className="text-base leading-6 font-medium text-secondary">
-                    {t(`departments.${key}.name`)}
-                  </p>
+                  {/* 48 px round photo left of the name, 12 px apart,
+                      vertically centred. */}
+                  <div className="flex items-center gap-3">
+                    <Image
+                      src={`/images/testimonials/${avatars[key]}.png`}
+                      alt=""
+                      width={48}
+                      height={48}
+                      className="size-12 shrink-0 rounded-full bg-tertiary object-cover"
+                    />
+                    <p className="text-base leading-6 font-medium text-secondary">
+                      {t(`departments.${key}.name`)}
+                    </p>
+                  </div>
                 </div>
 
                 <div>

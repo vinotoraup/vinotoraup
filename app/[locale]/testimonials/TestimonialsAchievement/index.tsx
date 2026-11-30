@@ -39,12 +39,13 @@ export default async function TestimonialsAchievement() {
       <div className="container">
         <RevealLine className="h-px w-full bg-prime/15 mb-8 md:mb-10 lg:mb-14" />
 
-        {/* Prime panel: padding 72/64 desktop, 64/48 below; 24 px corners.
+        {/* Prime panel: padding 72/64 desktop, 64/48 tablet, 40/24 phones;
+            24 px corners.
             440 / 616 columns on desktop (80 px apart), stacked below
             (32 px). */}
         <RevealScale
           duration={PANEL_DURATION}
-          className="grid gap-8 rounded-3xl bg-prime px-12 py-16 lg:grid-cols-[440fr_616fr] lg:gap-20 lg:px-16 lg:py-18"
+          className="grid gap-8 rounded-3xl bg-prime px-6 py-10 md:px-12 md:py-16 lg:grid-cols-[440fr_616fr] lg:gap-20 lg:px-16 lg:py-18"
         >
           <div>
             {/* 24 px below the tag. */}
@@ -56,10 +57,11 @@ export default async function TestimonialsAchievement() {
               />
             </RevealItem>
 
-            {/* Tablet/H2 (52/56, −1) in Background, on every breakpoint: the lg:
-                values override Title's desktop H2 size. 48 px below it on
-                desktop, where the icon follows. */}
-            <Title className="text-[52px] leading-14 tracking-[-1px] text-background lg:mb-12 lg:text-[52px] lg:leading-14 lg:tracking-[-1px]">
+            {/* In Background: Tablet/H2 (52/56, −1) on desktop and tablet,
+                36/40 (−0.8) on phones (Title's H2 there); the lg: values
+                override Title's desktop H2 size. 48 px below it on desktop,
+                where the icon follows. */}
+            <Title className="text-background lg:mb-12 lg:text-[52px] lg:leading-14 lg:tracking-[-1px]">
               <RevealWords parts={title} delay={TITLE_DELAY} />
             </Title>
 
@@ -86,16 +88,29 @@ export default async function TestimonialsAchievement() {
               delay={iconDelay}
               className="mb-5 border-b border-secondary pb-5"
             >
-              {/* H4 28/31 on every breakpoint. */}
-              <Title
-                as="h4"
-                className="mb-2 text-[28px] leading-[31px] text-background"
-              >
-                {t('journeyTitle')}
-              </Title>
-              <p className="text-sm leading-4 font-medium text-tertiary">
-                {t('journeyRole')}
-              </p>
+              {/* 64 px round photo (56 on phones) on the left, the title and roles on the
+                  right; 12 px apart, vertically centred. */}
+              <div className="flex items-center gap-3">
+                <Image
+                  src="/images/testimonials/charlotte.png"
+                  alt=""
+                  width={64}
+                  height={64}
+                  className="size-14 shrink-0 rounded-full bg-tertiary object-cover md:size-16"
+                />
+                <div>
+                  {/* H4 28/31 on every breakpoint. */}
+                  <Title
+                    as="h4"
+                    className="mb-2 text-[28px] leading-[31px] text-background"
+                  >
+                    {t('journeyTitle')}
+                  </Title>
+                  <p className="text-sm leading-4 font-medium text-tertiary">
+                    {t('journeyRole')}
+                  </p>
+                </div>
+              </div>
             </RevealItem>
 
             {/* Story: Body L 18/120%, Background; 20 px below. */}

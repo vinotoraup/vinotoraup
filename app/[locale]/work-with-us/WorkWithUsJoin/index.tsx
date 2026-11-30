@@ -93,7 +93,18 @@ export default async function WorkWithUsJoin() {
                 </div>
 
                 <Description className={cn('text-base leading-6', inverts)}>
-                  {t(`journeys.${key}.description`)}
+                  {t.rich(`journeys.${key}.description`, {
+                    // Underlined, in the row's text colour (it inverts on
+                    // hover with the rest of the row).
+                    link: (chunks) => (
+                      <Link
+                        href="/job-opportunities"
+                        className="inline underline underline-offset-4"
+                      >
+                        {chunks}
+                      </Link>
+                    ),
+                  })}
                 </Description>
               </RevealItem>
             ))}
