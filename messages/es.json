@@ -4,7 +4,7 @@
     "our-mission": "Nuestra misión",
     "services": "Servicios",
     "testimonials": "Testimonios",
-    "people": "Equipo"
+    "opportunities": "Ofertas de empleo"
   },
   "Header": {
     "quote": "Solicitar presupuesto"
@@ -84,6 +84,10 @@
     "testimonials": {
       "title": "Testimonios | Vintora",
       "description": "Historias y opiniones de quienes trabajan en Vintora sobre las responsabilidades diarias, los logros personales y las relaciones que se crean por el camino."
+    },
+    "opportunities": {
+      "title": "Ofertas de empleo | Vintora",
+      "description": "Oportunidades profesionales en Vintora en relaciones con clientes, ventas, administración y coordinación de equipos."
     }
   },
   "HomeHero": {
@@ -788,5 +792,196 @@
     "descriptionOne": "Cada trayectoria profesional es distinta. Lo importante es encontrar un puesto que encaje con tus intereses y te dé la oportunidad de descubrir lo que viene después.",
     "descriptionTwo": "Si estás preparado para un nuevo reto, echa un vistazo a los puestos disponibles en Vintora y encuentra el que mejor se adapte a ti.",
     "button": "Descubre los puestos disponibles"
+  },
+  "OpportunitiesHero": {
+    "titleStart": "Encuentra un puesto que te haga",
+    "titleHighlight": "avanzar",
+    "description": "¿Buscas un puesto que encaje con tus capacidades y ambiciones? Vintora ofrece oportunidades profesionales en relaciones con clientes, ventas, administración y coordinación de equipos. Descubre hasta dónde pueden llevarte tus intereses, conoce las distintas responsabilidades y encuentra el punto de partida adecuado para tu próxima etapa profesional.",
+    "button": "Por qué trabajar con nosotros"
+  },
+  "OpportunitiesOpenings": {
+    "sectionTop": "Vacantes actuales",
+    "titleOne": "Descubre dónde",
+    "titleTwo": "puedes marcar la diferencia",
+    "description": "Consulta los puestos destacados para conocer distintas funciones, sus responsabilidades y la cualificación que puede ayudarte a tener éxito.",
+    "apply": "Solicitar este puesto",
+    "roles": {
+      "customerRelations": {
+        "area": "Experiencia del cliente",
+        "title": "Agente de relaciones con clientes",
+        "summary": "Forma parte de la comunicación que hace posibles interacciones positivas con los clientes. Este puesto consiste en responder consultas, ofrecer la información adecuada y ayudar con las solicitudes de servicio del día a día.",
+        "details": "Te encontrarás con situaciones muy variadas que requieren escucha atenta, paciencia y la capacidad de explicar la información con claridad. El puesto ofrece una experiencia práctica en la comunicación con clientes y en los procesos que hay detrás de un servicio eficaz.",
+        "responsibilities": [
+          "Responder a las consultas de los clientes a través de los canales de comunicación establecidos, ofreciendo información precisa y útil.",
+          "Ayudar con solicitudes habituales, preguntas sobre cuentas y cuestiones generales del servicio conforme a las pautas establecidas.",
+          "Mantener un registro claro de las conversaciones, solicitudes y acciones de seguimiento correspondientes.",
+          "Identificar los asuntos que requieren atención adicional y derivarlos al departamento adecuado.",
+          "Contribuir a mantener unos estándares de servicio coherentes mediante una comunicación profesional y un manejo cuidadoso de la información."
+        ],
+        "candidate": [
+          "Buenas habilidades de comunicación oral y escrita.",
+          "Una actitud paciente, atenta y orientada al cliente.",
+          "Seguridad para atender consultas y encontrar soluciones prácticas.",
+          "Buenos hábitos de organización y atención al detalle.",
+          "Disposición para aprender nuevos procedimientos y adaptarse a situaciones desconocidas."
+        ]
+      },
+      "salesRepresentative": {
+        "area": "Ventas y relación con clientes",
+        "title": "Representante de ventas",
+        "summary": "Conecta con clientes potenciales, identifica sus intereses y presenta productos o servicios adecuados. Este puesto combina visión comercial y comunicación interpersonal, ideal para quien disfruta creando relaciones y hablando de ofertas personalizadas.",
+        "details": "Te encontrarás con expectativas muy distintas y aprenderás a afrontar cada conversación con claridad y seguridad. El puesto también implica contribuir a actividades comerciales más amplias y comprender los factores que influyen en las decisiones de compra.",
+        "responsibilities": [
+          "Comunicarte con clientes potenciales y actuales para entender sus intereses y necesidades.",
+          "Presentar con claridad los productos o servicios adecuados, explicando sus características y ventajas prácticas.",
+          "Atender las consultas iniciales, responder a las dudas habituales y derivar los asuntos más complejos cuando sea necesario.",
+          "Mantener un registro organizado de las interacciones con clientes y de las actividades comerciales.",
+          "Coordinarte con los compañeros en el seguimiento, las prioridades comerciales y las tareas en curso."
+        ],
+        "candidate": [
+          "Buenas habilidades interpersonales y de comunicación persuasiva.",
+          "Interés por las ventas, la relación con clientes y las actividades comerciales.",
+          "Buena capacidad de escucha y de comprender necesidades diferentes.",
+          "Una actitud proactiva ante las tareas y los objetivos asignados.",
+          "Buena gestión del tiempo, capacidad de adaptación y criterio profesional."
+        ]
+      },
+      "administrativeAssistant": {
+        "area": "Operaciones administrativas",
+        "title": "Asistente administrativo",
+        "summary": "Ayuda a mantener la organización y la precisión de las actividades internas esenciales. Este puesto se centra en la documentación, la gestión de la información y la coordinación de procesos administrativos habituales.",
+        "details": "Trabajarás con distintos tipos de registros y ayudarás a que las tareas diarias estén estructuradas y accesibles. Es un puesto ideal para quien disfruta del trabajo metódico, valora la precisión y encuentra satisfacción en mantener el orden entre bastidores.",
+        "responsibilities": [
+          "Preparar, organizar y mantener la documentación conforme a los procedimientos establecidos.",
+          "Actualizar los registros internos y revisar que la información sea precisa y completa.",
+          "Ayudar con la programación de agendas, la correspondencia administrativa y las tareas periódicas de oficina.",
+          "Coordinar la información necesaria entre departamentos para facilitar las operaciones habituales.",
+          "Detectar datos que faltan, informar de discrepancias y ayudar a mantener ordenados los procesos de documentación."
+        ],
+        "candidate": [
+          "Excelentes dotes organizativas y atención a la precisión.",
+          "Seguridad en el manejo de documentos, registros e información administrativa.",
+          "Conocimiento de las herramientas ofimáticas y de comunicación digital habituales.",
+          "Capacidad para priorizar tareas y cumplir plazos.",
+          "Un enfoque responsable y metódico ante la información confidencial o sensible."
+        ]
+      },
+      "teamLeader": {
+        "area": "Gestión y coordinación de equipos",
+        "title": "Líder de equipo",
+        "summary": "Asume un papel activo guiando a tus compañeros, coordinando las actividades diarias y manteniendo un entorno de trabajo organizado. Este puesto implica supervisar las responsabilidades asignadas, afrontar retos operativos y contribuir a una comunicación eficaz dentro del departamento.",
+        "details": "Supervisarás el rendimiento, detectarás áreas de mejora y ayudarás a los demás a desempeñar sus funciones. Este puesto está pensado para alguien con criterio, sensibilidad interpersonal y capacidad organizativa para asumir responsabilidades de supervisión.",
+        "responsibilities": [
+          "Coordinar las tareas diarias y ayudar a establecer prioridades claras en el equipo.",
+          "Ofrecer orientación práctica a los compañeros y ayudar con las dudas relacionadas con el trabajo.",
+          "Supervisar las actividades operativas, detectar problemas de rendimiento y comunicar las conclusiones relevantes.",
+          "Resolver los retos habituales, facilitar la resolución de problemas y derivar los asuntos cuando corresponda.",
+          "Contribuir a la coordinación del equipo, a dar comentarios constructivos y a aplicar los procedimientos de trabajo acordados."
+        ],
+        "candidate": [
+          "Experiencia en supervisión de equipos, coordinación o un puesto similar.",
+          "Buenas habilidades interpersonales y seguridad para guiar a los compañeros.",
+          "Buen criterio en la toma de decisiones y un enfoque estructurado para resolver problemas.",
+          "Capacidad para gestionar prioridades simultáneas y mantener una comunicación clara.",
+          "Comprensión de las expectativas de rendimiento, la responsabilidad y la conducta profesional."
+        ]
+      }
+    },
+    "responsibilitiesTitle": "Responsabilidades principales",
+    "candidateTitle": "Candidato ideal"
+  },
+  "OpportunitiesFit": {
+    "sectionTop": "Encuentra tu lugar",
+    "titleOne": "El puesto adecuado",
+    "titleTwo": "empieza por conocer tus fortalezas",
+    "lead": "Cada puesto requiere una combinación distinta de capacidades, intereses y experiencia profesional.",
+    "description": "Piensa en el tipo de trabajo que te gusta, las responsabilidades que te sientes capaz de asumir y los ámbitos que te gustaría conocer mejor. Revisar con atención cada puesto puede ayudarte a decidir dónde tu cualificación puede ser más relevante."
+  },
+  "OpportunitiesApply": {
+    "sectionTop": "Cómo presentar tu candidatura",
+    "titleOne": "Tres sencillos pasos",
+    "titleTwo": "para empezar",
+    "steps": {
+      "choose": {
+        "title": "Elige tu puesto",
+        "description": "Consulta las vacantes disponibles y revisa las funciones y los requisitos del puesto que te interesa."
+      },
+      "details": {
+        "title": "Completa tus datos",
+        "description": "Selecciona <strong>Solicitar este puesto</strong> para abrir el formulario. Introduce tus datos de contacto y adjunta tu CV."
+      },
+      "submit": {
+        "title": "Envía tu candidatura",
+        "description": "Comprueba que tus datos son correctos antes de enviarlos. Nos pondremos en contacto con las personas seleccionadas para la siguiente fase."
+      }
+    }
+  },
+  "OpportunitiesMore": {
+    "titleOne": "Hay más que tener en cuenta",
+    "titleTwo": "que el nombre del puesto",
+    "description": "Descubre cómo es la vida en Vintora, las distintas trayectorias que pueden seguir los empleados y lo que significa formar parte de nuestra empresa.",
+    "button": "Descubre cómo es trabajar en Vintora"
+  },
+  "ApplyDialog": {
+    "title": "Da el siguiente paso con Vintora",
+    "description": "¿Te interesa unirte a nuestro equipo? Completa el siguiente formulario para presentar tu candidatura al puesto elegido.",
+    "close": "Cerrar",
+    "form": {
+      "required": "(obligatorio)",
+      "fullName": {
+        "label": "Nombre completo",
+        "placeholder": "Introduce tu nombre completo",
+        "error": "Introduce tu nombre completo."
+      },
+      "email": {
+        "label": "Correo electrónico",
+        "placeholder": "Introduce tu correo electrónico",
+        "error": "Introduce un correo electrónico válido."
+      },
+      "phone": {
+        "label": "Teléfono",
+        "placeholder": "Introduce tu número de contacto",
+        "error": "Introduce tu número de teléfono."
+      },
+      "position": {
+        "label": "Puesto al que te postulas",
+        "placeholder": "Selecciona un puesto",
+        "error": "Elige un puesto."
+      },
+      "positions": {
+        "customerRelations": "Agente de relaciones con clientes",
+        "salesRepresentative": "Representante de ventas",
+        "administrativeAssistant": "Asistente administrativo",
+        "teamLeader": "Líder de equipo"
+      },
+      "optional": "(opcional)",
+      "cv": {
+        "label": "Sube tu CV",
+        "error": "Adjunta tu CV."
+      },
+      "portfolio": {
+        "label": "Portafolio o documento adicional"
+      },
+      "file": {
+        "button": "Elegir archivo",
+        "hint": "PDF, DOC o DOCX",
+        "formatError": "Elige un archivo PDF, DOC o DOCX.",
+        "sizeError": "El archivo debe pesar 5 MB como máximo."
+      },
+      "message": {
+        "label": "Información adicional",
+        "placeholder": "Cuéntanos cualquier otra cosa que quieras que sepamos sobre tu candidatura."
+      },
+      "consent": {
+        "label": "Consentimiento de privacidad",
+        "text": "Acepto el tratamiento de mis datos personales con fines de selección de personal, tal como se describe en el <privacy>Aviso de privacidad</privacy>.",
+        "error": "Debes aceptar el tratamiento de tus datos personales."
+      },
+      "submit": "Enviar candidatura"
+    },
+    "success": {
+      "title": "¡Candidatura recibida!",
+      "description": "Gracias por tu interés en Vintora. Tu candidatura se ha enviado. Si tu perfil encaja con los requisitos del puesto seleccionado, nuestro equipo de selección podrá ponerse en contacto contigo para informarte de los siguientes pasos."
+    }
   }
 }

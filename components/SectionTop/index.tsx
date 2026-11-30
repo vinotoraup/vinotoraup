@@ -3,9 +3,11 @@ import { cn } from 'cn';
 import Description from '@/components/Description';
 import { Separator } from '@/components/ui/separator';
 
-// Tag colours: `light` sits on light sections, `dark` on Prime ones.
+// Tag colours: `light` sits on light sections, `muted` on white cards
+// (Background fill), `dark` on Prime ones.
 const variants = {
   light: { badge: 'bg-white', square: 'bg-prime', text: 'text-prime' },
+  muted: { badge: 'bg-background', square: 'bg-prime', text: 'text-prime' },
   dark: {
     badge: 'bg-prime-hover',
     square: 'bg-additional',

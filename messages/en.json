@@ -4,7 +4,7 @@
     "our-mission": "Our Mission",
     "services": "Services",
     "testimonials": "Testimonials",
-    "people": "People"
+    "opportunities": "Job Opportunities"
   },
   "Header": {
     "quote": "Request a Quote"
@@ -84,6 +84,10 @@
     "testimonials": {
       "title": "Testimonials | Vintora",
       "description": "Stories and viewpoints from people at Vintora about daily responsibilities, personal achievements, and the relationships formed along the way."
+    },
+    "opportunities": {
+      "title": "Job Opportunities | Vintora",
+      "description": "Career opportunities at Vintora across customer relations, sales, administration, and team coordination."
     }
   },
   "HomeHero": {
@@ -788,5 +792,196 @@
     "descriptionOne": "Every professional journey is different. What matters is finding a role that matches your interests and gives you the chance to discover what comes next.",
     "descriptionTwo": "If you’re ready for a new challenge, take a look at the positions available at Vintora and find the one that suits you.",
     "button": "Discover Available Roles"
+  },
+  "OpportunitiesHero": {
+    "titleStart": "Find a Role That Moves",
+    "titleHighlight": "You Forward",
+    "description": "Looking for a position that matches your abilities and ambitions? Vintora offers career possibilities across customer relations, sales, administration, and team coordination. Explore where your interests could take you, learn more about different responsibilities, and find a suitable starting point for your next professional chapter.",
+    "button": "Why Work With Us"
+  },
+  "OpportunitiesOpenings": {
+    "sectionTop": "Current Openings",
+    "titleOne": "Discover Where",
+    "titleTwo": "You Could Make a Difference",
+    "description": "Browse the featured positions below to learn about different roles, their responsibilities, and the qualifications that may help you succeed.",
+    "apply": "Apply for This Role",
+    "roles": {
+      "customerRelations": {
+        "area": "Customer Experience",
+        "title": "Customer Relations Agent",
+        "summary": "Be part of the communication that shapes positive customer interactions. This position involves responding to enquiries, providing relevant information, and assisting with everyday service requests.",
+        "details": "You’ll encounter a variety of situations that require attentive listening, patience, and the ability to explain information clearly. The role offers practical exposure to customer communication and the processes behind effective service delivery.",
+        "responsibilities": [
+          "Respond to customer enquiries through designated communication channels, providing accurate, helpful information.",
+          "Assist with routine requests, account-related questions, and general service concerns within established guidelines.",
+          "Maintain clear records of conversations, requests, and relevant follow-up activities.",
+          "Identify matters requiring additional attention and refer them to the appropriate department.",
+          "Contribute to consistent service standards through professional communication and careful handling of information."
+        ],
+        "candidate": [
+          "Strong verbal and written communication abilities.",
+          "A patient, attentive, and customer-oriented approach.",
+          "Confidence in handling enquiries and finding practical solutions.",
+          "Good organisational habits and attention to detail.",
+          "Willingness to learn new procedures and adapt to unfamiliar situations."
+        ]
+      },
+      "salesRepresentative": {
+        "area": "Sales & Client Engagement",
+        "title": "Sales Representative",
+        "summary": "Engage with prospective customers, identify their interests, and communicate relevant products or services. This position combines commercial awareness with interpersonal communication, making it suitable for someone who enjoys building relationships and discussing tailored offerings.",
+        "details": "You’ll encounter varied customer expectations and learn how to approach conversations with clarity and confidence. The role also involves contributing to wider sales activities and understanding the factors that influence purchasing decisions.",
+        "responsibilities": [
+          "Communicate with prospective and existing customers to understand their interests and requirements.",
+          "Present relevant products or services clearly, explaining key features and practical benefits.",
+          "Handle initial enquiries, respond to common concerns, and direct more complex matters when necessary.",
+          "Maintain organised records of customer interactions and sales-related activities.",
+          "Coordinate with colleagues on follow-ups, commercial priorities, and ongoing assignments."
+        ],
+        "candidate": [
+          "Confident interpersonal and persuasive communication abilities.",
+          "An interest in sales, customer engagement, and commercial activities.",
+          "Strong listening skills and the ability to understand different customer needs.",
+          "A proactive attitude towards assigned tasks and objectives.",
+          "Good time management, adaptability, and professional judgement."
+        ]
+      },
+      "administrativeAssistant": {
+        "area": "Administrative Operations",
+        "title": "Administrative Assistant",
+        "summary": "Help maintain the organisation and accuracy of essential internal activities. This position focuses on documentation, information management, and coordinating routine administrative processes.",
+        "details": "You’ll work with various types of records and help keep everyday assignments structured and accessible. This role suits someone who enjoys methodical work, values precision, and takes satisfaction in maintaining order behind the scenes.",
+        "responsibilities": [
+          "Prepare, organise, and maintain documentation in accordance with established procedures.",
+          "Update internal records and review information for accuracy and completeness.",
+          "Assist with scheduling, administrative correspondence, and recurring office activities.",
+          "Coordinate relevant information between departments to facilitate routine operations.",
+          "Identify missing details, report discrepancies, and help maintain orderly documentation processes."
+        ],
+        "candidate": [
+          "Excellent organisational skills and attention to accuracy.",
+          "Confidence in handling documents, records, and administrative information.",
+          "Familiarity with common office software and digital communication tools.",
+          "Ability to prioritise assignments and manage deadlines effectively.",
+          "A responsible, methodical approach to confidential or sensitive information."
+        ]
+      },
+      "teamLeader": {
+        "area": "Team Management & Coordination",
+        "title": "Team Leader",
+        "summary": "Take an active role in guiding colleagues, coordinating daily activities, and maintaining an organised working environment. This position involves overseeing assigned responsibilities, addressing operational challenges, and contributing to effective communication within the department.",
+        "details": "You’ll monitor performance, identify areas for improvement, and help others navigate their duties. This role is designed for someone with the judgment, interpersonal awareness, and organizational ability to handle supervisory responsibilities.",
+        "responsibilities": [
+          "Coordinate daily assignments and help establish clear priorities across the team.",
+          "Provide practical guidance to colleagues and assist with work-related questions.",
+          "Monitor operational activities, identify performance concerns, and communicate relevant findings.",
+          "Address routine challenges, facilitate problem-solving, and escalate matters when appropriate.",
+          "Contribute to team coordination, constructive feedback, and implementing agreed working procedures."
+        ],
+        "candidate": [
+          "Relevant experience in team supervision, coordination, or a comparable role.",
+          "Strong interpersonal abilities and confidence in guiding colleagues.",
+          "Sound decision-making and a structured approach to resolving challenges.",
+          "Ability to manage competing priorities and maintain clear communication.",
+          "An understanding of performance expectations, accountability, and professional conduct."
+        ]
+      }
+    },
+    "responsibilitiesTitle": "Key Responsibilities",
+    "candidateTitle": "Ideal Candidate"
+  },
+  "OpportunitiesFit": {
+    "sectionTop": "Find Your Fit",
+    "titleOne": "The Right Position",
+    "titleTwo": "Starts With Knowing Your Strengths",
+    "lead": "Every role calls for a different combination of abilities, interests, and professional experience.",
+    "description": "Consider the type of work you enjoy, the responsibilities you’re comfortable taking on, and the areas you’d like to understand better. Reviewing each position carefully can help you decide where your qualifications may be most relevant."
+  },
+  "OpportunitiesApply": {
+    "sectionTop": "How to Apply",
+    "titleOne": "Three Simple Steps",
+    "titleTwo": "to Get Started",
+    "steps": {
+      "choose": {
+        "title": "Choose Your Position",
+        "description": "Browse the available vacancies and review the duties and requirements of the role that interests you."
+      },
+      "details": {
+        "title": "Complete Your Details",
+        "description": "Select <strong>Apply for This Role</strong> to open the application form. Enter your contact information and attach your CV."
+      },
+      "submit": {
+        "title": "Submit Your Application",
+        "description": "Check that your details are accurate before sending them. Candidates selected for further consideration may be contacted about the next stage."
+      }
+    }
+  },
+  "OpportunitiesMore": {
+    "titleOne": "There’s More to Consider",
+    "titleTwo": "Than the Job Title",
+    "description": "Learn more about life at Vintora, the different paths employees may pursue, and what it means to become part of our company.",
+    "button": "Learn About Working at Vintora"
+  },
+  "ApplyDialog": {
+    "title": "Take the Next Step With Vintora",
+    "description": "Interested in joining our team? Complete the form below to apply for your chosen position.",
+    "close": "Close",
+    "form": {
+      "required": "(required)",
+      "fullName": {
+        "label": "Full Name",
+        "placeholder": "Enter your full name",
+        "error": "Please enter your full name."
+      },
+      "email": {
+        "label": "Email Address",
+        "placeholder": "Enter your email address",
+        "error": "Please enter a valid email address."
+      },
+      "phone": {
+        "label": "Phone Number",
+        "placeholder": "Enter your contact number",
+        "error": "Please enter your phone number."
+      },
+      "position": {
+        "label": "Position Applied For",
+        "placeholder": "Select a position",
+        "error": "Please choose a position."
+      },
+      "positions": {
+        "customerRelations": "Customer Relations Agent",
+        "salesRepresentative": "Sales Representative",
+        "administrativeAssistant": "Administrative Assistant",
+        "teamLeader": "Team Leader"
+      },
+      "optional": "(optional)",
+      "cv": {
+        "label": "Upload Your CV",
+        "error": "Please attach your CV."
+      },
+      "portfolio": {
+        "label": "Portfolio or Supporting Document"
+      },
+      "file": {
+        "button": "Choose File",
+        "hint": "PDF, DOC, or DOCX",
+        "formatError": "Please choose a PDF, DOC or DOCX file.",
+        "sizeError": "The file must be 5 MB or smaller."
+      },
+      "message": {
+        "label": "Additional Information",
+        "placeholder": "Tell us anything else you’d like us to know about your application."
+      },
+      "consent": {
+        "label": "Privacy Consent",
+        "text": "I agree to the processing of my personal data for recruitment purposes as described in the <privacy>Privacy Notice</privacy>.",
+        "error": "Please agree to the processing of your personal data."
+      },
+      "submit": "Submit Application"
+    },
+    "success": {
+      "title": "Application Received!",
+      "description": "Thank you for your interest in Vintora. Your application has been submitted. If your profile matches the requirements of the selected position, our recruitment team may contact you regarding the next steps."
+    }
   }
 }

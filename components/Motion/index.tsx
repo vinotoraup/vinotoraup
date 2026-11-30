@@ -2,6 +2,7 @@
 
 import {
   Fragment,
+  useId,
   useRef,
   useSyncExternalStore,
   type ComponentPropsWithoutRef,
@@ -487,5 +488,65 @@ export function Magnetic({ children, max = 6, className }: MagneticProps) {
     >
       {children}
     </m.div>
+  );
+}
+
+type ScrollDrawProps = {
+  viewBox: string;
+  /** Path data; may hold many segments. */
+  d: string;
+  stroke: string;
+  strokeWidth: number;
+  /** Optional clip rectangle, as in the source SVG. */
+  clip?: { x: number; y: number; width: number; height: number };
+  className?: string;
+};
+
+/**
+ * An outline illustration that draws itself with scroll (scrub): empty as
+ * it enters at the bottom of the viewport, complete once it reaches the
+ * middle. Phones and reduced-motion users get the finished drawing (no
+ * scroll-linked motion there).
+ */
+export function ScrollDraw({
+  viewBox,
+  d,
+  stroke,
+  strokeWidth,
+  clip,
+  className,
+}: ScrollDrawProps) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const clipId = useId();
+  const reduceMotion = useReducedMotion();
+  const enabled = useIsTabletUp() && !reduceMotion;
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ['start end', 'center center'],
+  });
+  const pathLength = useTransform(scrollYProgress, [0, 1], [0, 1]);
+
+  return (
+    // useScroll tracks an HTML element, so the ref sits on a wrapper.
+    <span ref={ref} className={className} aria-hidden>
+      <svg viewBox={viewBox} fill="none" className="block size-full">
+        {clip ? (
+          <defs>
+            <clipPath id={clipId}>
+              <rect {...clip} />
+            </clipPath>
+          </defs>
+        ) : null}
+        <g clipPath={clip ? `url(#${clipId})` : undefined}>
+          <m.path
+            d={d}
+            stroke={stroke}
+            strokeWidth={strokeWidth}
+            strokeMiterlimit={10}
+            style={{ pathLength: enabled ? pathLength : 1 }}
+          />
+        </g>
+      </svg>
+    </span>
   );
 }
