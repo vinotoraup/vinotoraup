@@ -9,7 +9,7 @@ import {
   RevealWords,
 } from '@/components/Motion';
 import { wordsDuration } from '@/components/Motion/timing';
-import Diamond from './Diamond';
+import Diamond from '@/components/Diamond';
 
 // Find Your Fit. Duplicated from the home About block ("Talent, Progress,
 // and Possibilities"): a lead paragraph in Body L Secondary, then one in

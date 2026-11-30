@@ -7,6 +7,8 @@ export type MetaPage =
   | 'services'
   | 'testimonials'
   | 'opportunities'
+  | 'faq'
+  | 'work-with-us'
   | 'use-cases'
   | 'handoff'
   | 'people'

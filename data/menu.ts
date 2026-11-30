@@ -11,6 +11,8 @@ export const menu: MenuItem[] = [
   { id: 'services', href: '/services', label: 'Services' },
   { id: 'testimonials', href: '/testimonials', label: 'Testimonials' },
   { id: 'opportunities', href: '/opportunities', label: 'Job Opportunities' },
+  { id: 'faq', href: '/faq', label: 'FAQ' },
+  { id: 'work-with-us', href: '/work-with-us', label: 'Work With Us' },
 ];
 
 export const legalMenu: MenuItem[] = [

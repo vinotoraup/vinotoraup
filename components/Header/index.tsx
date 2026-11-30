@@ -158,9 +158,17 @@ export default function Header() {
                     <NavigationMenuItem key={item.id} {...stagger(index)}>
                       <NavigationMenuLink
                         active={pathname === item.href}
-                        className="py-2 text-base leading-4 font-normal tracking-[-0.3px] text-prime transition-all duration-150 hover:text-secondary"
+                        className="gap-1.5 py-2 text-base leading-4 font-normal tracking-[-0.3px] text-prime transition-all duration-150 hover:text-secondary"
                         render={<Link href={item.href} />}
                       >
+                        {/* Active page: 6 px Prime square before the label,
+                            6 px from it, vertically centred. */}
+                        {pathname === item.href ? (
+                          <span
+                            aria-hidden
+                            className="size-1.5 shrink-0 bg-prime"
+                          />
+                        ) : null}
                         {tMenu(item.id)}
                       </NavigationMenuLink>
                     </NavigationMenuItem>

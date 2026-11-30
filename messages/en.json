@@ -4,7 +4,9 @@
     "our-mission": "Our Mission",
     "services": "Services",
     "testimonials": "Testimonials",
-    "opportunities": "Job Opportunities"
+    "opportunities": "Job Opportunities",
+    "faq": "FAQ",
+    "work-with-us": "Work With Us"
   },
   "Header": {
     "quote": "Request a Quote"
@@ -88,6 +90,14 @@
     "opportunities": {
       "title": "Job Opportunities | Vintora",
       "description": "Career opportunities at Vintora across customer relations, sales, administration, and team coordination."
+    },
+    "faq": {
+      "title": "FAQ | Vintora",
+      "description": "Answers about available roles, application requirements, working arrangements, and professional development at Vintora."
+    },
+    "work-with-us": {
+      "title": "Work With Us | Vintora",
+      "description": "Build a career at Vintora in customer experience, sales, and business operations."
     }
   },
   "HomeHero": {
@@ -921,6 +931,194 @@
     "titleTwo": "Than the Job Title",
     "description": "Learn more about life at Vintora, the different paths employees may pursue, and what it means to become part of our company.",
     "button": "Learn About Working at Vintora"
+  },
+  "FaqHero": {
+    "titleStart": "Everything You Need to Know",
+    "titleHighlight": "About Vintora",
+    "description": "Find useful information about available roles, application requirements, working arrangements, and professional development at Vintora."
+  },
+  "FaqGroups": {
+    "positions": {
+      "sectionTop": "Available Positions",
+      "titleOne": "Find a Role",
+      "titleTwo": "That Fits Your Interests",
+      "questions": {
+        "types": {
+          "question": "What types of positions are available at Vintora?",
+          "answer": "Roles may include customer relations, sales, administration, and team coordination. Visit our <link>vacancies page</link> for current openings."
+        },
+        "skills": {
+          "question": "What skills does Vintora look for in candidates?",
+          "answer": "Communication, adaptability, and a responsible attitude are valuable across many roles. Specific requirements vary by position."
+        },
+        "otherField": {
+          "question": "Can I apply for a position outside my previous field?",
+          "answer": "You can apply for vacancies that match your interests and qualifications. Relevant experience and other requirements are specified in each listing."
+        }
+      }
+    },
+    "applications": {
+      "sectionTop": "Applications & Recruitment",
+      "titleOne": "From Interest",
+      "titleTwo": "to Application",
+      "questions": {
+        "howToApply": {
+          "question": "How can I apply for a position?",
+          "answer": "Visit our <link>Job Opportunities page</link>, select a suitable position, and complete the application form with the required details."
+        },
+        "afterApplying": {
+          "question": "What happens after I submit my application?",
+          "answer": "Applications are reviewed against the relevant role requirements. Candidates selected for the next stage will be contacted with further details."
+        },
+        "several": {
+          "question": "Can I apply for more than one vacancy?",
+          "answer": "You may express interest in multiple positions. Clearly indicate the roles you wish to be considered for."
+        }
+      }
+    },
+    "working": {
+      "sectionTop": "Working at Vintora",
+      "titleOne": "A Closer Look",
+      "titleTwo": "at Professional Life",
+      "questions": {
+        "remote": {
+          "question": "Are positions remote or office-based?",
+          "answer": "Working arrangements depend on the role. Check the vacancy description for information about the location and format."
+        },
+        "leadership": {
+          "question": "Are there opportunities to move into leadership roles?",
+          "answer": "Employees may be considered for supervisory positions, including Team Leader, depending on their qualifications, performance, and available vacancies."
+        },
+        "environment": {
+          "question": "What can I expect from the working environment?",
+          "answer": "Vintora values constructive communication, mutual respect, and a responsible approach to everyday responsibilities."
+        },
+        "training": {
+          "question": "Does Vintora provide professional training?",
+          "answer": "Learning requirements vary between positions. Details of any role-specific training or development arrangements should be confirmed during recruitment."
+        }
+      }
+    }
+  },
+  "FaqJoin": {
+    "titleOne": "Find Your Place",
+    "titleTwo": "at Vintora",
+    "description": "Interested in joining our organisation? Browse current vacancies to learn more about individual positions, or introduce yourself through our application form.",
+    "button": "View Current Vacancies",
+    "secondaryButton": "Submit Your Application"
+  },
+  "WorkWithUsHero": {
+    "titleStart": "Your Ambition",
+    "titleHighlight": "Has a Place Here",
+    "description": "A fulfilling career is about finding work that challenges you, broadens your perspective, and inspires you to aim higher. We welcome motivated individuals who want to gain practical industry knowledge and explore new possibilities in customer experience, sales, and business operations.",
+    "button": "Find Your Next Role"
+  },
+  "WorkWithUsCulture": {
+    "sectionTop": "Life at Vintora",
+    "titleOne": "A Workplace",
+    "titleTwo": "Shaped by Everyday Connections",
+    "descriptionOne": "A company’s atmosphere is defined by more than its daily activities. It’s found in how colleagues communicate, handle unexpected situations, and contribute to common objectives.",
+    "descriptionTwo": "We value an open-minded attitude, constructive feedback, and the ability to work with others towards practical solutions.",
+    "guidesTitle": "What Matters in Our Working Culture?",
+    "guides": {
+      "communication": {
+        "title": "Open Communication",
+        "description": "Sharing ideas, asking relevant questions, and exchanging feedback help build understanding across departments."
+      },
+      "responsibility": {
+        "title": "Personal Responsibility",
+        "description": "We appreciate a thoughtful approach to assignments, attention to commitments, and the ability to make informed decisions."
+      },
+      "encouragement": {
+        "title": "Mutual Encouragement",
+        "description": "Acknowledging achievements and offering guidance when needed can make everyday collaboration more rewarding."
+      }
+    }
+  },
+  "WorkWithUsDevelopment": {
+    "sectionTop": "Professional Development",
+    "titleOne": "Turn Knowledge",
+    "titleTwo": "Into Capability",
+    "descriptionOne": "Every assignment offers a chance to understand something new. At Vintora, we recognise the value of practical learning and developing abilities that remain relevant as responsibilities change.",
+    "descriptionTwo": "Working across customer-facing and operational functions can introduce employees to new challenges, industry practices, and professional disciplines.",
+    "journeys": {
+      "expertise": {
+        "title": "Build Practical Expertise",
+        "description": "Become familiar with industry processes, communication techniques, and the requirements of your chosen field."
+      },
+      "perspective": {
+        "title": "Broaden Your Perspective",
+        "description": "Gain insight into how various departments contribute to commercial objectives and how their activities relate to one another."
+      },
+      "confidence": {
+        "title": "Strengthen Your Confidence",
+        "description": "Approach unfamiliar situations with greater independence as your understanding and capabilities develop."
+      }
+    }
+  },
+  "WorkWithUsPaths": {
+    "sectionTop": "Career Paths at Vintora",
+    "titleOne": "More Than",
+    "titleTwo": "One Way Forward",
+    "descriptionOne": "Your first position doesn’t have to determine your entire professional future. Different roles call for different abilities, and discovering where your interests lie can be an important part of building a lasting career.",
+    "descriptionTwo": "Vintora recognises several possible directions for professional advancement.",
+    "lines": {
+      "specialist": {
+        "title": "Specialist Expertise",
+        "description": "Deepen your knowledge within a particular function and develop the capabilities needed to handle more demanding assignments."
+      },
+      "leadership": {
+        "title": "Team Leadership",
+        "description": "For those interested in guiding others, supervisory positions such as Team Leader may offer a chance to coordinate colleagues, oversee activities, and take on wider accountability."
+      },
+      "management": {
+        "title": "Operational Management",
+        "description": "Experience across departments can provide a foundation for pursuing broader coordination and managerial responsibilities."
+      }
+    }
+  },
+  "WorkWithUsJoin": {
+    "sectionTop": "How to Join Vintora",
+    "titleOne": "Find the Right Fit",
+    "titleTwo": "for Your Next Move",
+    "description": "Interested in joining our organisation? Start by reviewing our current openings and identifying a position that suits your background and interests.",
+    "button": "View Available Vacancies",
+    "journeys": {
+      "browse": {
+        "title": "Browse Available Positions",
+        "description": "Visit the Job Opportunities page to see current vacancies and learn about their responsibilities."
+      },
+      "requirements": {
+        "title": "Review the Requirements",
+        "description": "Check the qualifications, relevant abilities, and working arrangements associated with your preferred role."
+      },
+      "apply": {
+        "title": "Submit Your Application",
+        "description": "Complete the application form provided on the Job Opportunities page and include the requested information."
+      }
+    }
+  },
+  "WorkWithUsNext": {
+    "sectionTop": "What Happens Next?",
+    "titleOne": "From Application",
+    "titleTwo": "to First Contact",
+    "descriptionOne": "Once you’ve submitted your details, we'll consider your application against the requirements of the selected position.",
+    "descriptionTwo": "Candidates whose profiles match the recruitment criteria may be contacted to discuss their background, interests, and potential next steps.",
+    "quote": "We encourage applicants to review each vacancy carefully and provide accurate information about their qualifications."
+  },
+  "WorkWithUsCta": {
+    "join": {
+      "titleOne": "Ready to",
+      "titleTwo": "Make Your Move?",
+      "description": "New responsibilities, unfamiliar challenges, and fresh ambitions can all shape what comes next. If you’re interested in contributing to Vintora, explore roles that match your professional goals.",
+      "button": "See Current Openings"
+    },
+    "partner": {
+      "titleOne": "Interested in",
+      "titleTwo": "Working With Vintora?",
+      "description": "If you’re considering an external partner for your operations, we’d be pleased to learn more about your requirements and discuss potential cooperation.",
+      "button": "Discuss Your Business Needs"
+    }
   },
   "ApplyDialog": {
     "title": "Take the Next Step With Vintora",

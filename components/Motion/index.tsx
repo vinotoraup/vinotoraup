@@ -190,6 +190,8 @@ type RevealClipProps = ComponentPropsWithoutRef<typeof m.div> & {
   duration?: number;
   /** Wipe from the bottom up (default) or from the left. */
   from?: 'bottom' | 'left';
+  /** Below 1024 px, fade up 16 px instead of wiping. */
+  fadeUpBelowDesktop?: boolean;
 };
 
 /**
@@ -202,9 +204,12 @@ export function RevealClip({
   delay = 0,
   duration = 600,
   from = 'bottom',
+  fadeUpBelowDesktop = false,
   ...props
 }: RevealClipProps) {
   const reduceMotion = useReducedMotion();
+  const isDesktop = useIsDesktop();
+  const fadeUpInstead = fadeUpBelowDesktop && !isDesktop;
   const transition = {
     duration: ms(duration),
     ease: 'easeOut' as const,
@@ -213,21 +218,29 @@ export function RevealClip({
 
   return (
     <m.div
+      // The first render can't know the breakpoint (it matches the server);
+      // remount once it does, so the right hidden state applies.
+      key={fadeUpBelowDesktop ? String(isDesktop) : undefined}
       variants={
-        reduceMotion
+        fadeUpInstead
           ? {
-              hidden: { opacity: 0 },
-              visible: { opacity: 1, transition },
+              hidden: { opacity: 0, y: DISTANCE },
+              visible: { opacity: 1, y: 0, transition },
             }
-          : {
-              hidden: {
-                clipPath:
-                  from === 'left'
-                    ? 'inset(0% 100% 0% 0%)'
-                    : 'inset(100% 0% 0% 0%)',
-              },
-              visible: { clipPath: 'inset(0% 0% 0% 0%)', transition },
-            }
+          : reduceMotion
+            ? {
+                hidden: { opacity: 0 },
+                visible: { opacity: 1, transition },
+              }
+            : {
+                hidden: {
+                  clipPath:
+                    from === 'left'
+                      ? 'inset(0% 100% 0% 0%)'
+                      : 'inset(100% 0% 0% 0%)',
+                },
+                visible: { clipPath: 'inset(0% 0% 0% 0%)', transition },
+              }
       }
       {...props}
     />
@@ -377,6 +390,23 @@ export function useIsTabletUp() {
   return useSyncExternalStore(
     subscribe,
     () => window.matchMedia(tabletUp).matches,
+    () => false
+  );
+}
+
+const desktopUp = '(min-width: 1024px)';
+
+function subscribeDesktop(onChange: () => void) {
+  const media = window.matchMedia(desktopUp);
+  media.addEventListener('change', onChange);
+  return () => media.removeEventListener('change', onChange);
+}
+
+/** True from 1024 px up. Always false on the server and first render. */
+export function useIsDesktop() {
+  return useSyncExternalStore(
+    subscribeDesktop,
+    () => window.matchMedia(desktopUp).matches,
     () => false
   );
 }

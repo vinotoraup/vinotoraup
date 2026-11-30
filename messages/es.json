@@ -4,7 +4,9 @@
     "our-mission": "Nuestra misión",
     "services": "Servicios",
     "testimonials": "Testimonios",
-    "opportunities": "Ofertas de empleo"
+    "opportunities": "Ofertas de empleo",
+    "faq": "FAQ",
+    "work-with-us": "Trabaja con nosotros"
   },
   "Header": {
     "quote": "Solicitar presupuesto"
@@ -88,6 +90,14 @@
     "opportunities": {
       "title": "Ofertas de empleo | Vintora",
       "description": "Oportunidades profesionales en Vintora en relaciones con clientes, ventas, administración y coordinación de equipos."
+    },
+    "faq": {
+      "title": "Preguntas frecuentes | Vintora",
+      "description": "Respuestas sobre los puestos disponibles, los requisitos de candidatura, las modalidades de trabajo y el desarrollo profesional en Vintora."
+    },
+    "work-with-us": {
+      "title": "Trabaja con nosotros | Vintora",
+      "description": "Desarrolla tu carrera en Vintora en experiencia del cliente, ventas y operaciones empresariales."
     }
   },
   "HomeHero": {
@@ -921,6 +931,194 @@
     "titleTwo": "que el nombre del puesto",
     "description": "Descubre cómo es la vida en Vintora, las distintas trayectorias que pueden seguir los empleados y lo que significa formar parte de nuestra empresa.",
     "button": "Descubre cómo es trabajar en Vintora"
+  },
+  "FaqHero": {
+    "titleStart": "Todo lo que necesitas saber",
+    "titleHighlight": "sobre Vintora",
+    "description": "Encuentra información útil sobre los puestos disponibles, los requisitos de candidatura, las modalidades de trabajo y el desarrollo profesional en Vintora."
+  },
+  "FaqGroups": {
+    "positions": {
+      "sectionTop": "Puestos disponibles",
+      "titleOne": "Encuentra un puesto",
+      "titleTwo": "que encaje con tus intereses",
+      "questions": {
+        "types": {
+          "question": "¿Qué tipos de puestos ofrece Vintora?",
+          "answer": "Los puestos pueden incluir relaciones con clientes, ventas, administración y coordinación de equipos. Consulta nuestra <link>página de vacantes</link> para ver las ofertas actuales."
+        },
+        "skills": {
+          "question": "¿Qué habilidades busca Vintora en los candidatos?",
+          "answer": "La comunicación, la capacidad de adaptación y una actitud responsable son valiosas en muchos puestos. Los requisitos concretos varían según el puesto."
+        },
+        "otherField": {
+          "question": "¿Puedo optar a un puesto fuera de mi ámbito anterior?",
+          "answer": "Puedes presentar tu candidatura a las vacantes que encajen con tus intereses y tu cualificación. La experiencia necesaria y otros requisitos se indican en cada oferta."
+        }
+      }
+    },
+    "applications": {
+      "sectionTop": "Candidaturas y selección",
+      "titleOne": "Del interés",
+      "titleTwo": "a la candidatura",
+      "questions": {
+        "howToApply": {
+          "question": "¿Cómo puedo presentar mi candidatura?",
+          "answer": "Visita nuestra <link>página de ofertas de empleo</link>, elige un puesto adecuado y completa el formulario con los datos solicitados."
+        },
+        "afterApplying": {
+          "question": "¿Qué ocurre después de enviar mi candidatura?",
+          "answer": "Las candidaturas se revisan según los requisitos del puesto correspondiente. Nos pondremos en contacto con las personas seleccionadas para la siguiente fase y les daremos más detalles."
+        },
+        "several": {
+          "question": "¿Puedo presentarme a más de una vacante?",
+          "answer": "Puedes mostrar interés por varios puestos. Indica claramente a cuáles quieres optar."
+        }
+      }
+    },
+    "working": {
+      "sectionTop": "Trabajar en Vintora",
+      "titleOne": "Una mirada más cercana",
+      "titleTwo": "a la vida profesional",
+      "questions": {
+        "remote": {
+          "question": "¿Los puestos son en remoto o presenciales?",
+          "answer": "La modalidad de trabajo depende del puesto. Consulta la descripción de la vacante para conocer la ubicación y el formato."
+        },
+        "leadership": {
+          "question": "¿Hay oportunidades de acceder a puestos de liderazgo?",
+          "answer": "Los empleados pueden optar a puestos de supervisión, como Líder de equipo, en función de su cualificación, su rendimiento y las vacantes disponibles."
+        },
+        "environment": {
+          "question": "¿Cómo es el entorno de trabajo?",
+          "answer": "Vintora valora la comunicación constructiva, el respeto mutuo y un enfoque responsable de las tareas diarias."
+        },
+        "training": {
+          "question": "¿Ofrece Vintora formación profesional?",
+          "answer": "Las necesidades de formación varían según el puesto. Los detalles sobre la formación o el desarrollo específicos de cada puesto se confirmarán durante el proceso de selección."
+        }
+      }
+    }
+  },
+  "FaqJoin": {
+    "titleOne": "Encuentra tu lugar",
+    "titleTwo": "en Vintora",
+    "description": "¿Te interesa unirte a nuestra organización? Consulta las vacantes actuales para conocer cada puesto o preséntate a través de nuestro formulario de candidatura.",
+    "button": "Ver vacantes actuales",
+    "secondaryButton": "Enviar candidatura"
+  },
+  "WorkWithUsHero": {
+    "titleStart": "Tu ambición",
+    "titleHighlight": "tiene un lugar aquí",
+    "description": "Una carrera plena consiste en encontrar un trabajo que te suponga un reto, amplíe tu perspectiva y te anime a llegar más lejos. Damos la bienvenida a personas motivadas que quieran adquirir conocimientos prácticos del sector y explorar nuevas posibilidades en experiencia del cliente, ventas y operaciones empresariales.",
+    "button": "Encuentra tu próximo puesto"
+  },
+  "WorkWithUsCulture": {
+    "sectionTop": "La vida en Vintora",
+    "titleOne": "Un lugar de trabajo",
+    "titleTwo": "construido con relaciones diarias",
+    "descriptionOne": "El ambiente de una empresa va más allá de sus actividades diarias. Se nota en cómo se comunican los compañeros, cómo afrontan los imprevistos y cómo contribuyen a los objetivos comunes.",
+    "descriptionTwo": "Valoramos una actitud abierta, los comentarios constructivos y la capacidad de trabajar con otras personas para encontrar soluciones prácticas.",
+    "guidesTitle": "¿Qué importa en nuestra cultura de trabajo?",
+    "guides": {
+      "communication": {
+        "title": "Comunicación abierta",
+        "description": "Compartir ideas, hacer las preguntas adecuadas e intercambiar opiniones ayuda a crear entendimiento entre departamentos."
+      },
+      "responsibility": {
+        "title": "Responsabilidad personal",
+        "description": "Valoramos un enfoque reflexivo de las tareas, el cumplimiento de los compromisos y la capacidad de tomar decisiones informadas."
+      },
+      "encouragement": {
+        "title": "Apoyo mutuo",
+        "description": "Reconocer los logros y orientar cuando hace falta hace que la colaboración diaria sea más gratificante."
+      }
+    }
+  },
+  "WorkWithUsDevelopment": {
+    "sectionTop": "Desarrollo profesional",
+    "titleOne": "Convierte el conocimiento",
+    "titleTwo": "en capacidad",
+    "descriptionOne": "Cada tarea es una oportunidad para aprender algo nuevo. En Vintora valoramos el aprendizaje práctico y el desarrollo de capacidades que siguen siendo útiles a medida que cambian las responsabilidades.",
+    "descriptionTwo": "Trabajar en funciones de atención al cliente y operativas puede acercar a los empleados a nuevos retos, prácticas del sector y disciplinas profesionales.",
+    "journeys": {
+      "expertise": {
+        "title": "Adquiere experiencia práctica",
+        "description": "Familiarízate con los procesos del sector, las técnicas de comunicación y los requisitos del ámbito que elijas."
+      },
+      "perspective": {
+        "title": "Amplía tu perspectiva",
+        "description": "Descubre cómo contribuyen los distintos departamentos a los objetivos comerciales y cómo se relacionan sus actividades."
+      },
+      "confidence": {
+        "title": "Gana confianza",
+        "description": "Afronta situaciones nuevas con más autonomía a medida que crecen tus conocimientos y capacidades."
+      }
+    }
+  },
+  "WorkWithUsPaths": {
+    "sectionTop": "Trayectorias profesionales en Vintora",
+    "titleOne": "Más de",
+    "titleTwo": "un camino para avanzar",
+    "descriptionOne": "Tu primer puesto no tiene por qué determinar todo tu futuro profesional. Cada puesto requiere capacidades distintas, y descubrir dónde están tus intereses puede ser una parte importante de construir una carrera duradera.",
+    "descriptionTwo": "Vintora contempla varias direcciones posibles para el desarrollo profesional.",
+    "lines": {
+      "specialist": {
+        "title": "Especialización",
+        "description": "Profundiza en tus conocimientos dentro de una función concreta y desarrolla las capacidades necesarias para asumir tareas más exigentes."
+      },
+      "leadership": {
+        "title": "Liderazgo de equipos",
+        "description": "Para quienes quieren guiar a otros, los puestos de supervisión como Líder de equipo ofrecen la oportunidad de coordinar a compañeros, supervisar actividades y asumir una mayor responsabilidad."
+      },
+      "management": {
+        "title": "Dirección operativa",
+        "description": "La experiencia en distintos departamentos puede servir de base para asumir responsabilidades más amplias de coordinación y dirección."
+      }
+    }
+  },
+  "WorkWithUsJoin": {
+    "sectionTop": "Cómo unirte a Vintora",
+    "titleOne": "Encuentra el encaje adecuado",
+    "titleTwo": "para tu próximo paso",
+    "description": "¿Te interesa unirte a nuestra organización? Empieza por revisar nuestras vacantes actuales e identificar un puesto que encaje con tu trayectoria y tus intereses.",
+    "button": "Ver vacantes disponibles",
+    "journeys": {
+      "browse": {
+        "title": "Consulta los puestos disponibles",
+        "description": "Visita la página de ofertas de empleo para ver las vacantes actuales y conocer sus responsabilidades."
+      },
+      "requirements": {
+        "title": "Revisa los requisitos",
+        "description": "Comprueba la cualificación, las capacidades necesarias y la modalidad de trabajo del puesto que prefieras."
+      },
+      "apply": {
+        "title": "Envía tu candidatura",
+        "description": "Completa el formulario de candidatura de la página de ofertas de empleo e incluye la información solicitada."
+      }
+    }
+  },
+  "WorkWithUsNext": {
+    "sectionTop": "¿Qué ocurre después?",
+    "titleOne": "De la candidatura",
+    "titleTwo": "al primer contacto",
+    "descriptionOne": "Una vez enviados tus datos, valoraremos tu candidatura según los requisitos del puesto seleccionado.",
+    "descriptionTwo": "Podremos ponernos en contacto con las personas cuyo perfil encaje con los criterios de selección para hablar de su trayectoria, sus intereses y los posibles siguientes pasos.",
+    "quote": "Te animamos a revisar con atención cada vacante y a facilitar información precisa sobre tu cualificación."
+  },
+  "WorkWithUsCta": {
+    "join": {
+      "titleOne": "¿Listo para",
+      "titleTwo": "dar el paso?",
+      "description": "Nuevas responsabilidades, retos desconocidos y nuevas ambiciones pueden dar forma a lo que viene después. Si te interesa contribuir a Vintora, explora los puestos que encajan con tus objetivos profesionales.",
+      "button": "Ver vacantes actuales"
+    },
+    "partner": {
+      "titleOne": "¿Te interesa",
+      "titleTwo": "trabajar con Vintora?",
+      "description": "Si estás valorando un socio externo para tus operaciones, nos encantará conocer tus necesidades y hablar de una posible colaboración.",
+      "button": "Comenta las necesidades de tu empresa"
+    }
   },
   "ApplyDialog": {
     "title": "Da el siguiente paso con Vintora",

@@ -87,7 +87,7 @@ export default async function HomeContribute() {
                       inverts
                     )}
                   >
-                    {String(index + 1).padStart(2, '0')}
+                    {String(index + 1).padStart(2, '0')} /
                   </span>
                   <Title as="h3" className={inverts}>
                     {t(`journeys.${key}.title`)}

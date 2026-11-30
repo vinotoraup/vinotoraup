@@ -1,0 +1,157 @@
+import Image from 'next/image';
+import { getTranslations } from 'next-intl/server';
+import { cn } from 'cn';
+import Title from '@/components/Title';
+import Description from '@/components/Description';
+import SectionTop from '@/components/SectionTop';
+import {
+  Reveal,
+  RevealClip,
+  RevealItem,
+  RevealLine,
+  RevealWords,
+} from '@/components/Motion';
+import { wordsDuration } from '@/components/Motion/timing';
+
+// Career Paths at Vintora. Duplicated from the home Services block
+// ("Business Solutions Powered by People"): same head and cards, but three
+// cards styled like Services cards two to four (Prime, Additional,
+// Secondary), their own icons, and no button.
+// Corners: desktop rounds the row's outer ends; tablet puts the first two
+// side by side and the third full width under them; phones stack them.
+const lines = [
+  {
+    key: 'specialist',
+    radius:
+      'rounded-t-3xl md:rounded-none md:rounded-tl-3xl lg:rounded-none lg:rounded-l-3xl',
+    className: 'bg-prime',
+    textClassName: 'text-background',
+    icon: '/icons/paths-1.svg',
+  },
+  {
+    key: 'leadership',
+    radius: 'md:rounded-tr-3xl lg:rounded-none',
+    className: 'bg-additional',
+    textClassName: 'text-prime',
+    icon: '/icons/paths-2.svg',
+  },
+  {
+    key: 'management',
+    radius:
+      'rounded-b-3xl md:col-span-2 md:rounded-none md:rounded-b-3xl lg:col-span-1 lg:rounded-none lg:rounded-r-3xl',
+    className: 'bg-secondary',
+    textClassName: 'text-background',
+    icon: '/icons/paths-3.svg',
+  },
+] as const;
+
+// Standard reveal: divider draws → tag fades → title words rise one by
+// one → copy fades up.
+const TITLE_DELAY = 100;
+const COPY_GAP = 200;
+
+// Desktop: cards wipe in from the bottom (clip-path), 500 ms, 100 ms
+// apart. Tablet / phone: they fade up instead, same timing.
+const CARD_DELAY = 100;
+const CARD_STAGGER = 100;
+const CARD_DURATION = 500;
+
+export default async function WorkWithUsPaths() {
+  const t = await getTranslations('WorkWithUsPaths');
+
+  const title = [
+    { text: t('titleOne'), className: 'highlight' },
+    { text: t('titleTwo') },
+  ];
+  const copyDelay = TITLE_DELAY + wordsDuration(title) + COPY_GAP;
+
+  return (
+    <Reveal className="mb-20 md:mb-24 lg:mb-30">
+      <div className="container">
+        <RevealLine className="h-px w-full bg-prime/15 mb-8 md:mb-10 lg:mb-14" />
+
+        {/* 704 / 480 columns on desktop, bottoms aligned; stacked below. */}
+        <div className="grid items-end gap-5 md:gap-6 lg:grid-cols-[704fr_480fr] lg:gap-20 mb-8 md:mb-10 lg:mb-14">
+          <div>
+            <RevealItem distance={0} className="mb-5 md:mb-6">
+              <SectionTop text={t('sectionTop')} hasSeparator={false} />
+            </RevealItem>
+
+            <Title>
+              <RevealWords parts={title} delay={TITLE_DELAY} />
+            </Title>
+          </div>
+
+          <div className="space-y-5 md:space-y-4">
+            <RevealItem delay={copyDelay}>
+              <Description className="text-base leading-6">
+                {t('descriptionOne')}
+              </Description>
+            </RevealItem>
+            <RevealItem delay={copyDelay}>
+              <Description className="text-base leading-6">
+                {t('descriptionTwo')}
+              </Description>
+            </RevealItem>
+          </div>
+        </div>
+      </div>
+
+      <div className="container">
+        {/* Cards reveal on their own, further down the page. */}
+        <Reveal>
+          {/* 3 columns on desktop, 2 + 1 on tablet, 1 on phone, no gaps.
+              The outer corners of the whole set are rounded by the corner
+              cards themselves (no clipping wrapper), so a card lifted on
+              hover isn't cut off.
+              Every card spans 4 rows of this grid via subgrid: icon, a
+              stretchy spacer, title, copy. Titles of different lengths then
+              still line up across a row, and so does the copy. */}
+          <div className="grid auto-rows-[auto_1fr_auto_auto] md:grid-cols-2 lg:grid-cols-3">
+            {lines.map((line, index) => (
+              <RevealClip
+                key={line.key}
+                delay={CARD_DELAY + index * CARD_STAGGER}
+                duration={CARD_DURATION}
+                fadeUpBelowDesktop
+                className={cn(
+                  // 420 px on desktop, natural height on tablet and phone.
+                  // Hover (tap on phones) lifts the card 8 px.
+                  'group/line row-span-4 grid grid-rows-subgrid gap-0 px-6 py-8 md:px-8 md:py-10 lg:h-105 transition-[translate] duration-300 motion-safe:hover:-translate-y-2 motion-safe:active:-translate-y-2',
+                  line.radius,
+                  line.className
+                )}
+              >
+                {/* At least 18 px between icon and title, also where the
+                    spacer row collapses (no fixed height). Hover scales the
+                    illustration up (no idle rotation here). */}
+                <Image
+                  src={line.icon}
+                  width={96}
+                  height={96}
+                  alt=""
+                  className="mb-4.5 transition-[scale] duration-300 motion-safe:group-hover/line:scale-[1.08] motion-safe:group-active/line:scale-[1.08]"
+                />
+
+                <Title
+                  as="h4"
+                  className={cn('row-start-3 mb-3', line.textClassName)}
+                >
+                  {t(`lines.${line.key}.title`)}
+                </Title>
+                <Description
+                  className={cn(
+                    'row-start-4 text-base leading-6',
+                    line.textClassName
+                  )}
+                >
+                  {t(`lines.${line.key}.description`)}
+                </Description>
+              </RevealClip>
+            ))}
+          </div>
+        </Reveal>
+      </div>
+    </Reveal>
+  );
+}

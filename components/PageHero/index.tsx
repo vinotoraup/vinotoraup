@@ -13,7 +13,8 @@ type PageHeroProps = {
   /** H1 content. Wrap the highlighted part in a <span> (Secondary). */
   title: ReactNode;
   description: ReactNode;
-  button: { label: ReactNode; href: string };
+  /** Optional CTA on the right; the intro keeps its 720 px width either way. */
+  button?: { label: ReactNode; href: string };
   /** Background video; defaults to the home page one. */
   videoSrc?: string;
 };
@@ -53,14 +54,16 @@ export default function PageHero({
             </Description>
           </FadeUp>
 
-          <Button
-            className="max-md:w-full lg:h-13 rounded-2xl bg-prime px-4"
-            size="48"
-            render={<Link href={button.href} />}
-          >
-            {button.label}
-            <ArrowRight color="currentColor" />
-          </Button>
+          {button ? (
+            <Button
+              className="max-md:w-full lg:h-13 rounded-2xl bg-prime px-4"
+              size="48"
+              render={<Link href={button.href} />}
+            >
+              {button.label}
+              <ArrowRight color="currentColor" />
+            </Button>
+          ) : null}
         </div>
       </div>
     </section>

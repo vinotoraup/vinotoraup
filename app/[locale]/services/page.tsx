@@ -5,7 +5,8 @@ import PageHero from '@/components/PageHero';
 import ServicesLines from '@/app/[locale]/services/ServicesLines';
 import ServicesApproach from '@/app/[locale]/services/ServicesApproach';
 import ServicesBehind from '@/app/[locale]/services/ServicesBehind';
-import ServicesPaths from '@/app/[locale]/services/ServicesPaths';
+import CtaCards from '@/components/CtaCards';
+import { contactFormHref } from '@/data/contact';
 
 export function generateMetadata(): Promise<Metadata> {
   return getPageMetadata('services');
@@ -14,6 +15,7 @@ export function generateMetadata(): Promise<Metadata> {
 // Services.
 export default async function ServicesPage() {
   const t = await getTranslations('ServicesHero');
+  const tPaths = await getTranslations('ServicesPaths');
 
   return (
     <>
@@ -30,7 +32,26 @@ export default async function ServicesPage() {
       <ServicesLines />
       <ServicesApproach />
       <ServicesBehind />
-      <ServicesPaths />
+      <CtaCards
+        cards={[
+          {
+            title: {
+              highlight: tPaths('join.titleOne'),
+              rest: tPaths('join.titleTwo'),
+            },
+            description: tPaths('join.description'),
+            button: { label: tPaths('join.button'), href: '/opportunities' },
+          },
+          {
+            title: {
+              highlight: tPaths('partner.titleOne'),
+              rest: tPaths('partner.titleTwo'),
+            },
+            description: tPaths('partner.description'),
+            button: { label: tPaths('partner.button'), href: contactFormHref },
+          },
+        ]}
+      />
     </>
   );
 }
