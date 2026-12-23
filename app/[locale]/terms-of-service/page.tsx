@@ -36,7 +36,9 @@ export default async function TermsOfServicePage() {
   const toc = TOC.map((id) => ({ id, label: tPage(`toc.${id}`) }));
 
   const websiteUrl =
-    locale === 'es' ? 'https://vinotoraup.com/es' : 'https://vinotoraup.com';
+    locale === 'en'
+      ? 'https://vinotoraup.com'
+      : `https://vinotoraup.com/${locale}`;
 
   return (
     <>

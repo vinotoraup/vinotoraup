@@ -1,0 +1,2117 @@
+{
+  "Menu": {
+    "home": "Início",
+    "our-mission": "A Nossa Missão",
+    "services": "Serviços",
+    "testimonials": "Testemunhos",
+    "opportunities": "Oportunidades de Emprego",
+    "faq": "Perguntas Frequentes",
+    "work-with-us": "Trabalhe Connosco"
+  },
+  "Header": {
+    "quote": "Pedir Orçamento"
+  },
+  "Footer": {
+    "copyright": "© {year} Vintora. Todos os direitos reservados.",
+    "scrollToTop": "Voltar ao topo",
+    "columns": {
+      "explore": "Explorar",
+      "careers": "Carreiras",
+      "business": "Empresas",
+      "legal": "Informação Legal"
+    },
+    "links": {
+      "home": "Início",
+      "ourMission": "A Nossa Missão",
+      "services": "Serviços",
+      "testimonials": "Testemunhos",
+      "jobOpportunities": "Oportunidades de Emprego",
+      "faq": "Perguntas Frequentes",
+      "workWithUs": "Trabalhe Connosco",
+      "requestQuote": "Pedir Orçamento"
+    },
+    "rights": "O conteúdo do website, os materiais de carreira, os elementos visuais e os ativos da marca estão protegidos por leis de propriedade intelectual. É proibida a utilização ou reprodução não autorizada."
+  },
+  "Legal": {
+    "terms-conditions": "Termos de Serviço",
+    "privacy-policy": "Aviso de Privacidade",
+    "refund-policy": "Política de Reembolso",
+    "cookie-policy": "Aviso de Cookies",
+    "tag": "Informação Legal",
+    "nav": "Páginas legais",
+    "onThisPage": "Nesta página"
+  },
+  "Meta": {
+    "home": {
+      "title": "Vintora | Oportunidades de Carreira e Serviços de Outsourcing B2B",
+      "description": "Descubra oportunidades de carreira na Vintora, desenvolva competências profissionais e conheça os nossos serviços de experiência do cliente e outsourcing empresarial."
+    },
+    "our-mission": {
+      "title": "A Nossa Missão | Crescimento Profissional e Valores Partilhados | Vintora",
+      "description": "Conheça a missão da Vintora, os valores do nosso local de trabalho e o nosso compromisso com o desenvolvimento profissional, o potencial individual e relações empresariais com significado."
+    },
+    "use-cases": {
+      "title": "Apoio de Call Center para Serviços Financeiros | Vinotoraup",
+      "description": "Veja como a Vinotoraup apoia as conversas com clientes de empresas de FinTech, crédito, seguros e outros serviços financeiros."
+    },
+    "handoff": {
+      "title": "Como Funciona o Outsourcing de Call Center | Vinotoraup",
+      "description": "Saiba como a Vinotoraup define o contacto com o cliente, prepara instruções, trata os pedidos acordados e devolve os casos à sua equipa."
+    },
+    "people": {
+      "title": "Sobre a Vinotoraup | Equipa de Call Center Financeiro",
+      "description": "Conheça a forma como a equipa da Vinotoraup trata as questões dos clientes, segue as suas instruções e apoia empresas financeiras."
+    },
+    "lets-talk": {
+      "title": "Contacte a Vinotoraup | Fale Sobre Outsourcing de Call Center",
+      "description": "Diga à Vinotoraup com que chamadas e acompanhamentos de clientes a sua empresa financeira precisa de ajuda. Envie um pedido para discutirmos a cobertura."
+    },
+    "terms-of-service": {
+      "title": "Termos de Serviço | Vinotoraup",
+      "description": "Leia os termos que regem a utilização do website da Vinotoraup e a prestação dos seus serviços de outsourcing de call center."
+    },
+    "privacy-notice": {
+      "title": "Aviso de Privacidade | Vinotoraup",
+      "description": "Saiba como a Vinotoraup pode recolher, utilizar, armazenar e proteger dados pessoais relacionados com o seu website e os seus serviços de outsourcing de call center."
+    },
+    "cookie-notice": {
+      "title": "Aviso de Cookies | Vinotoraup",
+      "description": "Saiba como a Vinotoraup pode utilizar cookies e tecnologias semelhantes para suportar a funcionalidade, a segurança, as preferências e outras funcionalidades do website."
+    },
+    "refund-policy": {
+      "title": "Política de Reembolso | Vinotoraup",
+      "description": "Saiba como a Vinotoraup trata pedidos de reembolso, erros de faturação, créditos e pagamentos relacionados com os seus serviços de outsourcing de call center."
+    },
+    "services": {
+      "title": "Serviços de Experiência do Cliente e BPO para Empresas | Vintora",
+      "description": "Descubra os serviços de outsourcing B2B da Vintora, incluindo experiência do cliente, envolvimento comercial, operações administrativas e assistência técnica."
+    },
+    "testimonials": {
+      "title": "Testemunhos de Colaboradores e Experiências de Carreira | Vintora",
+      "description": "Descubra perspetivas profissionais sobre trabalhar na Vintora, desde as responsabilidades do dia a dia e o desenvolvimento pessoal até ao trabalho em equipa e à progressão na carreira."
+    },
+    "opportunities": {
+      "title": "Oportunidades de Emprego e Vagas Disponíveis | Vintora",
+      "description": "Consulte as oportunidades de emprego na Vintora nas áreas de relação com o cliente, vendas, administração e liderança de equipas. Analise as responsabilidades e envie a sua candidatura."
+    },
+    "faq": {
+      "title": "Perguntas Frequentes Sobre Carreiras | Vintora",
+      "description": "Encontre respostas às perguntas mais comuns sobre as vagas da Vintora, candidaturas, processo de recrutamento, regimes de trabalho e desenvolvimento profissional."
+    },
+    "work-with-us": {
+      "title": "Trabalhe Connosco | Desenvolvimento e Progressão na Carreira | Vintora",
+      "description": "Saiba como é trabalhar na Vintora, conheça a nossa cultura profissional, a aprendizagem prática e os possíveis percursos de carreira. Descubra como dar o próximo passo."
+    },
+    "request-a-quote": {
+      "title": "Pedir Orçamento | Soluções de Outsourcing B2B | Vintora",
+      "description": "Contacte a Vintora para discutir as suas necessidades de outsourcing. Informe-se sobre experiência do cliente, apoio comercial, administração e assistência técnica."
+    }
+  },
+  "HomeHero": {
+    "titleStart": "Ligamos Pessoas,",
+    "titleHighlight": "Oportunidades",
+    "titleEnd": "e Empresas",
+    "description": "Descubra um local de trabalho onde as suas ambições contam. Na Vintora, criamos oportunidades de carreira para pessoas talentosas e prestamos serviços de experiência do cliente e outsourcing empresarial a outras empresas. A nossa abordagem combina desenvolvimento profissional, colaboração e o compromisso de alcançar resultados com significado.",
+    "button": "Ver Vagas Disponíveis"
+  },
+  "HomeTakeRecurring": {
+    "sectionTop": "Sobre a Vintora",
+    "titleOne": "Talento, Progresso",
+    "titleTwo": "e Possibilidades",
+    "descriptionOne": "A Vintora reúne pessoas motivadas com diferentes percursos, perspetivas e ambições. Estamos empenhados em construir uma organização em que a integridade, a capacidade de adaptação e uma visão de futuro orientem a forma como trabalhamos.",
+    "descriptionTwo": "O nosso foco é criar um ambiente profissional positivo, que incentive a iniciativa e valorize a dedicação.",
+    "button": "Conheça a Vintora"
+  },
+  "HomeMission": {
+    "sectionTop": "A Nossa Missão",
+    "titleOne": "Crescer Juntos,",
+    "titleTwo": "Alcançar Mais",
+    "descriptionOne": "A nossa missão é criar uma comunidade em que a ambição pessoal contribua para o sucesso comum. Ao combinar oportunidades de carreira com significado e soluções de outsourcing empresarial, a Vintora procura ter um impacto positivo tanto nos seus colaboradores como nas organizações parceiras.",
+    "descriptionTwo": "Acreditamos que o progresso duradouro nasce de dar às pessoas a confiança para tomar a iniciativa, explorar os seus pontos fortes e assumir responsabilidades maiores.",
+    "guidesTitle": "O Que Nos Orienta:",
+    "guides": {
+      "potential": {
+        "title": "Potencial Individual",
+        "description": "Cada pessoa traz algo diferente. Focamo-nos em reconhecer os pontos fortes de cada um e em incentivar os colaboradores a tirar o máximo partido das suas capacidades."
+      },
+      "experience": {
+        "title": "Aprender com a Experiência",
+        "description": "O verdadeiro progresso acontece quando o conhecimento encontra a prática. Novas tarefas e os desafios do dia a dia trazem lições valiosas que vão além de qualquer função."
+      },
+      "leadership": {
+        "title": "Espírito de Liderança",
+        "description": "A liderança começa muito antes de um cargo de gestão. Assumir responsabilidade e tomar decisões ponderadas são qualidades importantes em qualquer nível da carreira."
+      },
+      "success": {
+        "title": "Sucesso Partilhado",
+        "description": "Os melhores resultados surgem quando se trabalha para um objetivo comum. Acreditamos que a confiança, a responsabilidade e a celebração das conquistas ajudam a criar uma equipa mais unida."
+      }
+    },
+    "button": "Conheça a Nossa Missão"
+  },
+  "HomeContribute": {
+    "sectionTop": "O Nosso Contributo",
+    "titleOne": "Transformar a Ambição",
+    "titleTwo": "em Experiência Real",
+    "description": "Todas as carreiras têm um ponto de partida, mas não têm de seguir uma única direção. Na Vintora, procuramos criar um local de trabalho onde os membros da equipa possam descobrir os seus pontos fortes, alargar as suas competências e seguir novos percursos profissionais no setor financeiro.",
+    "journeyTitle": "Até Onde Pode Ir o Seu Percurso?",
+    "journeys": {
+      "strengths": {
+        "title": "Descubra os Seus Pontos Fortes",
+        "description": "Encontre o seu lugar num setor dinâmico. O contacto com clientes, as atividades comerciais e as tarefas operacionais dão-lhe a conhecer diferentes áreas do negócio e ajudam-no a perceber o que mais lhe interessa."
+      },
+      "expertise": {
+        "title": "Alargue as Suas Competências",
+        "description": "Vá além da rotina habitual. Explore novas funções, conheça melhor as operações do setor financeiro e desenvolva capacidades que podem apoiar as suas ambições em diferentes áreas profissionais."
+      },
+      "higher": {
+        "title": "Aponte Mais Alto",
+        "description": "Tem interesse em liderar? À medida que os seus conhecimentos e responsabilidades evoluem, pode explorar percursos para funções de especialista, supervisão ou gestão, consoante as vagas disponíveis e as qualificações."
+      }
+    },
+    "button": "Veja o Que É Possível"
+  },
+  "HomeHandoff": {
+    "sectionTop": "Serviços",
+    "titleOne": "Soluções Empresariais",
+    "titleTwo": "Feitas por Pessoas",
+    "descriptionOne": "A Vintora presta serviços de outsourcing que ajudam as empresas a gerir as interações com clientes e funções essenciais do negócio.",
+    "descriptionTwo": "As nossas áreas de negócio incluem:",
+    "lines": {
+      "one": {
+        "title": "Experiência do Cliente",
+        "description": "Gestão de pedidos de clientes e da comunicação em vários canais de atendimento."
+      },
+      "two": {
+        "title": "Vendas e Relação com Clientes",
+        "description": "Apoio às atividades comerciais, às relações com clientes e às interações relacionadas com vendas."
+      },
+      "three": {
+        "title": "Operações Administrativas",
+        "description": "Tratamento de responsabilidades administrativas recorrentes e de tarefas operacionais do dia a dia."
+      },
+      "four": {
+        "title": "Assistência Técnica",
+        "description": "Resposta a questões técnicas e apoio aos clientes na resolução de problemas relacionados com o serviço."
+      }
+    },
+    "button": "Veja as Nossas Soluções"
+  },
+  "HomeWhyJoin": {
+    "sectionTop": "Porquê a Vintora?",
+    "title": "Um Lugar para Progredir",
+    "description": "Na Vintora, acreditamos que um percurso profissional gratificante é feito de desafios com significado, colegas que apoiam e liberdade para tomar a iniciativa. Procuramos criar um local de trabalho positivo, onde os contributos individuais são valorizados, as novas ideias são bem-vindas e cada membro da equipa tem espaço para perseguir novas ambições."
+  },
+  "HomeGrowthOpportunities": {
+    "sectionTop": "Oportunidades de Crescimento",
+    "titleOne": "A Sua Carreira",
+    "titleTwo": "Não Tem de Ficar Parada",
+    "description": "Um percurso profissional pode começar numa função e desenvolver-se em muitas direções. Na Vintora, acreditamos que a experiência, a iniciativa e a vontade de aprender podem abrir caminho a novas responsabilidades.",
+    "progressionTitle": "Uma Possível Progressão na Carreira:",
+    "button": "Cresça com a Vintora",
+    "steps": {
+      "agent": {
+        "title": "Agente de Apoio ao Cliente",
+        "description": "Construa uma base sólida em comunicação, resolução de problemas e processos de negócio do dia a dia."
+      },
+      "specialist": {
+        "title": "Especialista Sénior",
+        "description": "Assuma tarefas mais complexas, aprofunde o seu conhecimento do setor e ganhe mais autonomia."
+      },
+      "leader": {
+        "title": "Líder de Equipa",
+        "description": "Oriente colegas, coordene as atividades diárias e contribua para o desempenho global da equipa e para a tomada de decisões estratégicas."
+      },
+      "management": {
+        "title": "Gestão e Mais Além",
+        "description": "Siga para funções mais abrangentes em operações, coordenação ou áreas de negócio especializadas, à medida que surjam vagas."
+      }
+    }
+  },
+  "HomeCareers": {
+    "sectionTop": "Carreiras na Vintora",
+    "titleOne": "Descubra Até Onde",
+    "titleTwo": "a Sua Ambição o Pode Levar",
+    "description": "Procura um novo desafio profissional? Explore as oportunidades de carreira na Vintora e descubra funções que podem corresponder à sua experiência, aos seus interesses e às suas ambições futuras.",
+    "progressionTitle": "Funções em Destaque:",
+    "roleLink": "Saiba Mais Sobre Esta Função",
+    "roles": {
+      "customerRelations": {
+        "title": "Agente de Relação com o Cliente",
+        "description": "Ajude os clientes com as suas questões, preste informações claras e contribua para interações positivas em todos os canais de comunicação."
+      },
+      "salesRepresentative": {
+        "title": "Representante de Vendas",
+        "description": "Contacte potenciais clientes, apresente as ofertas adequadas e contribua para as atividades comerciais através de uma comunicação eficaz."
+      },
+      "administrativeAssistant": {
+        "title": "Assistente Administrativo",
+        "description": "Trate da documentação, organize informação e apoie processos de escritório essenciais para que as atividades diárias decorram sem problemas."
+      },
+      "teamLeader": {
+        "title": "Líder de Equipa",
+        "description": "Coordene as tarefas diárias, oriente colegas e acompanhe o desempenho, contribuindo para os objetivos do departamento."
+      }
+    },
+    "button": "Ver Todas as Vagas"
+  },
+  "HomeFaq": {
+    "sectionTop": "Perguntas Frequentes",
+    "titleOne": "Tem Dúvidas?",
+    "titleTwo": "Comece Aqui.",
+    "button": "Ver Todas as Perguntas",
+    "questions": {
+      "positions": {
+        "question": "Que tipos de funções existem na Vintora?",
+        "answer": "As funções podem incluir relação com o cliente, vendas, administração e coordenação de equipas. Consulte a nossa <link>página de vagas</link> para ver as ofertas atuais."
+      },
+      "skills": {
+        "question": "Que competências procura a Vintora nos candidatos?",
+        "answer": "A comunicação, a capacidade de adaptação e uma atitude responsável são valorizadas em muitas funções. Os requisitos específicos variam consoante a vaga."
+      },
+      "afterApplying": {
+        "question": "O que acontece depois de enviar a minha candidatura?",
+        "answer": "As candidaturas são analisadas em função dos requisitos da vaga. Os candidatos selecionados para a fase seguinte serão contactados com mais informações."
+      },
+      "remote": {
+        "question": "As funções são remotas ou presenciais?",
+        "answer": "O regime de trabalho depende da função. Consulte a descrição da vaga para obter informações sobre o local e o formato."
+      }
+    }
+  },
+  "HomeWorkWithUs": {
+    "sectionTop": "Trabalhe Connosco",
+    "titleOne": "A Sua Próxima Função",
+    "titleTwo": "Pode Levá-lo Muito Mais Longe",
+    "descriptionOne": "Cada nova função traz a oportunidade de descobrir responsabilidades diferentes, conhecer colegas e adquirir conhecimentos valiosos sobre o setor.",
+    "descriptionTwo": "Na Vintora, interessam-nos candidatos motivados, prontos para contribuir, abraçar novos desafios e fazer parte da nossa organização.",
+    "descriptionThree": "Fale-nos do seu percurso, dos seus interesses e das suas aspirações. Gostaríamos de o conhecer melhor.",
+    "button": "Junte-se à Vintora"
+  },
+  "HomeLetsTalk": {
+    "titleOne": "Vamos Falar",
+    "titleTwo": "Sobre as Necessidades da Sua Empresa",
+    "description": "Tem interesse em trabalhar com a Vintora? Partilhe connosco as suas necessidades e vamos discutir como as nossas soluções de outsourcing se podem adaptar às suas operações.",
+    "button": "Entre em Contacto"
+  },
+  "UseCasesPage": {
+    "title": "O Motivo da Chamada",
+    "titleHighlight": "Muda o Trabalho",
+    "description": "Um mutuário com uma dúvida sobre um pagamento precisa de uma resposta diferente da de um cliente que quer saber o estado de uma candidatura. A Vinotoraup trata as conversas que surgem nos serviços financeiros, seguindo o processo definido por cada empresa.",
+    "link": "Fale-nos dos Seus Clientes"
+  },
+  "UseCasesInfo": {
+    "fintech": {
+      "title": "FinTech",
+      "description": "Os produtos digitais podem gerar dúvidas em qualquer momento do percurso do cliente.",
+      "itemOne": "Questões sobre contas e produtos",
+      "itemTwo": "Pedidos de verificação",
+      "itemThree": "Acompanhamento de candidaturas",
+      "itemFour": "Reclamações que exigem resposta",
+      "descriptionAfter": "A Vinotoraup trata a comunicação acordada e encaminha para a sua equipa as decisões que estão fora do seu âmbito."
+    },
+    "lending": {
+      "title": "Crédito",
+      "description": "Os mutuários podem precisar de ajuda antes de concluírem uma candidatura e muito depois de o empréstimo ser concedido.",
+      "itemOne": "Questões sobre candidaturas e informação em falta",
+      "itemTwo": "Lembretes de pagamento",
+      "itemThree": "Pedidos relacionados com a conta",
+      "itemFour": "Acompanhamento de cobranças segundo os seus procedimentos",
+      "descriptionAfter": "O trabalho pode abranger uma ou várias fases, consoante as necessidades da sua equipa."
+    },
+    "insurance": {
+      "title": "Seguros",
+      "description": "O contacto com o cliente continua para além da primeira questão sobre a apólice.",
+      "itemOne": "Pedidos de rotina",
+      "itemTwo": "Pedidos de informação",
+      "itemThree": "Acompanhamento de processos em aberto",
+      "itemFour": "Reclamações e escalamentos",
+      "descriptionAfter": "A Vinotoraup segue as suas instruções sobre o que pode ser respondido e o que precisa de análise especializada."
+    },
+    "action": "Saiba mais"
+  },
+  "UseCasesOtherServices": {
+    "sectionTop": "Outros Serviços Financeiros",
+    "description": "As equipas existentes precisam muitas vezes de capacidade adicional para contactos recorrentes. Podemos assumir tarefas definidas de apoio ao cliente, candidaturas, pagamentos ou reclamações, em paralelo com a sua operação interna.",
+    "link": "Ver Todas as Áreas de Cobertura"
+  },
+  "UseCasesMatchCoverage": {
+    "sectionTop": "Ajuste a Cobertura a Cada Momento",
+    "itemOne": {
+      "caption": "Momento do cliente",
+      "title": "Tem uma dúvida",
+      "subTitle": "Apoio possível",
+      "description": "Responder ou encaminhar um pedido recebido"
+    },
+    "itemTwo": {
+      "caption": "Momento do cliente",
+      "title": "Precisa de agir",
+      "subTitle": "Apoio possível",
+      "description": "Pedir informações ou explicar o passo seguinte"
+    },
+    "itemThree": {
+      "caption": "Momento do cliente",
+      "title": "Está à espera",
+      "subTitle": "Apoio possível",
+      "description": "Dar uma atualização ou um acompanhamento acordado"
+    },
+    "itemFour": {
+      "caption": "Momento do cliente",
+      "title": "O caso precisa de análise",
+      "subTitle": "Apoio possível",
+      "description": "Escalar para a equipa interna responsável"
+    }
+  },
+  "UseCasesYourBusiness": {
+    "titleOne": "É a Sua Empresa",
+    "titleTwo": "Que Define os Limites",
+    "description": "É a sua empresa que decide que conversas a Vinotoraup trata, que decisões ficam internamente e quando um caso passa de uma equipa para outra. A passagem de responsabilidade é definida antes de começar o contacto com os clientes.",
+    "link": "Veja Como Funciona a Passagem"
+  },
+  "UseCasesWhereDoes": {
+    "titleOne": "Onde É Que a Sua Equipa",
+    "titleTwo": "Precisa de Cobertura?",
+    "description": "Diga-nos sobre o que é que os clientes o contactam e que conversas ocupam mais tempo. Ajudamos a definir um âmbito adequado à sua operação.",
+    "link": "Fale-nos do Seu Caso"
+  },
+  "HandoffPage": {
+    "title": "Defina Bem a Passagem",
+    "titleHighlight": "Antes de Começarem as Chamadas",
+    "description": "A Vinotoraup assume o contacto com clientes que acordar transferir. Definimos em conjunto as tarefas, as instruções e os pontos de escalamento, para que ambas as equipas saibam o que acontece quando chega um pedido.",
+    "link": "Fale Connosco Sobre a Passagem"
+  },
+  "HandoffKeepOpen": {
+    "sectionTop": "Mantenha os Casos em Aberto em Andamento",
+    "description": "Uma passagem de responsabilidade também precisa de um próximo passo claro. Quando um caso exige análise interna, ambas as equipas devem saber quem o assume e quem contacta o cliente a seguir."
+  },
+  "HandoffReviewWhat": {
+    "titleOne": "Rever o Que",
+    "titleTwo": "Precisa de Mudar",
+    "description": "As questões dos clientes, os volumes e as prioridades podem mudar. Podemos rever o âmbito e atualizar as instruções ou os pontos de escalamento quando a sua operação mudar."
+  },
+  "HandoffReady": {
+    "titleOne": "Pronto para Transferir",
+    "titleTwo": "Parte da Fila?",
+    "description": "Pode começar com um único tipo de pedido. Diga-nos o que pretende que seja coberto e trabalharemos consigo na passagem de responsabilidade.",
+    "link": "Inicie a Conversa"
+  },
+  "HandoffInfo": {
+    "stepOne": {
+      "label": "[01]",
+      "title": "Mostre-nos o Trabalho",
+      "description": "Diga-nos por que razão os clientes entram em contacto, que pedidos ocupam mais tempo e onde os acompanhamentos ficam atrasados. Usamos essa visão para identificar o trabalho que a Vinotoraup pode assumir."
+    },
+    "stepTwo": {
+      "label": "[02]",
+      "title": "Definir os Limites",
+      "description": "Antes do arranque, acordamos quatro pontos práticos:"
+    },
+    "listItemOne": {
+      "caption": "Definir",
+      "title": "Pedidos",
+      "subTitle": "Decidido em conjunto",
+      "description": "Que conversas a Vinotoraup trata"
+    },
+    "listItemTwo": {
+      "caption": "Definir",
+      "title": "Instruções",
+      "subTitle": "Decidido em conjunto",
+      "description": "O que a nossa equipa pode dizer e fazer"
+    },
+    "listItemThree": {
+      "caption": "Definir",
+      "title": "Escalamentos",
+      "subTitle": "Decidido em conjunto",
+      "description": "Quando um caso regressa à sua equipa"
+    },
+    "listItemFour": {
+      "caption": "Definir",
+      "title": "Acompanhamentos",
+      "subTitle": "Decidido em conjunto",
+      "description": "Quem é responsável pelo próximo contacto com o cliente"
+    },
+    "stepThree": {
+      "label": "[03]",
+      "title": "Preparar a Equipa",
+      "description": "Implementamos os fluxos de trabalho acordados, a informação sobre os clientes e as instruções de comunicação. A sua equipa revê o âmbito antes de a Vinotoraup começar a tratar esses pedidos."
+    },
+    "stepFour": {
+      "label": "[04]",
+      "title": "Começar a Tratar os Contactos",
+      "description": "A Vinotoraup assume as chamadas e os acompanhamentos acordados. Os pedidos fora do âmbito definido são encaminhados para a pessoa ou equipa responsável."
+    },
+    "link": "Explorar a Cobertura"
+  },
+  "PeoplePage": {
+    "title": "As Pessoas por Trás das",
+    "titleHighlight": "Conversas com os Clientes",
+    "description": "A Vinotoraup presta serviços de outsourcing de call center a empresas financeiras. O nosso papel é tratar o contacto com clientes acordado, sabendo claramente o que podemos resolver e quando a sua equipa precisa de intervir.",
+    "link": "Conheça a Nossa Abordagem"
+  },
+  "PeopleWeWork": {
+    "titleOne": "Trabalhamos com Base",
+    "titleTwo": "no Seu Processo",
+    "description": "Os clientes devem receber respostas adequadas à sua empresa. Antes de tratar os contactos, acordamos as instruções, a informação e os próximos passos que a equipa vai utilizar."
+  },
+  "PeopleClearRole": {
+    "sectionTop": "Um Papel Claro na Sua Operação",
+    "itemOne": {
+      "caption": "A Vinotoraup trata",
+      "title": "Pedidos de clientes acordados",
+      "subTitle": "A sua equipa mantém",
+      "description": "As decisões fora do âmbito acordado"
+    },
+    "itemTwo": {
+      "caption": "A Vinotoraup trata",
+      "title": "Chamadas de rotina e acompanhamentos",
+      "subTitle": "A sua equipa mantém",
+      "description": "As análises especializadas"
+    },
+    "itemThree": {
+      "caption": "A Vinotoraup trata",
+      "title": "Respostas segundo as suas instruções",
+      "subTitle": "A sua equipa mantém",
+      "description": "A responsabilidade pelas políticas e requisitos internos"
+    },
+    "itemFour": {
+      "caption": "A Vinotoraup trata",
+      "title": "Escalamento para a equipa certa",
+      "subTitle": "A sua equipa mantém",
+      "description": "O tratamento final dos casos escalados"
+    },
+    "description": "A divisão é definida para cada serviço que decidir externalizar."
+  },
+  "PeopleInfo": {
+    "sectionTop": "Atenção em Todas as Fases",
+    "stepOne": {
+      "label": "[01]",
+      "title": "Ouvir",
+      "description": "Perceber por que razão o cliente está a entrar em contacto."
+    },
+    "stepTwo": {
+      "label": "[02]",
+      "title": "Responder",
+      "description": "Seguir o processo acordado e explicar claramente o passo seguinte."
+    },
+    "stepThree": {
+      "label": "[03]",
+      "title": "Concluir",
+      "description": "Concluir a tarefa ou passar o caso à equipa responsável."
+    }
+  },
+  "PeopleBuiltFor": {
+    "itemOne": {
+      "title": "Pensado para o Contacto com Clientes Financeiros",
+      "description": "A Vinotoraup apoia empresas de FinTech, crédito, seguros e outros serviços financeiros. As conversas são diferentes, mas cada configuração começa com a mesma pergunta: o que é que a sua equipa precisa que tratemos?",
+      "link": "Ver Casos de Utilização"
+    },
+    "itemTwo": {
+      "title": "Trabalhar em Conjunto à Medida que as Necessidades Mudam",
+      "description": "Um novo tipo de pedido pode começar a chegar à sua equipa, ou um processo existente pode mudar. O âmbito e as instruções podem ser revistos para que a equipa externa continue a trabalhar com base nos seus requisitos atuais.",
+      "link": "Ver a Passagem"
+    },
+    "itemThree": {
+      "title": "Fale-nos da Sua Equipa",
+      "description": "Diga-nos que conversas com clientes a sua equipa trata hoje e onde precisa de apoio. Vamos discutir o que a Vinotoraup pode assumir.",
+      "link": "Vamos Falar"
+    }
+  },
+  "LetsTalkHero": {
+    "titleOne": "O Que Está a Ocupar",
+    "titleTwo": "o Tempo da Sua Equipa?",
+    "description": "Diga-nos com que conversas com clientes precisa de ajuda. Uma breve descrição é suficiente para começar."
+  },
+  "LetsTalkSendUs": {
+    "sectionTop": "Envie-nos o Seu Pedido",
+    "nameLabel": "O seu nome*",
+    "namePlaceholder": "Introduza o seu nome",
+    "companyLabel": "Nome da empresa*",
+    "companyPlaceholder": "Introduza o nome da sua empresa",
+    "emailLabel": "E-mail profissional*",
+    "emailPlaceholder": "Introduza o seu endereço de e-mail",
+    "phoneLabel": "Número de telefone",
+    "phonePlaceholder": "Introduza o seu número de telefone",
+    "messageLabel": "A sua mensagem*",
+    "messagePlaceholder": "Diga-nos com que pedidos de clientes precisa de ajuda",
+    "consent": "Aceito o tratamento dos meus dados pessoais conforme descrito no <privacy>Aviso de Privacidade</privacy>.*",
+    "consentError": "Aceito o tratamento dos meus dados pessoais conforme descrito no Aviso de Privacidade.",
+    "submit": "Enviar o Meu Pedido"
+  },
+  "LetsTalkWhatHappens": {
+    "sectionTop": "O Que Acontece a Seguir?",
+    "stepOne": {
+      "label": "[01]",
+      "title": "Lemos o Seu Pedido",
+      "description": "Analisamos o tipo de contacto com clientes que pretende que seja coberto."
+    },
+    "stepTwo": {
+      "label": "[02]",
+      "title": "Discutimos os Detalhes",
+      "description": "Esclarecemos o trabalho envolvido, o volume previsto e as instruções que a sua equipa precisa que sigamos."
+    },
+    "stepThree": {
+      "label": "[03]",
+      "title": "Definimos a Passagem",
+      "description": "Descrevemos o que a Vinotoraup pode tratar e quando um caso deve regressar à sua equipa."
+    }
+  },
+  "LetsTalkStillDeciding": {
+    "titleOne": "Ainda a Decidir o Que",
+    "titleTwo": "Quer Transferir?",
+    "description": "Pode começar pelas chamadas e acompanhamentos que geram mais pressão. A página de Cobertura mostra os tipos de trabalho que a Vinotoraup pode assumir.",
+    "link": "Explorar a Cobertura"
+  },
+  "TermsHero": {
+    "titleStart": "Termos de",
+    "titleHighlight": "Serviço",
+    "description": "Estes Termos de Serviço («Termos») regem o acesso e a utilização do website da Vintora <website>vinotoraup.com</website>, incluindo o seu conteúdo informativo, as funcionalidades de recrutamento, os formulários de contacto e os meios de pedidos de informação empresariais."
+  },
+  "PrivacyHero": {
+    "title": "Aviso de Privacidade",
+    "description": "Este Aviso de Privacidade explica como a Vintora recolhe, utiliza, armazena, partilha e protege dados pessoais quando as pessoas visitam o nosso website, exploram oportunidades de carreira, enviam candidaturas, fazem pedidos de informação empresariais ou comunicam com os nossos representantes."
+  },
+  "CookieHero": {
+    "title": "Aviso de Cookies",
+    "description": "Este Aviso de Cookies explica como o website da Vintora <website>vinotoraup.com</website> pode utilizar cookies e tecnologias semelhantes para suportar a funcionalidade do website, manter a segurança, memorizar as preferências dos visitantes e operar as funcionalidades configuradas."
+  },
+  "RefundHero": {
+    "title": "Política de Reembolso",
+    "description": "Esta Política de Reembolso explica como a Vintora analisa ajustes de pagamento, correções de faturação, cancelamentos, créditos e pedidos de reembolso relacionados com os seus serviços de outsourcing empresarial."
+  },
+  "OurMissionHero": {
+    "titleStart": "Criar Valor Através do",
+    "titleHighlight": "Talento e do Propósito",
+    "description": "Na Vintora, a nossa missão é ligar o potencial humano a resultados empresariais com significado. Combinamos experiência em atendimento ao cliente e outsourcing com o compromisso de promover a progressão profissional no setor financeiro. A nossa filosofia é simples: práticas responsáveis, colaboradores motivados e um sentido claro de direção constroem organizações mais fortes.",
+    "button": "Ver Vagas Disponíveis"
+  },
+  "OurMissionValues": {
+    "sectionTop": "Aquilo Que Defendemos",
+    "titleOne": "Princípios",
+    "titleTwo": "Que Definem o Nosso Rumo",
+    "description": "Os nossos valores influenciam a forma como enfrentamos desafios, tomamos decisões e estabelecemos relações com colegas e parceiros de negócio.",
+    "values": {
+      "integrity": {
+        "title": "Integridade na Prática",
+        "description": "A honestidade, a responsabilidade e a conduta ética orientam as nossas decisões. Acreditamos que a credibilidade se conquista com ações consistentes e uma comunicação transparente."
+      },
+      "perspectives": {
+        "title": "Perspetivas Diversas",
+        "description": "Percursos e pontos de vista variados trazem novas ideias. Incentivamos o diálogo aberto e a análise ponderada de diferentes opiniões."
+      },
+      "quality": {
+        "title": "Compromisso com a Qualidade",
+        "description": "A atenção ao detalhe faz a diferença. Das tarefas do dia a dia às situações complexas, valorizamos a consistência, o bom senso e uma abordagem responsável em cada tarefa."
+      },
+      "adaptability": {
+        "title": "Adaptabilidade na Prática",
+        "description": "Os setores evoluem, as prioridades mudam e surgem novos desafios. Valorizamos a flexibilidade e a capacidade de responder de forma construtiva a circunstâncias em mudança."
+      }
+    }
+  },
+  "OurMissionCareer": {
+    "sectionTop": "Desenvolvimento de Carreira na Prática",
+    "titleOne": "Assumir a Responsabilidade",
+    "titleTwo": "pelo Seu Futuro",
+    "descriptionOne": "O crescimento profissional exige mais do que tempo numa função. Implica desenvolver bom senso, compreender os objetivos mais amplos da organização e mostrar disponibilidade para responsabilidades adicionais.",
+    "descriptionTwo": "A Vintora incentiva os colaboradores a olhar para além das suas funções imediatas, a identificar áreas de melhoria e a pensar na direção profissional que pretendem seguir.",
+    "descriptionThree": "Do reforço de competências especializadas à preparação para funções de supervisão, a progressão depende do desempenho individual, das qualificações relevantes e das vagas disponíveis.",
+    "button": "Veja Como Pode Progredir"
+  },
+  "OurMissionCommitment": {
+    "sectionTop": "O Nosso Compromisso",
+    "titleOne": "Um Padrão Comum",
+    "titleTwo": "para Todas as Relações",
+    "cards": {
+      "employees": {
+        "title": "Para os Nossos Colaboradores",
+        "description": "Procuramos proporcionar um ambiente marcado pelo tratamento justo, por expectativas claras e pelo reconhecimento dos contributos individuais."
+      },
+      "partners": {
+        "title": "Para os Nossos Parceiros de Negócio",
+        "description": "Focamo-nos num serviço fiável, numa comunicação atenta e em soluções alinhadas com os requisitos operacionais acordados."
+      }
+    }
+  },
+  "OurMissionJoin": {
+    "titleOne": "Faça Parte",
+    "titleTwo": "do Que Estamos a Construir",
+    "description": "Todas as organizações são moldadas pelas decisões, pela dedicação e pelas perspetivas das pessoas que as compõem. A Vintora acolhe pessoas que valorizam um trabalho com propósito e querem contribuir para algo que vá além das suas responsabilidades imediatas.",
+    "button": "Junte-se à Vintora"
+  },
+  "ServicesHero": {
+    "titleStart": "Soluções Práticas para",
+    "titleHighlight": "Empresas Modernas",
+    "description": "Todas as organizações dependem de uma comunicação eficaz, de atividades coordenadas e de processos diários fiáveis. A Vintora presta soluções de experiência do cliente e de outsourcing de processos de negócio que ajudam as empresas a gerir funções essenciais, sem perderem o foco nas suas prioridades principais.",
+    "button": "Conheça a Nossa Missão"
+  },
+  "ServicesLines": {
+    "sectionTop": "As Nossas Áreas de Negócio",
+    "titleOne": "Experiência",
+    "titleTwo": "em Vários Setores",
+    "description": "A Vintora atua em várias áreas de outsourcing empresarial, cada uma com tarefas, responsabilidades e formas de interagir com os clientes próprias.",
+    "lines": {
+      "customerExperience": {
+        "label": "Experiência do Cliente",
+        "title": "Fazer Cada Interação Contar",
+        "descriptionOne": "Uma comunicação clara é essencial para manter boas relações com os clientes. Esta área de negócio abrange pedidos do dia a dia, pedidos de informação e conversas relacionadas com o serviço nos canais de comunicação acordados.",
+        "descriptionTwo": "O nosso foco é dar respostas úteis, tratar as preocupações dos clientes e criar interações consistentes que reflitam as expectativas de cada cliente empresarial."
+      },
+      "sales": {
+        "label": "Vendas e Relação com Clientes",
+        "title": "Transformar Conversas em Relações",
+        "descriptionOne": "A comunicação comercial implica compreender os interesses dos clientes, apresentar ofertas relevantes e manter relações produtivas.",
+        "descriptionTwo": "Esta área inclui pedidos relacionados com vendas, atividades de envolvimento de clientes e comunicação que ajuda as organizações a ligar os seus produtos ou serviços ao público certo."
+      },
+      "administrative": {
+        "label": "Operações Administrativas",
+        "title": "Manter as Tarefas Essenciais Organizadas",
+        "descriptionOne": "Por trás de cada interação com o cliente existem processos que exigem atenção, rigor e coordenação.",
+        "descriptionTwo": "As atividades administrativas podem incluir a gestão de documentação, a organização de informação, a atualização de registos e o apoio a tarefas operacionais recorrentes que mantêm os fluxos de trabalho internos a funcionar sem problemas."
+      },
+      "technical": {
+        "label": "Assistência Técnica",
+        "title": "Tornar as Questões Complexas Mais Simples",
+        "descriptionOne": "As questões técnicas exigem paciência, clareza e uma abordagem estruturada na identificação de problemas.",
+        "descriptionTwo": "Esta função ajuda os clientes com problemas relacionados com o serviço, explica os procedimentos relevantes e encaminha as questões mais especializadas para as pessoas certas, quando necessário."
+      }
+    }
+  },
+  "ServicesApproach": {
+    "sectionTop": "Como Criamos Valor",
+    "titleOne": "Uma Abordagem",
+    "titleTwo": "Centrada no Que Importa",
+    "description": "Um outsourcing eficaz envolve mais do que transferir tarefas. Exige compreender as expectativas, comunicar de forma consistente e adaptar-se à medida que os requisitos evoluem.",
+    "guides": {
+      "clarity": {
+        "title": "Clareza",
+        "description": "Responsabilidades e comunicação claras ajudam a criar um entendimento comum sobre o trabalho envolvido."
+      },
+      "consistency": {
+        "title": "Consistência",
+        "description": "Uma abordagem ponderada às atividades de rotina ajuda a manter interações fiáveis e fluxos de trabalho organizados."
+      },
+      "adaptability": {
+        "title": "Adaptabilidade",
+        "description": "A mudança de prioridades pode exigir abordagens diferentes. Reconhecemos a necessidade de ajustar os nossos métodos à medida que as circunstâncias evoluem."
+      },
+      "accountability": {
+        "title": "Responsabilidade",
+        "description": "Assumir a responsabilidade pelas tarefas atribuídas e reconhecer quando é necessário um maior envolvimento é essencial para uma operação responsável."
+      }
+    }
+  },
+  "ServicesBehind": {
+    "sectionTop": "Por Trás de Cada Serviço",
+    "titleOne": "O Trabalho",
+    "titleTwo": "Que Faz a Diferença",
+    "descriptionOne": "Cada função de outsourcing depende de uma combinação diferente de capacidades. Algumas funções exigem uma comunicação segura e uma escuta atenta; outras envolvem pensamento analítico, rigor administrativo ou a capacidade de explicar informação técnica.",
+    "descriptionTwo": "Na Vintora, estas atividades dão a conhecer o lado prático das operações empresariais. Perceber como as diferentes funções contribuem para objetivos mais amplos ajuda a ter uma visão mais clara do setor e das suas responsabilidades.",
+    "quote": "Um bom serviço começa por conhecer a tarefa, compreender o seu propósito e encarar cada interação com cuidado."
+  },
+  "ServicesPaths": {
+    "join": {
+      "titleOne": "Tem Interesse em",
+      "titleTwo": "Juntar-se à Nossa Equipa?",
+      "description": "Descubra o que significa trabalhar na Vintora e dê o primeiro passo para fazer parte da nossa comunidade.",
+      "button": "Encontre o Seu Lugar na Vintora"
+    },
+    "partner": {
+      "titleOne": "Procura",
+      "titleTwo": "um Parceiro de Outsourcing?",
+      "description": "Diga-nos com que funções a sua empresa precisa de ajuda e o que gostaria de discutir.",
+      "button": "Fale Sobre as Suas Necessidades"
+    }
+  },
+  "TestimonialsHero": {
+    "titleStart": "Cada Voz Tem",
+    "titleHighlight": "uma História",
+    "description": "Na Vintora, acreditamos que cada percurso profissional oferece uma perspetiva única sobre as responsabilidades do dia a dia, as conquistas pessoais e as relações criadas pelo caminho. Descubra como pode ser trabalhar na Vintora através das histórias e opiniões apresentadas abaixo.",
+    "button": "Trabalhe Connosco"
+  },
+  "TestimonialsVoices": {
+    "sectionTop": "Testemunhos de Dentro da Vintora",
+    "titleOne": "Nas Suas",
+    "titleTwo": "Próprias Palavras",
+    "description": "Diferentes percursos e ambições moldam a forma como encaramos o nosso trabalho. Eis algumas perspetivas sobre os desafios, as conquistas e os momentos que podem tornar um percurso profissional memorável.",
+    "voices": {
+      "amelia": {
+        "quote": "«Antes de entrar na Vintora, nunca tinha trabalhado numa função de contacto com clientes. O que mais valorizo é o quanto aprendi ao lidar com situações diferentes. Começamos a reparar como as pessoas comunicam de formas distintas, e encontrar a abordagem certa torna-se uma competência em si mesma.»",
+        "name": "Amelia Foster",
+        "role": "Agente de Relação com o Cliente"
+      },
+      "daniel": {
+        "quote": "«Vender é muito mais do que ter uma boa conversa. É ouvir com atenção, perceber o que é importante para a outra pessoa e saber quando ajustar a abordagem. Ganhei mais confiança para lidar com situações desconhecidas.»",
+        "name": "Daniel Brooks",
+        "role": "Representante de Vendas"
+      },
+      "sophie": {
+        "quote": "«Gosto da parte organizacional da minha função. É gratificante dar sentido à informação, manter tudo em ordem e saber que pequenos detalhes podem fazer a diferença para que o dia corra bem.»",
+        "name": "Sophie Mitchell",
+        "role": "Assistente Administrativa"
+      },
+      "oliver": {
+        "quote": "«A maior mudança para mim foi a forma como encaro as tarefas difíceis. Em vez de procurar uma resposta rápida, aprendi a compreender bem a situação antes de tomar uma decisão. Essa mudança tem sido muito valiosa.»",
+        "name": "Oliver Bennett",
+        "role": "Especialista Sénior"
+      }
+    }
+  },
+  "TestimonialsDepartments": {
+    "sectionTop": "Dentro dos Nossos Departamentos",
+    "titleOne": "Há Mais do Que Uma Forma",
+    "titleTwo": "de Fazer a Diferença",
+    "description": "Cada departamento oferece uma visão diferente de como funciona uma organização. Do tratamento de pedidos à coordenação de atividades internas, as responsabilidades individuais contribuem para o panorama geral.",
+    "departments": {
+      "customerRelations": {
+        "department": "Relação com o Cliente",
+        "name": "Chloe Harrison",
+        "role": "Especialista de Relação com o Cliente",
+        "quote": "«Há dias imprevisíveis, e é isso que torna a função interessante. Aprendemos a manter a calma, a pensar com clareza e a comunicar com todo o tipo de personalidades.»"
+      },
+      "commercial": {
+        "department": "Operações Comerciais",
+        "name": "Ethan Clarke",
+        "role": "Coordenador de Vendas",
+        "quote": "«Sempre gostei de trabalho que envolva planeamento e comunicação. Participar nas atividades comerciais mostrou-me como é importante compreender tanto os detalhes como o panorama geral.»"
+      },
+      "management": {
+        "department": "Gestão de Equipas",
+        "name": "Grace Wilson",
+        "role": "Líder de Equipa",
+        "quote": "«Para mim, uma das partes mais gratificantes de liderar uma equipa é ver alguém tornar-se mais independente. Ajudar os colegas a encontrar a sua própria abordagem vale muitas vezes mais do que simplesmente dar instruções.»"
+      }
+    }
+  },
+  "TestimonialsAchievement": {
+    "sectionTop": "Por Trás da Conquista",
+    "title": "De Aprender o Básico a Liderar Outros",
+    "journeyTitle": "Um Percurso de Carreira — Charlotte Evans",
+    "journeyRole": "Líder de Equipa | Anteriormente Agente de Relação com o Cliente",
+    "journeyQuote": "«Entrei numa função de contacto com clientes e, no início, o meu principal objetivo era simplesmente compreender o trabalho e sentir-me à vontade com as responsabilidades do dia a dia. Com o tempo, comecei a interessar-me mais pela forma como toda a equipa funcionava. Passei a prestar atenção à forma como os desafios eram resolvidos, como as decisões eram tomadas e o que ajudava os colegas a darem o seu melhor. Assumir uma função de liderança mudou completamente a minha perspetiva. Já não se trata apenas de concluir as próprias tarefas. É preciso pensar em como todos trabalham em conjunto, perceber quando alguém precisa de orientação e tomar decisões que afetam toda a equipa. Olhando para trás, o mais valioso foi descobrir capacidades que não sabia que tinha quando comecei.»",
+    "pathLabel": "Percurso de Carreira:",
+    "pathFrom": "Agente de Relação com o Cliente",
+    "pathTo": "Líder de Equipa"
+  },
+  "TestimonialsJoin": {
+    "titleOne": "Faça Parte",
+    "titleTwo": "da Nossa História",
+    "descriptionOne": "Cada percurso profissional é diferente. O importante é encontrar uma função que corresponda aos seus interesses e lhe dê a oportunidade de descobrir o que vem a seguir.",
+    "descriptionTwo": "Se está pronto para um novo desafio, veja as vagas disponíveis na Vintora e encontre a que mais se adequa a si.",
+    "button": "Ver Funções Disponíveis"
+  },
+  "OpportunitiesHero": {
+    "titleStart": "Encontre uma Função Que o Faça",
+    "titleHighlight": "Avançar",
+    "description": "Procura uma função que corresponda às suas capacidades e ambições? A Vintora oferece possibilidades de carreira nas áreas de relação com o cliente, vendas, administração e coordenação de equipas. Descubra até onde os seus interesses o podem levar, saiba mais sobre as diferentes responsabilidades e encontre o ponto de partida certo para o próximo capítulo da sua vida profissional.",
+    "button": "Porquê Trabalhar Connosco"
+  },
+  "OpportunitiesOpenings": {
+    "sectionTop": "Vagas Atuais",
+    "titleOne": "Descubra Onde",
+    "titleTwo": "Pode Fazer a Diferença",
+    "description": "Consulte as funções em destaque abaixo para conhecer as diferentes funções, as suas responsabilidades e as qualificações que o podem ajudar a ter sucesso.",
+    "apply": "Candidatar-me a Esta Função",
+    "roles": {
+      "customerRelations": {
+        "area": "Experiência do Cliente",
+        "title": "Agente de Relação com o Cliente",
+        "summary": "Faça parte da comunicação que cria interações positivas com os clientes. Esta função envolve responder a pedidos, prestar as informações relevantes e ajudar nos pedidos de serviço do dia a dia.",
+        "details": "Vai deparar-se com várias situações que exigem uma escuta atenta, paciência e a capacidade de explicar a informação com clareza. A função proporciona contacto prático com a comunicação com clientes e com os processos por trás de um serviço eficaz.",
+        "responsibilities": [
+          "Responder aos pedidos dos clientes através dos canais de comunicação definidos, prestando informações corretas e úteis.",
+          "Ajudar em pedidos de rotina, questões relacionadas com a conta e dúvidas gerais sobre o serviço, de acordo com as orientações estabelecidas.",
+          "Manter registos claros das conversas, dos pedidos e das ações de acompanhamento relevantes.",
+          "Identificar os assuntos que exigem atenção adicional e encaminhá-los para o departamento adequado.",
+          "Contribuir para padrões de serviço consistentes através de uma comunicação profissional e de um tratamento cuidadoso da informação."
+        ],
+        "candidate": [
+          "Excelentes capacidades de comunicação oral e escrita.",
+          "Uma atitude paciente, atenta e orientada para o cliente.",
+          "Confiança para tratar pedidos e encontrar soluções práticas.",
+          "Bons hábitos de organização e atenção ao detalhe.",
+          "Vontade de aprender novos procedimentos e de se adaptar a situações desconhecidas."
+        ]
+      },
+      "salesRepresentative": {
+        "area": "Vendas e Relação com Clientes",
+        "title": "Representante de Vendas",
+        "summary": "Contacte potenciais clientes, identifique os seus interesses e apresente-lhes os produtos ou serviços relevantes. Esta função combina sensibilidade comercial com comunicação interpessoal e é adequada para quem gosta de criar relações e de discutir ofertas personalizadas.",
+        "details": "Vai deparar-se com expectativas de clientes muito diferentes e aprender a conduzir as conversas com clareza e confiança. A função envolve também contribuir para atividades comerciais mais amplas e compreender os fatores que influenciam as decisões de compra.",
+        "responsibilities": [
+          "Comunicar com potenciais clientes e clientes atuais para compreender os seus interesses e necessidades.",
+          "Apresentar com clareza os produtos ou serviços relevantes, explicando as principais características e os benefícios práticos.",
+          "Tratar pedidos iniciais, responder a dúvidas comuns e encaminhar os assuntos mais complexos quando necessário.",
+          "Manter registos organizados das interações com clientes e das atividades relacionadas com vendas.",
+          "Coordenar com os colegas os acompanhamentos, as prioridades comerciais e as tarefas em curso."
+        ],
+        "candidate": [
+          "Capacidades de comunicação interpessoal e persuasiva confiantes.",
+          "Interesse em vendas, relação com clientes e atividades comerciais.",
+          "Boa capacidade de escuta e de compreensão das diferentes necessidades dos clientes.",
+          "Uma atitude proativa perante as tarefas e os objetivos atribuídos.",
+          "Boa gestão do tempo, capacidade de adaptação e discernimento profissional."
+        ]
+      },
+      "administrativeAssistant": {
+        "area": "Operações Administrativas",
+        "title": "Assistente Administrativo",
+        "summary": "Ajude a manter a organização e o rigor de atividades internas essenciais. Esta função centra-se na documentação, na gestão de informação e na coordenação de processos administrativos de rotina.",
+        "details": "Vai trabalhar com vários tipos de registos e ajudar a manter as tarefas do dia a dia estruturadas e acessíveis. Esta função é adequada para quem gosta de trabalho metódico, valoriza a precisão e tem satisfação em manter tudo em ordem nos bastidores.",
+        "responsibilities": [
+          "Preparar, organizar e manter a documentação de acordo com os procedimentos estabelecidos.",
+          "Atualizar registos internos e verificar se a informação está correta e completa.",
+          "Apoiar no agendamento, na correspondência administrativa e nas atividades de escritório recorrentes.",
+          "Coordenar a informação relevante entre departamentos para facilitar as operações de rotina.",
+          "Identificar dados em falta, comunicar discrepâncias e ajudar a manter processos de documentação organizados."
+        ],
+        "candidate": [
+          "Excelentes capacidades de organização e atenção ao rigor.",
+          "Confiança no tratamento de documentos, registos e informação administrativa.",
+          "Conhecimento das ferramentas informáticas de escritório e de comunicação digital mais comuns.",
+          "Capacidade de definir prioridades e cumprir prazos de forma eficaz.",
+          "Uma abordagem responsável e metódica perante informação confidencial ou sensível."
+        ]
+      },
+      "teamLeader": {
+        "area": "Gestão e Coordenação de Equipas",
+        "title": "Líder de Equipa",
+        "summary": "Assuma um papel ativo na orientação de colegas, na coordenação das atividades diárias e na manutenção de um ambiente de trabalho organizado. Esta função envolve supervisionar as responsabilidades atribuídas, resolver desafios operacionais e contribuir para uma comunicação eficaz dentro do departamento.",
+        "details": "Vai acompanhar o desempenho, identificar áreas de melhoria e ajudar os outros a cumprir as suas funções. Esta função destina-se a quem tem o discernimento, a sensibilidade interpessoal e a capacidade de organização necessários para assumir responsabilidades de supervisão.",
+        "responsibilities": [
+          "Coordenar as tarefas diárias e ajudar a definir prioridades claras para a equipa.",
+          "Dar orientação prática aos colegas e ajudar com questões relacionadas com o trabalho.",
+          "Acompanhar as atividades operacionais, identificar problemas de desempenho e comunicar as conclusões relevantes.",
+          "Resolver desafios de rotina, facilitar a resolução de problemas e escalar os assuntos quando adequado.",
+          "Contribuir para a coordenação da equipa, para um feedback construtivo e para a aplicação dos procedimentos de trabalho acordados."
+        ],
+        "candidate": [
+          "Experiência relevante em supervisão de equipas, coordenação ou função semelhante.",
+          "Excelentes capacidades interpessoais e confiança na orientação de colegas.",
+          "Boa capacidade de decisão e uma abordagem estruturada à resolução de desafios.",
+          "Capacidade de gerir prioridades concorrentes e manter uma comunicação clara.",
+          "Compreensão das expectativas de desempenho, da responsabilidade e da conduta profissional."
+        ]
+      }
+    },
+    "responsibilitiesTitle": "Principais Responsabilidades",
+    "candidateTitle": "Candidato Ideal"
+  },
+  "OpportunitiesFit": {
+    "sectionTop": "Encontre a Função Certa",
+    "titleOne": "A Função Certa",
+    "titleTwo": "Começa por Conhecer os Seus Pontos Fortes",
+    "lead": "Cada função exige uma combinação diferente de capacidades, interesses e experiência profissional.",
+    "description": "Pense no tipo de trabalho de que gosta, nas responsabilidades que se sente à vontade para assumir e nas áreas que gostaria de conhecer melhor. Analisar cada vaga com atenção pode ajudá-lo a decidir onde as suas qualificações podem ser mais relevantes."
+  },
+  "OpportunitiesApply": {
+    "sectionTop": "Como Candidatar-se",
+    "titleOne": "Três Passos Simples",
+    "titleTwo": "para Começar",
+    "steps": {
+      "choose": {
+        "title": "Escolha a Função",
+        "description": "Consulte as vagas disponíveis e analise as funções e os requisitos da vaga que lhe interessa."
+      },
+      "details": {
+        "title": "Preencha os Seus Dados",
+        "description": "Selecione <strong>Candidatar-me a Esta Função</strong> para abrir o formulário de candidatura. Introduza os seus dados de contacto e anexe o seu CV."
+      },
+      "submit": {
+        "title": "Envie a Sua Candidatura",
+        "description": "Verifique se os seus dados estão corretos antes de os enviar. Os candidatos selecionados para uma análise mais aprofundada poderão ser contactados sobre a fase seguinte."
+      }
+    }
+  },
+  "OpportunitiesMore": {
+    "titleOne": "Há Mais a Considerar",
+    "titleTwo": "do Que o Nome da Função",
+    "description": "Saiba mais sobre a vida na Vintora, os diferentes percursos que os colaboradores podem seguir e o que significa fazer parte da nossa empresa.",
+    "button": "Saiba Como É Trabalhar na Vintora"
+  },
+  "FaqHero": {
+    "titleStart": "Tudo o Que Precisa de Saber",
+    "titleHighlight": "Sobre a Vintora",
+    "description": "Encontre informações úteis sobre as funções disponíveis, os requisitos de candidatura, os regimes de trabalho e o desenvolvimento profissional na Vintora."
+  },
+  "FaqGroups": {
+    "positions": {
+      "sectionTop": "Vagas Disponíveis",
+      "titleOne": "Encontre uma Função",
+      "titleTwo": "Adequada aos Seus Interesses",
+      "questions": {
+        "types": {
+          "question": "Que tipos de funções existem na Vintora?",
+          "answer": "As funções podem incluir relação com o cliente, vendas, administração e coordenação de equipas. Consulte a nossa <link>página de vagas</link> para ver as ofertas atuais."
+        },
+        "skills": {
+          "question": "Que competências procura a Vintora nos candidatos?",
+          "answer": "A comunicação, a capacidade de adaptação e uma atitude responsável são valorizadas em muitas funções. Os requisitos específicos variam consoante a vaga."
+        },
+        "otherField": {
+          "question": "Posso candidatar-me a uma função fora da minha área anterior?",
+          "answer": "Pode candidatar-se às vagas que correspondam aos seus interesses e qualificações. A experiência relevante e os restantes requisitos estão indicados em cada anúncio."
+        }
+      }
+    },
+    "applications": {
+      "sectionTop": "Candidaturas e Recrutamento",
+      "titleOne": "Do Interesse",
+      "titleTwo": "à Candidatura",
+      "questions": {
+        "howToApply": {
+          "question": "Como posso candidatar-me a uma função?",
+          "answer": "Visite a nossa <link>página de Oportunidades de Emprego</link>, selecione uma função adequada e preencha o formulário de candidatura com os dados solicitados."
+        },
+        "afterApplying": {
+          "question": "O que acontece depois de enviar a minha candidatura?",
+          "answer": "As candidaturas são analisadas em função dos requisitos da vaga. Os candidatos selecionados para a fase seguinte serão contactados com mais informações."
+        },
+        "several": {
+          "question": "Posso candidatar-me a mais do que uma vaga?",
+          "answer": "Pode manifestar interesse em várias funções. Indique claramente as funções a que pretende ser considerado."
+        }
+      }
+    },
+    "working": {
+      "sectionTop": "Trabalhar na Vintora",
+      "titleOne": "Um Olhar Mais Próximo",
+      "titleTwo": "Sobre a Vida Profissional",
+      "questions": {
+        "remote": {
+          "question": "As funções são remotas ou presenciais?",
+          "answer": "O regime de trabalho depende da função. Consulte a descrição da vaga para obter informações sobre o local e o formato."
+        },
+        "leadership": {
+          "question": "Existem oportunidades para chegar a funções de liderança?",
+          "answer": "Os colaboradores podem ser considerados para funções de supervisão, incluindo Líder de Equipa, consoante as suas qualificações, o seu desempenho e as vagas disponíveis."
+        },
+        "environment": {
+          "question": "O que posso esperar do ambiente de trabalho?",
+          "answer": "A Vintora valoriza a comunicação construtiva, o respeito mútuo e uma abordagem responsável às tarefas do dia a dia."
+        },
+        "training": {
+          "question": "A Vintora oferece formação profissional?",
+          "answer": "As necessidades de formação variam consoante a função. Os detalhes de qualquer formação ou plano de desenvolvimento específico da função devem ser confirmados durante o recrutamento."
+        }
+      }
+    }
+  },
+  "FaqJoin": {
+    "titleOne": "Encontre o Seu Lugar",
+    "titleTwo": "na Vintora",
+    "description": "Tem interesse em juntar-se à nossa organização? Consulte as vagas atuais para saber mais sobre cada função ou apresente-se através do nosso formulário de candidatura.",
+    "button": "Ver Vagas Atuais",
+    "secondaryButton": "Enviar Candidatura"
+  },
+  "WorkWithUsHero": {
+    "titleStart": "A Sua Ambição",
+    "titleHighlight": "Tem Lugar Aqui",
+    "description": "Uma carreira gratificante passa por encontrar um trabalho que o desafie, alargue a sua perspetiva e o inspire a ir mais longe. Acolhemos pessoas motivadas que querem adquirir conhecimentos práticos do setor e explorar novas possibilidades em experiência do cliente, vendas e operações empresariais.",
+    "button": "Encontre a Sua Próxima Função"
+  },
+  "WorkWithUsCulture": {
+    "sectionTop": "A Vida na Vintora",
+    "titleOne": "Um Local de Trabalho",
+    "titleTwo": "Feito de Ligações do Dia a Dia",
+    "descriptionOne": "O ambiente de uma empresa é definido por mais do que as suas atividades diárias. Está na forma como os colegas comunicam, lidam com situações inesperadas e contribuem para objetivos comuns.",
+    "descriptionTwo": "Valorizamos uma atitude aberta, o feedback construtivo e a capacidade de trabalhar com os outros na procura de soluções práticas.",
+    "guidesTitle": "O Que É Importante na Nossa Cultura de Trabalho?",
+    "guides": {
+      "communication": {
+        "title": "Comunicação Aberta",
+        "description": "Partilhar ideias, fazer as perguntas certas e trocar feedback ajuda a criar entendimento entre departamentos."
+      },
+      "responsibility": {
+        "title": "Responsabilidade Pessoal",
+        "description": "Valorizamos uma abordagem ponderada às tarefas, o cumprimento dos compromissos e a capacidade de tomar decisões informadas."
+      },
+      "encouragement": {
+        "title": "Incentivo Mútuo",
+        "description": "Reconhecer as conquistas e dar orientação quando é necessário pode tornar a colaboração diária mais gratificante."
+      }
+    }
+  },
+  "WorkWithUsDevelopment": {
+    "sectionTop": "Desenvolvimento Profissional",
+    "titleOne": "Transforme o Conhecimento",
+    "titleTwo": "em Capacidade",
+    "descriptionOne": "Cada tarefa é uma oportunidade para aprender algo novo. Na Vintora, reconhecemos o valor da aprendizagem prática e do desenvolvimento de capacidades que continuam relevantes à medida que as responsabilidades mudam.",
+    "descriptionTwo": "Trabalhar em funções de contacto com clientes e em funções operacionais pode dar a conhecer aos colaboradores novos desafios, práticas do setor e disciplinas profissionais.",
+    "journeys": {
+      "expertise": {
+        "title": "Desenvolva Competências Práticas",
+        "description": "Familiarize-se com os processos do setor, as técnicas de comunicação e os requisitos da área que escolheu."
+      },
+      "perspective": {
+        "title": "Alargue a Sua Perspetiva",
+        "description": "Perceba como os vários departamentos contribuem para os objetivos comerciais e como as suas atividades se relacionam entre si."
+      },
+      "confidence": {
+        "title": "Reforce a Sua Confiança",
+        "description": "Enfrente situações desconhecidas com mais autonomia à medida que os seus conhecimentos e capacidades se desenvolvem."
+      }
+    }
+  },
+  "WorkWithUsPaths": {
+    "sectionTop": "Percursos de Carreira na Vintora",
+    "titleOne": "Mais do Que",
+    "titleTwo": "Um Caminho em Frente",
+    "descriptionOne": "A sua primeira função não tem de determinar todo o seu futuro profissional. Funções diferentes exigem capacidades diferentes, e descobrir onde estão os seus interesses pode ser uma parte importante da construção de uma carreira duradoura.",
+    "descriptionTwo": "A Vintora reconhece várias direções possíveis para a progressão profissional.",
+    "lines": {
+      "specialist": {
+        "title": "Especialização",
+        "description": "Aprofunde os seus conhecimentos numa determinada função e desenvolva as capacidades necessárias para assumir tarefas mais exigentes."
+      },
+      "leadership": {
+        "title": "Liderança de Equipas",
+        "description": "Para quem tem interesse em orientar outras pessoas, funções de supervisão como a de Líder de Equipa podem ser uma oportunidade para coordenar colegas, supervisionar atividades e assumir uma responsabilidade mais ampla."
+      },
+      "management": {
+        "title": "Gestão Operacional",
+        "description": "A experiência em vários departamentos pode ser a base para assumir responsabilidades mais amplas de coordenação e gestão."
+      }
+    }
+  },
+  "WorkWithUsJoin": {
+    "sectionTop": "Como Entrar na Vintora",
+    "titleOne": "Encontre a Opção Certa",
+    "titleTwo": "para o Seu Próximo Passo",
+    "description": "Tem interesse em juntar-se à nossa organização? Comece por consultar as vagas atuais e identificar uma função adequada ao seu percurso e aos seus interesses.",
+    "button": "Ver Vagas Disponíveis",
+    "journeys": {
+      "browse": {
+        "title": "Consulte as Vagas Disponíveis",
+        "description": "Visite a <link>página de Oportunidades de Emprego</link> para ver as vagas atuais e conhecer as respetivas responsabilidades."
+      },
+      "requirements": {
+        "title": "Analise os Requisitos",
+        "description": "Verifique as qualificações, as capacidades relevantes e o regime de trabalho associados à função que prefere."
+      },
+      "apply": {
+        "title": "Envie a Sua Candidatura",
+        "description": "Preencha o formulário de candidatura disponível na <link>página de Oportunidades de Emprego</link> e inclua as informações solicitadas."
+      }
+    }
+  },
+  "WorkWithUsNext": {
+    "sectionTop": "O Que Acontece a Seguir?",
+    "titleOne": "Da Candidatura",
+    "titleTwo": "ao Primeiro Contacto",
+    "descriptionOne": "Depois de enviar os seus dados, analisaremos a sua candidatura em função dos requisitos da função selecionada.",
+    "descriptionTwo": "Os candidatos cujo perfil corresponda aos critérios de recrutamento poderão ser contactados para falar sobre o seu percurso, os seus interesses e os possíveis próximos passos.",
+    "quote": "Aconselhamos os candidatos a analisar cada vaga com atenção e a fornecer informações corretas sobre as suas qualificações."
+  },
+  "WorkWithUsCta": {
+    "join": {
+      "titleOne": "Pronto para",
+      "titleTwo": "Dar o Próximo Passo?",
+      "description": "Novas responsabilidades, desafios desconhecidos e novas ambições podem definir o que vem a seguir. Se tem interesse em contribuir para a Vintora, explore as funções que correspondem aos seus objetivos profissionais.",
+      "button": "Ver Vagas Atuais"
+    },
+    "partner": {
+      "titleOne": "Tem Interesse em",
+      "titleTwo": "Trabalhar com a Vintora?",
+      "description": "Se está a ponderar um parceiro externo para as suas operações, teremos todo o gosto em conhecer melhor as suas necessidades e discutir uma possível cooperação.",
+      "button": "Fale Sobre as Necessidades da Sua Empresa"
+    }
+  },
+  "RequestQuoteHero": {
+    "titleStart": "Vamos Discutir as",
+    "titleHighlight": "Necessidades da Sua Empresa",
+    "descriptionOne": "Procura um parceiro de outsourcing? A Vintora presta serviços de experiência do cliente e serviços operacionais que ajudam as organizações a gerir funções essenciais do negócio.",
+    "descriptionTwo": "Fale-nos das necessidades da sua empresa e vamos ver como a nossa experiência se pode alinhar com os seus objetivos."
+  },
+  "QuoteForm": {
+    "sectionTop": "Diga-nos do Que Precisa",
+    "titleOne": "Envie",
+    "titleTwo": "o Seu Pedido",
+    "description": "Preencha o formulário abaixo com alguns dados sobre a sua organização e os serviços que lhe interessam. Estas informações ajudam-nos a compreender melhor o seu pedido e o tipo de apoio de que precisa.",
+    "form": {
+      "required": "(obrigatório)",
+      "optional": "(opcional)",
+      "fullName": {
+        "label": "Nome Completo",
+        "placeholder": "Introduza o seu nome completo",
+        "error": "Introduza o seu nome completo."
+      },
+      "company": {
+        "label": "Nome da Empresa",
+        "placeholder": "Introduza o nome da sua empresa"
+      },
+      "email": {
+        "label": "Endereço de E-mail",
+        "placeholder": "Introduza o seu endereço de e-mail",
+        "error": "Introduza um endereço de e-mail válido."
+      },
+      "phone": {
+        "label": "Número de Telefone",
+        "placeholder": "Introduza o seu número de contacto",
+        "error": "Introduza o seu número de telefone."
+      },
+      "service": {
+        "label": "Serviço Pretendido",
+        "placeholder": "Selecione um serviço",
+        "error": "Escolha um serviço."
+      },
+      "services": {
+        "customerExperience": "Experiência do Cliente",
+        "salesEngagement": "Vendas e Relação com Clientes",
+        "administrativeOperations": "Operações Administrativas",
+        "technicalAssistance": "Assistência Técnica",
+        "multipleServices": "Vários Serviços",
+        "other": "Outro / Ainda Não Sei"
+      },
+      "requirements": {
+        "label": "As Suas Necessidades",
+        "placeholder": "Descreva brevemente os serviços ou o apoio que a sua empresa procura."
+      },
+      "consent": {
+        "label": "Consentimento de Privacidade",
+        "text": "Aceito o tratamento dos meus dados pessoais conforme descrito no <privacy>Aviso de Privacidade</privacy>.",
+        "error": "Aceite o tratamento dos seus dados pessoais."
+      },
+      "submit": "Enviar Pedido"
+    },
+    "success": {
+      "title": "Pedido Recebido!",
+      "description": "Obrigado por contactar a Vintora. O seu pedido foi enviado. A nossa equipa poderá entrar em contacto consigo para esclarecer as suas necessidades e discutir os próximos passos."
+    }
+  },
+  "ApplyDialog": {
+    "title": "Dê o Próximo Passo com a Vintora",
+    "description": "Tem interesse em juntar-se à nossa equipa? Preencha o formulário abaixo para se candidatar à função escolhida.",
+    "close": "Fechar",
+    "form": {
+      "required": "(obrigatório)",
+      "fullName": {
+        "label": "Nome Completo",
+        "placeholder": "Introduza o seu nome completo",
+        "error": "Introduza o seu nome completo."
+      },
+      "email": {
+        "label": "Endereço de E-mail",
+        "placeholder": "Introduza o seu endereço de e-mail",
+        "error": "Introduza um endereço de e-mail válido."
+      },
+      "phone": {
+        "label": "Número de Telefone",
+        "placeholder": "Introduza o seu número de contacto",
+        "error": "Introduza o seu número de telefone."
+      },
+      "position": {
+        "label": "Função a Que Se Candidata",
+        "placeholder": "Selecione uma função",
+        "error": "Escolha uma função."
+      },
+      "positions": {
+        "customerRelations": "Agente de Relação com o Cliente",
+        "salesRepresentative": "Representante de Vendas",
+        "administrativeAssistant": "Assistente Administrativo",
+        "teamLeader": "Líder de Equipa"
+      },
+      "optional": "(opcional)",
+      "cv": {
+        "label": "Carregue o Seu CV",
+        "error": "Anexe o seu CV."
+      },
+      "portfolio": {
+        "label": "Portefólio ou Documento Complementar"
+      },
+      "file": {
+        "button": "Escolher Ficheiro",
+        "hint": "PDF, DOC ou DOCX",
+        "formatError": "Escolha um ficheiro PDF, DOC ou DOCX.",
+        "sizeError": "O ficheiro deve ter 5 MB ou menos."
+      },
+      "message": {
+        "label": "Informações Adicionais",
+        "placeholder": "Diga-nos tudo o que gostaria que soubéssemos sobre a sua candidatura."
+      },
+      "consent": {
+        "label": "Consentimento de Privacidade",
+        "text": "Aceito o tratamento dos meus dados pessoais para fins de recrutamento conforme descrito no <privacy>Aviso de Privacidade</privacy>.",
+        "error": "Aceite o tratamento dos seus dados pessoais."
+      },
+      "submit": "Enviar Candidatura"
+    },
+    "success": {
+      "title": "Candidatura Recebida!",
+      "description": "Obrigado pelo seu interesse na Vintora. A sua candidatura foi enviada. Se o seu perfil corresponder aos requisitos da função selecionada, a nossa equipa de recrutamento poderá contactá-lo sobre os próximos passos."
+    }
+  },
+  "TermsPage": {
+    "toc": {
+      "about": "Sobre a Vintora",
+      "websiteUse": "Utilização do Website",
+      "careers": "Informação sobre Carreiras e Vagas",
+      "applications": "Candidaturas a Emprego",
+      "enquiries": "Pedidos de Informação Empresariais e Orçamentos",
+      "agreements": "Contratos de Prestação de Serviços",
+      "fees": "Preços e Pagamentos",
+      "ip": "Propriedade Intelectual",
+      "availability": "Informação e Disponibilidade do Website",
+      "thirdParty": "Recursos de Terceiros",
+      "confidentiality": "Confidencialidade e Dados Pessoais",
+      "liability": "Responsabilidade",
+      "changes": "Alterações a Estes Termos",
+      "law": "Lei Aplicável",
+      "contact": "Contacto"
+    },
+    "intro": [
+      "A Vintora atua na área da experiência do cliente e do outsourcing de processos de negócio (BPO), prestando serviços a organizações em diferentes funções operacionais. O website apresenta também aos potenciais candidatos oportunidades de carreira, desenvolvimento profissional e informação relacionada com emprego.",
+      "Ao aceder ou utilizar o website, os visitantes aceitam cumprir estes Termos na medida permitida pela lei aplicável. Determinadas atividades, incluindo relações comerciais e relações de emprego, podem estar sujeitas a acordos ou condições adicionais.",
+      "Leia atentamente estes Termos antes de utilizar o website ou de enviar informações através dos seus formulários."
+    ],
+    "sections": {
+      "about": [
+        "A Vintora presta serviços de outsourcing empresarial nas áreas de experiência do cliente, vendas e relação com clientes, operações administrativas e assistência técnica. Estas atividades ajudam as organizações a cumprir os seus requisitos operacionais através de serviços definidos e de uma colaboração profissional.",
+        "Para além das suas atividades comerciais, a Vintora apresenta informação sobre a sua cultura organizacional, as funções profissionais, os possíveis percursos de carreira e as oportunidades de recrutamento. Os visitantes podem consultar as vagas disponíveis, conhecer as responsabilidades relevantes e enviar candidaturas através das funcionalidades próprias do website.",
+        "A informação publicada no website destina-se a dar uma visão geral da Vintora e das suas atividades. Não constitui um compromisso vinculativo de prestar determinados serviços, de oferecer emprego ou de garantir progressão profissional.",
+        "A natureza, a disponibilidade e as condições de qualquer relação comercial ou de emprego são determinadas pelos acordos relevantes, pelos procedimentos de recrutamento e pelos requisitos legais aplicáveis."
+      ],
+      "websiteUse": [
+        "Os visitantes podem aceder ao website para fins lícitos, incluindo consultar informação sobre a empresa, conhecer os serviços empresariais, considerar oportunidades de emprego e enviar pedidos de informação.",
+        "Espera-se que os utilizadores interajam com o website de forma responsável e forneçam informações corretas ao preencher formulários ou ao comunicar com a Vintora.",
+        "São proibidas as seguintes atividades:",
+        {
+          "list": [
+            "Enviar informações falsas, fraudulentas, enganosas ou ilícitas.",
+            "Tentar aceder sem autorização a sistemas, contas, bases de dados ou materiais confidenciais de acesso restrito.",
+            "Introduzir vírus, software malicioso ou outras tecnologias destinadas a danificar ou perturbar o funcionamento do website.",
+            "Interferir com a segurança, a disponibilidade ou o desempenho do website.",
+            "Recolher informações através de meios automatizados não autorizados.",
+            "Fazer-se passar por outra pessoa, empresa ou representante autorizado.",
+            "Carregar conteúdos que violem direitos de propriedade intelectual, de privacidade, de confidencialidade ou outros direitos legalmente protegidos.",
+            "Utilizar as funcionalidades do website para enviar comunicações abusivas, discriminatórias, ameaçadoras ou de outra forma ilícitas."
+          ]
+        },
+        "A Vintora pode investigar suspeitas de utilização indevida e tomar medidas razoáveis para proteger o seu website, a sua informação e os seus utilizadores. Essas medidas podem incluir a restrição do acesso, a remoção de conteúdos inadequados ou a comunicação de condutas ilícitas às autoridades competentes, quando adequado.",
+        "Os visitantes são responsáveis por garantir que a sua utilização do website cumpre as leis e os regulamentos aplicáveis."
+      ],
+      "careers": [
+        "As páginas <opportunities>Oportunidades de Emprego</opportunities> e <workWithUs>Trabalhe Connosco</workWithUs> fornecem informação sobre funções profissionais, requisitos relacionados com o emprego, expectativas no local de trabalho e possível desenvolvimento de carreira na Vintora.",
+        "Os anúncios de vagas podem incluir títulos de funções, descrições, responsabilidades, qualificações e outros critérios relevantes. Estes dados ajudam os candidatos a avaliar se uma função corresponde ao seu percurso e aos seus interesses.",
+        "A Vintora pode atualizar, alterar, suspender ou retirar anúncios de vagas em função das necessidades de recrutamento, de alterações organizacionais ou de outras circunstâncias relevantes.",
+        "A publicação de uma vaga não constitui uma oferta de emprego nem garante que a função continuará disponível durante um determinado período.",
+        "As referências a desenvolvimento profissional, responsabilidades de especialista, funções de supervisão ou oportunidades de liderança descrevem possíveis direções de carreira e não resultados garantidos.",
+        "Qualquer progressão dentro da organização depende de fatores como as qualificações individuais, a experiência relevante, o desempenho, os requisitos operacionais e a existência de funções adequadas.",
+        "As condições de emprego, quando aplicáveis, serão estabelecidas através do processo de recrutamento e da documentação laboral relevantes."
+      ],
+      "applications": [
+        "Os candidatos podem manifestar interesse nas vagas disponíveis enviando candidaturas através dos formulários disponibilizados na página <opportunities>Oportunidades de Emprego</opportunities>.",
+        "Os candidatos devem garantir que todas as informações enviadas são corretas, relevantes e razoavelmente atualizadas. Isto inclui dados de contacto pessoais, percurso profissional, habilitações académicas, experiência profissional, CV e documentos complementares.",
+        "Os candidatos devem ter o direito de fornecer as informações ou os materiais incluídos nas suas candidaturas. Não envie documentos pertencentes a terceiros sem a devida autorização.",
+        "A Vintora pode analisar as candidaturas em função dos requisitos da função em causa e contactar os candidatos selecionados para pedir informações adicionais ou discutir os possíveis próximos passos.",
+        "O envio de uma candidatura não garante:",
+        {
+          "list": [
+            "Um convite para entrevista.",
+            "A passagem a uma fase seguinte do recrutamento.",
+            "Uma oferta de emprego.",
+            "A colocação num determinado departamento ou função.",
+            "Uma futura promoção ou o acesso a um percurso de carreira específico."
+          ]
+        },
+        "Uma relação de emprego só se estabelece através dos procedimentos de recrutamento e de contratação legalmente aplicáveis.",
+        "Recomendamos aos candidatos que não incluam informações pessoais sensíveis desnecessárias no CV, no portefólio ou em comentários adicionais.",
+        "As informações pessoais enviadas durante o recrutamento são tratadas de acordo com o <privacy>Aviso de Privacidade</privacy> e com os requisitos de proteção de dados aplicáveis."
+      ],
+      "enquiries": [
+        "A página <quote>Pedir Orçamento</quote> permite aos representantes de organizações contactar a Vintora sobre possíveis serviços de outsourcing.",
+        "Os pedidos de informação empresariais podem incluir dados de identificação da empresa, contactos profissionais, as categorias de serviços pretendidas, requisitos operacionais e outras informações relevantes para a cooperação proposta.",
+        "Os visitantes que enviem pedidos em nome de uma organização devem ter a devida autorização para comunicar as informações em causa.",
+        "A Vintora pode utilizar os dados enviados para compreender o pedido, pedir esclarecimentos, discutir possíveis condições de prestação de serviços ou preparar uma proposta comercial.",
+        "O envio de um pedido de informação não implica automaticamente:",
+        {
+          "list": [
+            "O estabelecimento de uma relação contratual.",
+            "A confirmação de que o serviço pedido está disponível.",
+            "A aceitação garantida de uma colaboração proposta.",
+            "Uma obrigação de prestar serviços.",
+            "Uma obrigação de pagamento."
+          ]
+        },
+        "Qualquer orçamento ou proposta pode estar sujeito a condições adicionais, negociações comerciais, questões de disponibilidade e procedimentos formais de aceitação.",
+        "Os visitantes devem evitar fornecer, através dos formulários gerais de pedido de informação, informações confidenciais desnecessárias, credenciais financeiras ou dados pessoais sensíveis."
+      ],
+      "agreements": [
+        "A prestação de serviços de outsourcing rege-se por condições comerciais acordadas separadamente entre a Vintora e o cliente empresarial em causa.",
+        "Estas condições podem assumir a forma de um contrato de prestação de serviços, de uma proposta aceite, de uma descrição de trabalhos, de uma nota de encomenda ou de outro documento juridicamente válido.",
+        "Consoante a colaboração, essa documentação pode abordar:",
+        {
+          "list": [
+            "O âmbito e a descrição dos serviços acordados.",
+            "As responsabilidades e os procedimentos operacionais.",
+            "Os requisitos de serviço aplicáveis e as expectativas de desempenho.",
+            "As condições de comunicação e de reporte.",
+            "Os preços, a faturação, os calendários de pagamento e os impostos aplicáveis.",
+            "As disposições sobre duração, renovação e cessação do contrato.",
+            "A confidencialidade, a segurança da informação e a proteção de dados.",
+            "Os procedimentos para alterar o âmbito dos serviços.",
+            "Outras condições comerciais mutuamente acordadas."
+          ]
+        },
+        "Pode ser exigido aos clientes que forneçam as instruções, as informações, os materiais e a cooperação razoavelmente necessários para os serviços acordados.",
+        "Cada parte é responsável pelo cumprimento das obrigações que lhe cabem nos termos do acordo aplicável e da lei.",
+        "Quando disposições contratuais específicas entrarem em conflito com estes Termos do website no que respeita à prestação de serviços contratados, prevalece o acordo comercial em causa na medida desse conflito.",
+        "As descrições do website não substituem os termos de uma colaboração empresarial acordada individualmente."
+      ],
+      "fees": [
+        "Os preços dos serviços de outsourcing da Vintora são determinados pelo orçamento, pela proposta, pelo acordo comercial ou por outra documentação contratual aceite que seja aplicável.",
+        "Os preços podem depender do tipo de serviço, do seu âmbito, da sua duração, dos requisitos operacionais e de outros fatores acordados entre as partes.",
+        "As condições de pagamento podem especificar os procedimentos de faturação, as datas de vencimento, as moedas, os impostos aplicáveis e as consequências de pagamentos em atraso ou incompletos.",
+        "Salvo indicação expressa em contrário, a informação publicada no website não constitui uma proposta de preço vinculativa.",
+        "As alterações às condições comerciais, incluindo alterações aos serviços acordados ou às condições de pagamento, estão sujeitas aos termos contratuais aplicáveis.",
+        "As divergências de faturação, os litígios relativos a pagamentos, os cancelamentos, os reembolsos e os créditos na conta são tratados de acordo com o acordo aplicável, com a <refund>Política de Reembolso</refund>, quando aplicável, e com os requisitos legais obrigatórios.",
+        "O envio de uma candidatura a emprego ou o pedido de informações sobre vagas disponíveis não cria qualquer obrigação de pagamento à Vintora por serviços relacionados com recrutamento."
+      ],
+      "ip": [
+        "O website da Vintora contém materiais protegidos por legislação de propriedade intelectual e legislação conexa. Estes podem incluir conteúdos escritos, elementos visuais, fotografias, grafismos, logótipos, sinais distintivos da marca, layouts de páginas e outros materiais originais.",
+        "Salvo indicação em contrário, estes materiais pertencem à Vintora ou são utilizados com autorização dos respetivos titulares de direitos.",
+        "Os visitantes podem aceder ao conteúdo do website e visualizá-lo para fins pessoais, profissionais, de recrutamento ou de avaliação empresarial legítimos.",
+        "Sem a devida autorização, os utilizadores não podem:",
+        {
+          "list": [
+            "Reproduzir ou republicar materiais protegidos do website.",
+            "Distribuir partes substanciais do conteúdo.",
+            "Alterar ou explorar comercialmente ativos protegidos.",
+            "Utilizar o nome, o logótipo ou a marca da Vintora de forma enganosa.",
+            "Reivindicar a titularidade de materiais pertencentes à Vintora ou a terceiros."
+          ]
+        },
+        "As utilizações permitidas pela lei aplicável, incluindo as exceções legais relevantes, não são afetadas.",
+        "Os materiais criados, fornecidos ou trocados no âmbito de uma colaboração empresarial separada estão sujeitos às condições de propriedade intelectual estabelecidas no acordo em causa.",
+        "O envio de um CV, portefólio ou outro documento não transfere a titularidade desse material para a Vintora. No entanto, os candidatos devem ter os direitos necessários para enviar esses materiais para efeitos de recrutamento."
+      ],
+      "availability": [
+        "A Vintora procura manter informação relevante, clara e razoavelmente correta sobre as suas operações, as suas atividades de recrutamento e os seus serviços empresariais.",
+        "No entanto, o conteúdo publicado pode ser atualizado para refletir alterações de circunstâncias, incluindo novas vagas, descrições de serviços revistas, mudanças organizacionais ou melhorias do website.",
+        "A informação pode ocasionalmente conter imprecisões, omissões ou dados desatualizados. Quando adequado, a Vintora pode corrigir ou rever esse conteúdo.",
+        "O website pode também sofrer interrupções temporárias devido a manutenção, dificuldades técnicas, atualizações de sistemas, medidas de segurança ou circunstâncias fora do seu controlo razoável.",
+        "Embora possam ser feitos esforços razoáveis para manter o funcionamento do website, não é possível garantir um acesso ininterrupto nem a total ausência de erros técnicos.",
+        "Os visitantes não devem interpretar a informação geral do website como uma promessa de:",
+        {
+          "list": [
+            "Resultados comerciais específicos.",
+            "Disponibilidade garantida dos serviços.",
+            "Emprego ou seleção para entrevista.",
+            "Uma progressão de carreira específica.",
+            "Manutenção de uma vaga anunciada."
+          ]
+        },
+        "Os compromissos específicos só existem quando estabelecidos através de acordos aplicáveis ou de obrigações legais."
+      ],
+      "thirdParty": [
+        "O website pode conter ligações para plataformas, websites, recursos profissionais ou serviços externos geridos por terceiros.",
+        "Esses recursos podem suportar funcionalidades técnicas, atividades de recrutamento, comunicações, o envio de documentos ou outras funcionalidades do website.",
+        "Os prestadores externos podem aplicar os seus próprios termos, avisos de privacidade e procedimentos operacionais.",
+        "A Vintora não controla websites independentes de terceiros e não pode garantir a exatidão, a segurança, a disponibilidade ou a integralidade do seu conteúdo.",
+        "Recomendamos aos visitantes que consultem as condições aplicáveis antes de utilizarem serviços externos ou de lhes fornecerem informações pessoais.",
+        "Nada nesta secção exclui as responsabilidades que a Vintora possa ter, nos termos da lei aplicável, ao selecionar, contratar ou utilizar prestadores terceiros."
+      ],
+      "confidentiality": [
+        "As comunicações através do website podem envolver informações pessoais, profissionais ou comercialmente sensíveis.",
+        "As candidaturas podem conter dados de contacto, percurso profissional, qualificações e documentos complementares. Os pedidos de informação empresariais podem incluir informação sobre a organização, requisitos operacionais ou negociações comerciais preliminares.",
+        "A Vintora reconhece a importância de tratar essas informações de forma responsável e de acordo com as obrigações de confidencialidade e de proteção de dados aplicáveis.",
+        "As informações enviadas através dos formulários do website podem ser consultadas por pessoal autorizado e pelos prestadores de serviços relevantes, quando necessário para fins legítimos de recrutamento, comunicação, técnicos ou empresariais.",
+        "Os visitantes não devem enviar palavras-passe, credenciais de pagamento, documentos de identificação ou outras informações sensíveis desnecessárias através dos formulários gerais do website.",
+        "Podem aplicar-se obrigações de confidencialidade adicionais nos termos de acordos comerciais separados ou de outra documentação relevante.",
+        "O nosso <privacy>Aviso de Privacidade</privacy> fornece mais informações sobre a recolha, a utilização, a conservação, a partilha e a proteção de dados pessoais, bem como sobre os direitos de que as pessoas dispõem."
+      ],
+      "liability": [
+        "O website fornece informação geral sobre a Vintora, as suas atividades empresariais, o seu ambiente profissional e as suas oportunidades de recrutamento.",
+        "Na medida permitida pela lei aplicável, a Vintora não garante que o conteúdo do website esteja sempre completo, atualizado, disponível sem interrupções ou adequado às necessidades individuais de cada visitante.",
+        "Sem prejuízo da lei aplicável, a Vintora não se responsabiliza por decisões tomadas exclusivamente com base em descrições gerais do website quando não tenha sido estabelecido um compromisso separado juridicamente vinculativo.",
+        "Os visitantes são responsáveis por avaliar a relevância da informação publicada para a sua situação e por fornecer dados corretos através dos formulários do website.",
+        "A disponibilidade de uma funcionalidade de recrutamento não cria qualquer obrigação de entrevistar, contratar ou de outra forma colaborar com um candidato.",
+        "A responsabilidade decorrente de serviços de outsourcing contratados pode ser regulada no acordo comercial aplicável, incluindo quaisquer limitações, exclusões ou repartições de responsabilidades lícitas.",
+        "Nada nestes Termos exclui ou limita a responsabilidade por fraude, declarações fraudulentas ou qualquer outra matéria cuja responsabilidade não possa ser legalmente excluída ou limitada.",
+        "Os direitos e as proteções legais obrigatórios não são afetados."
+      ],
+      "changes": [
+        "A Vintora pode rever estes Termos para refletir alterações nas funcionalidades do website, nos serviços empresariais, nos procedimentos de recrutamento, nas práticas operacionais ou nos requisitos legais.",
+        "As atualizações podem incluir alterações às informações fornecidas, às funcionalidades disponíveis no website ou às condições que regem as interações dos visitantes.",
+        "Publicaremos a versão mais recente no website, com a data de entrada em vigor atualizada.",
+        "Recomendamos aos visitantes que consultem os Termos periodicamente, em especial antes de enviarem novas informações ou de iniciarem negociações comerciais.",
+        "As alterações a contratos de prestação de serviços ou a relações de emprego existentes continuam sujeitas aos acordos e requisitos legais aplicáveis. A publicação de Termos do website revistos não altera automaticamente esses acordos."
+      ],
+      "law": [
+        "A interpretação e a aplicação destes Termos estão sujeitas às leis aplicáveis à Vintora e às atividades do website em causa.",
+        "A lei aplicável e a jurisdição competente dependem da entidade jurídica que gere o website, da legislação imperativa aplicável e das circunstâncias da relação em causa.",
+        "Acordos comerciais separados podem especificar a lei aplicável, os tribunais competentes ou os procedimentos de resolução de litígios aplicáveis a determinadas colaborações de outsourcing.",
+        "As questões relacionadas com emprego estão sujeitas às condições laborais relevantes e às proteções legais obrigatórias.",
+        "Nada nestes Termos limita direitos legais, meios de defesa ou garantias de jurisdição que não possam ser legalmente restringidos.",
+        "Qualquer disposição considerada inválida ou inexequível nos termos da lei aplicável será tratada em conformidade, sem afetar automaticamente a exequibilidade das restantes disposições."
+      ],
+      "contact": [
+        "Para questões relacionadas com estes Termos, com o conteúdo do website ou com uma possível cooperação empresarial, contacte a Vintora através da página <quote>Pedir Orçamento</quote> ou dos contactos oficiais publicados no website.",
+        "Para questões sobre vagas disponíveis ou recrutamento, visite a página <opportunities>Oportunidades de Emprego</opportunities> e utilize os meios de candidatura próprios.",
+        "As questões e os pedidos relacionados com privacidade e informações pessoais devem ser enviados para os contactos indicados no nosso <privacy>Aviso de Privacidade</privacy>."
+      ]
+    }
+  },
+  "PrivacyPage": {
+    "intro": [
+      "A Vintora reconhece a importância de proteger as informações pessoais e está empenhada em tratá-las de forma responsável, transparente e de acordo com a legislação de proteção de dados aplicável.",
+      "Este Aviso descreve as categorias de informações que podem ser tratadas, as finalidades para que são utilizadas, as circunstâncias em que podem ser divulgadas e os direitos de que as pessoas dispõem.",
+      "Leia este Aviso antes de enviar informações pessoais através do nosso website ou de outros canais de comunicação."
+    ],
+    "toc": {
+      "whoWeAre": "Quem Somos",
+      "scope": "Âmbito Deste Aviso",
+      "collect": "Informações Que Recolhemos",
+      "use": "Como Utilizamos os Dados Pessoais",
+      "legalGrounds": "Fundamentos Jurídicos do Tratamento",
+      "recruitment": "Dados de Recrutamento e Direitos dos Candidatos",
+      "sharing": "Partilha de Informações Pessoais",
+      "retention": "Conservação dos Dados",
+      "security": "Segurança dos Dados",
+      "transfers": "Transferências Internacionais de Dados",
+      "rights": "Os Seus Direitos de Privacidade",
+      "cookies": "Cookies e Tecnologias de Rastreamento",
+      "thirdParty": "Websites de Terceiros",
+      "children": "Privacidade das Crianças",
+      "changes": "Alterações a Este Aviso",
+      "contact": "Contacto e Pedidos de Privacidade"
+    },
+    "sections": {
+      "whoWeAre": [
+        "A Vintora atua na área da experiência do cliente e do outsourcing de processos de negócio (BPO), prestando serviços a organizações nas áreas de relação com o cliente, vendas e relação com clientes, operações administrativas e assistência técnica.",
+        "Para além das suas atividades comerciais, a Vintora apresenta informação sobre desenvolvimento profissional, recrutamento e oportunidades de carreira na organização.",
+        "Relativamente aos dados pessoais tratados através do nosso website, das atividades de recrutamento, dos pedidos de informação empresariais e das comunicações associadas, a Vintora determina as finalidades e os meios do tratamento e atua como responsável pelo tratamento, quando aplicável.",
+        "Somos responsáveis por tratar estas informações de acordo com os requisitos de proteção de dados relevantes e por informar as pessoas sobre a forma como os seus dados pessoais são utilizados.",
+        "<b>Website:</b> <url>https://vinotoraup.com/</url>",
+        "Para questões relativas a informações pessoais ou pedidos relacionados com privacidade, os visitantes podem contactar a Vintora através do formulário de contacto da página <quote>Pedir Orçamento</quote>.",
+        "Quando a Vintora trata dados pessoais por conta de um cliente empresarial, o seu papel e as suas responsabilidades podem ser diferentes, consoante as condições contratuais relevantes e a legislação aplicável."
+      ],
+      "scope": [
+        "Este Aviso de Privacidade aplica-se às informações pessoais recolhidas ou de outra forma tratadas através do website da Vintora e das comunicações relacionadas.",
+        "Abrange atividades como:",
+        {
+          "list": [
+            "Visitar e navegar nas páginas do website.",
+            "Consultar as vagas disponíveis e a informação sobre carreiras.",
+            "Enviar candidaturas a emprego através da página <opportunities>Oportunidades de Emprego</opportunities>.",
+            "Carregar CV, portefólios e documentos complementares.",
+            "Comunicar com os representantes do recrutamento.",
+            "Pedir informações sobre serviços de outsourcing.",
+            "Preencher o formulário <quote>Pedir Orçamento</quote>.",
+            "Participar em correspondência empresarial ou em conversas preliminares.",
+            "Utilizar funcionalidades do website que envolvam cookies ou tecnologias semelhantes.",
+            "Enviar pedidos relacionados com privacidade ou exercer os direitos de proteção de dados aplicáveis."
+          ]
+        },
+        "O Aviso aplica-se a candidatos, visitantes do website, contactos empresariais e outras pessoas cujas informações pessoais sejam tratadas para as finalidades descritas.",
+        "Podem aplicar-se informações de privacidade separadas quando forem introduzidas atividades de tratamento adicionais, incluindo condições de emprego específicas ou serviços prestados por conta de clientes comerciais.",
+        "Quando a Vintora trata informações segundo instruções documentadas de outra organização, as responsabilidades de cada parte podem ser estabelecidas através de um contrato de prestação de serviços, de um acordo de tratamento de dados ou de outra documentação contratual adequada."
+      ],
+      "collect": [
+        "As categorias de dados pessoais recolhidos dependem da natureza da sua interação com a Vintora e das informações que decide fornecer.",
+        {
+          "heading": "3.1 Informações de Recrutamento e de Candidatura"
+        },
+        "Ao candidatar-se a uma função através da página <opportunities>Oportunidades de Emprego</opportunities>, pode ser pedido aos candidatos que forneçam:",
+        {
+          "list": [
+            "Nome completo.",
+            "Endereço de e-mail.",
+            "Número de telefone.",
+            "Função a que se candidata.",
+            "CV ou currículo.",
+            "Portefólio ou outros documentos complementares, quando relevante.",
+            "Percurso profissional e responsabilidades profissionais anteriores.",
+            "Formação académica e qualificações.",
+            "Capacidades e experiência profissionais relevantes.",
+            "Comentários ou informações adicionais incluídos na candidatura.",
+            "Dados fornecidos em comunicações posteriores do processo de recrutamento."
+          ]
+        },
+        "Quando o processo de recrutamento exigir uma avaliação adicional, poderão ser pedidas outras informações, de acordo com a lei aplicável e os requisitos da função em causa.",
+        "Os candidatos devem garantir que as informações enviadas são corretas, relevantes e razoavelmente atualizadas.",
+        "A Vintora recomenda aos candidatos que não incluam nas suas candidaturas informações pessoais sensíveis desnecessárias, documentos de identificação, credenciais financeiras ou materiais confidenciais sem relação com a candidatura.",
+        {
+          "heading": "3.2 Informações de Pedidos Empresariais"
+        },
+        "Quando um representante de uma organização envia um pedido através da página <quote>Pedir Orçamento</quote>, as informações recolhidas podem incluir:",
+        {
+          "list": [
+            "Nome completo e contactos profissionais.",
+            "Nome da empresa ou organização.",
+            "Endereço de e-mail profissional.",
+            "Número de telefone, quando fornecido.",
+            "Categorias de serviços pretendidas.",
+            "Requisitos operacionais e apoio pretendido.",
+            "Informações adicionais incluídas no pedido.",
+            "Correspondência posterior relacionada com a cooperação proposta."
+          ]
+        },
+        "Estas informações ajudam-nos a compreender os pedidos comerciais, a avaliar os requisitos relevantes e a facilitar as comunicações empresariais adequadas.",
+        "As pessoas que enviam informações em nome de uma organização devem garantir que estão autorizadas a divulgar os dados em causa.",
+        {
+          "heading": "3.3 Informações Técnicas e do Website"
+        },
+        "Quando os visitantes acedem ao website, determinadas informações técnicas podem ser recolhidas automaticamente pelos sistemas do website e pelas tecnologias configuradas.",
+        "Consoante as ferramentas utilizadas, podem incluir:",
+        {
+          "list": [
+            "Endereço de protocolo de Internet (IP).",
+            "Tipo e versão do navegador.",
+            "Informações sobre o dispositivo e o sistema operativo.",
+            "Preferências de idioma.",
+            "Páginas visitadas e atividade de navegação.",
+            "Datas e horas das interações com o website.",
+            "Websites de referência ou fontes de tráfego.",
+            "Erros técnicos e informações de diagnóstico.",
+            "Registos relacionados com segurança.",
+            "Identificadores de cookies ou dados técnicos semelhantes, quando aplicável."
+          ]
+        },
+        "Estas informações podem ser necessárias para o funcionamento do website, a segurança, a resolução de problemas e outras finalidades descritas neste Aviso.",
+        {
+          "heading": "3.4 Comunicações e Correspondência"
+        },
+        "Quando as pessoas comunicam com a Vintora, podemos tratar as informações contidas em e-mails, mensagens enviadas pelo website, questões sobre candidaturas ou outra correspondência.",
+        "Estas podem incluir dados de contacto, o assunto da comunicação, as informações fornecidas voluntariamente e os registos das respostas relevantes.",
+        "Evite incluir informações pessoais que não sejam necessárias para a sua comunicação."
+      ],
+      "use": [
+        "A Vintora trata informações pessoais para finalidades específicas e legítimas relacionadas com o recrutamento, as atividades comerciais, a gestão do website e as obrigações legais aplicáveis.",
+        {
+          "heading": "4.1 Recrutamento e Avaliação de Candidatos"
+        },
+        "As informações enviadas pelos candidatos podem ser utilizadas para:",
+        {
+          "list": [
+            "Receber e registar candidaturas às vagas disponíveis.",
+            "Analisar qualificações e percursos profissionais.",
+            "Avaliar a adequação aos requisitos da vaga em causa.",
+            "Contactar os candidatos sobre as suas candidaturas.",
+            "Marcar entrevistas ou outras conversas relacionadas com o recrutamento.",
+            "Pedir esclarecimentos ou documentação adicional relevante.",
+            "Manter registos adequados das decisões de recrutamento.",
+            "Gerir o processo de seleção.",
+            "Cumprir as obrigações laborais e legais aplicáveis.",
+            "Declarar, exercer ou defender direitos num processo judicial, quando necessário."
+          ]
+        },
+        "Só devem ter acesso às informações de recrutamento o pessoal autorizado e os prestadores de serviços relevantes que tenham uma necessidade legítima de as tratar.",
+        "O envio de uma candidatura não garante uma entrevista, uma oferta de emprego ou a passagem a outra fase do recrutamento.",
+        {
+          "heading": "4.2 Comunicações Empresariais e Pedidos de Serviços"
+        },
+        "As informações enviadas por representantes de empresas podem ser utilizadas para:",
+        {
+          "list": [
+            "Receber e avaliar pedidos comerciais.",
+            "Compreender as funções de outsourcing pretendidas.",
+            "Esclarecer as necessidades operacionais.",
+            "Preparar ou discutir orçamentos e propostas.",
+            "Comunicar sobre uma possível cooperação.",
+            "Estabelecer e gerir relações comerciais.",
+            "Manter registos da correspondência empresarial relevante.",
+            "Cumprir as obrigações contratuais acordadas, quando aplicável.",
+            "Cumprir requisitos legais, regulamentares, contabilísticos ou contratuais."
+          ]
+        },
+        "As informações recolhidas para um determinado pedido não serão automaticamente consideradas como autorização para utilizar os dados de contacto em atividades de marketing sem relação com o pedido.",
+        {
+          "heading": "4.3 Administração e Segurança do Website"
+        },
+        "As informações técnicas podem ser tratadas para:",
+        {
+          "list": [
+            "Operar e manter o funcionamento do website.",
+            "Suportar os formulários de candidatura e de pedido de informação.",
+            "Identificar dificuldades técnicas.",
+            "Investigar atividades suspeitas ou não autorizadas.",
+            "Prevenir a utilização indevida das funcionalidades do website.",
+            "Manter a segurança e a integridade dos sistemas.",
+            "Melhorar a acessibilidade e a facilidade de utilização.",
+            "Compreender o desempenho do website, quando permitido.",
+            "Responder a incidentes técnicos ou interrupções do serviço."
+          ]
+        },
+        "Quando forem utilizadas ferramentas de análise ou outras tecnologias opcionais, o seu funcionamento estará sujeito aos requisitos de privacidade e de consentimento aplicáveis.",
+        {
+          "heading": "4.4 Finalidades Legais e Administrativas"
+        },
+        "As informações pessoais podem também ser tratadas quando for razoavelmente necessário para cumprir obrigações legais, manter registos adequados, responder a pedidos legítimos das autoridades ou declarar e proteger direitos.",
+        "O tratamento para estas finalidades limita-se ao necessário e ao permitido nas circunstâncias aplicáveis."
+      ],
+      "legalGrounds": [
+        "Quando a legislação de proteção de dados aplicável exigir um fundamento de licitude, a Vintora só trata informações pessoais quando tiver sido identificado um fundamento adequado.",
+        "O fundamento jurídico depende da natureza, da finalidade e das circunstâncias da atividade em causa.",
+        {
+          "heading": "Diligências Pré-Contratuais"
+        },
+        "Determinadas informações podem ser tratadas quando necessário para realizar diligências pedidas por uma pessoa antes da celebração de um contrato.",
+        "Isto pode aplicar-se a atividades pré-contratuais adequadas relacionadas com relações de emprego ou comerciais.",
+        {
+          "heading": "Execução de um Contrato"
+        },
+        "Quando tiver sido estabelecida uma relação contratual, as informações podem ser tratadas quando necessário para cumprir as obrigações decorrentes desse contrato.",
+        {
+          "heading": "Interesses Legítimos"
+        },
+        "Os dados pessoais podem ser tratados quando necessário para interesses legítimos da organização, desde que os direitos e as liberdades das pessoas em causa não prevaleçam sobre esses interesses.",
+        "Esses interesses podem incluir a gestão do recrutamento, a correspondência empresarial, a segurança do website, a prevenção de utilizações indevidas e a gestão de relações profissionais.",
+        {
+          "heading": "Cumprimento de Obrigações Legais"
+        },
+        "Determinadas informações podem ter de ser tratadas ou conservadas para cumprir requisitos laborais, contabilísticos, regulamentares ou outros requisitos legais aplicáveis.",
+        {
+          "heading": "Consentimento"
+        },
+        "Quando exigido, a Vintora pode basear-se num consentimento válido para atividades de tratamento específicas.",
+        "Isto pode incluir determinadas tecnologias de rastreamento opcionais ou utilizações específicas de informações de recrutamento para além da finalidade original da candidatura.",
+        "O consentimento deve ser livre, específico, informado e passível de ser retirado, de acordo com a lei aplicável.",
+        {
+          "heading": "Processos Judiciais"
+        },
+        "As informações pessoais podem ser tratadas quando necessário para declarar, exercer ou defender direitos num processo judicial, nos termos do quadro jurídico aplicável.",
+        "Podem aplicar-se fundamentos jurídicos diferentes a atividades de tratamento distintas que envolvam as mesmas informações.",
+        "A confirmação de que tomou conhecimento deste Aviso de Privacidade não constitui, por si só, o consentimento como fundamento jurídico para todo o tratamento."
+      ],
+      "recruitment": [
+        "As atividades de recrutamento da Vintora envolvem a recolha e a avaliação de informações relativas a pessoas interessadas em juntar-se à organização.",
+        "Os candidatos enviam as suas candidaturas através da página <opportunities>Oportunidades de Emprego</opportunities>, onde podem selecionar a função pretendida e fornecer os dados solicitados.",
+        {
+          "heading": "Avaliação das Candidaturas"
+        },
+        "As informações dos candidatos podem ser analisadas para compreender a sua experiência profissional, as suas qualificações, os seus interesses e a sua adequação à função selecionada.",
+        "As avaliações devem basear-se em critérios de recrutamento relevantes e ser realizadas de acordo com os requisitos laborais e de proteção de dados aplicáveis.",
+        {
+          "heading": "Comunicação com os Candidatos"
+        },
+        "A Vintora pode contactar os candidatos para pedir informações adicionais, falar sobre o seu percurso profissional, marcar uma entrevista ou explicar as fases seguintes do recrutamento.",
+        "Nem todas as candidaturas enviadas darão necessariamente lugar a contactos posteriores ou à passagem a outra fase.",
+        {
+          "heading": "Documentos Complementares"
+        },
+        "Tratamos CV, portefólios e outros materiais para fins de recrutamento.",
+        "Os candidatos devem enviar apenas documentos relevantes para a função e evitar divulgar informações confidenciais desnecessárias pertencentes a anteriores empregadores ou a terceiros.",
+        {
+          "heading": "Candidaturas para Vagas Futuras"
+        },
+        "Se a Vintora pretender conservar informações para as considerar em futuros processos de recrutamento, para além da candidatura original, terá de estabelecer um fundamento jurídico adequado.",
+        "Os candidatos receberão as informações adicionais ou as opções exigidas pela legislação aplicável.",
+        {
+          "heading": "Pedidos de Dados dos Candidatos"
+        },
+        "Os candidatos podem contactar o representante de privacidade designado para obter informações sobre o tratamento dos seus dados pessoais ou exercer os direitos previstos na legislação de proteção de dados aplicável.",
+        "Os pedidos serão avaliados de acordo com os requisitos legais aplicáveis, incluindo quaisquer limitações ou exceções relevantes."
+      ],
+      "sharing": [
+        "A Vintora pode divulgar dados pessoais a destinatários autorizados quando necessário para as finalidades descritas neste Aviso e quando exista um fundamento jurídico adequado ou outra justificação lícita.",
+        "Consoante as circunstâncias, os destinatários podem incluir:",
+        {
+          "heading": "Pessoal Interno"
+        },
+        "Colaboradores autorizados envolvidos no recrutamento, nas comunicações empresariais, na administração, nas operações técnicas ou noutras funções relevantes da organização.",
+        "O acesso é limitado em função das responsabilidades de cada pessoa e da finalidade para a qual as informações são necessárias.",
+        {
+          "heading": "Prestadores de Serviços Técnicos"
+        },
+        "Prestadores externos podem apoiar no alojamento do website, nas comunicações eletrónicas, no processamento de candidaturas, no armazenamento de informações, na segurança ou noutras funções técnicas.",
+        "Quando esses prestadores atuarem como subcontratantes por conta da Vintora, devem ser estabelecidos os acordos contratuais e as garantias adequados, conforme exigido por lei.",
+        {
+          "heading": "Prestadores Relacionados com o Recrutamento"
+        },
+        "Se a Vintora utilizar plataformas de recrutamento externas, serviços de avaliação ou fornecedores de gestão de candidaturas, as informações relevantes dos candidatos podem ser tratadas nesses sistemas para fins legítimos de recrutamento.",
+        "O papel e as responsabilidades desses prestadores dependerão dos serviços implementados.",
+        {
+          "heading": "Consultores Profissionais"
+        },
+        "As informações podem ser partilhadas com consultores jurídicos, contabilísticos, técnicos ou outros consultores profissionais autorizados, quando razoavelmente necessário.",
+        {
+          "heading": "Autoridades Públicas"
+        },
+        "A divulgação pode ser exigida ou permitida em resposta a pedidos legítimos de tribunais, entidades reguladoras, autoridades de controlo ou outros organismos competentes.",
+        {
+          "heading": "Operações Societárias"
+        },
+        "Quando legalmente permitido e relevante, as informações podem ser divulgadas no âmbito de uma fusão, aquisição, reestruturação ou transmissão de ativos da empresa, sujeitas às garantias adequadas.",
+        "A Vintora não vende os dados pessoais enviados através dos seus formulários de recrutamento ou de pedido de informação empresarial.",
+        "As informações pessoais não devem ser divulgadas a terceiros sem relação com o assunto sem uma finalidade adequada e um fundamento jurídico."
+      ],
+      "retention": [
+        "A Vintora conserva as informações pessoais apenas durante o tempo razoavelmente necessário para cumprir as finalidades para que foram recolhidas, sem prejuízo dos requisitos legais, contratuais e operacionais aplicáveis.",
+        "Os prazos de conservação podem variar consoante a categoria de informações e as circunstâncias do seu tratamento.",
+        {
+          "heading": "Registos de Recrutamento"
+        },
+        "As informações dos candidatos são conservadas durante o período razoavelmente necessário para gerir o processo de recrutamento em causa e cumprir as obrigações legais aplicáveis.",
+        "Quando se pretender uma conservação mais longa para vagas futuras, devem ser estabelecidos um fundamento jurídico adequado e as informações de privacidade relevantes.",
+        "As condições de conservação podem também ter em conta requisitos legítimos de manutenção de registos e eventuais litígios laborais.",
+        {
+          "heading": "Pedidos Empresariais"
+        },
+        "As informações enviadas através da página <quote>Pedir Orçamento</quote> podem ser conservadas enquanto o pedido estiver a ser analisado, durante a correspondência relevante e por qualquer período adicional justificado pelos requisitos comerciais ou legais aplicáveis.",
+        "Quando um pedido der origem a uma relação contratual, os registos relevantes podem ser conservados de acordo com as obrigações empresariais associadas.",
+        {
+          "heading": "Registos Contratuais e Financeiros"
+        },
+        "As informações relacionadas com faturas, acordos comerciais, pagamentos e outra documentação empresarial podem estar sujeitas a prazos legais de conservação.",
+        {
+          "heading": "Informações Técnicas e do Website"
+        },
+        "Os registos técnicos podem ser conservados de acordo com as necessidades de administração do website, segurança, resolução de problemas e as obrigações legais aplicáveis.",
+        {
+          "heading": "Eliminação e Destruição"
+        },
+        "Quando as informações pessoais deixarem de ser necessárias, são eliminadas, anonimizadas ou destruídas de forma segura, conforme adequado.",
+        "Quando as informações tiverem de ser conservadas por motivos legais, o acesso e a utilização posterior devem ser restringidos na medida exigida pela lei aplicável.",
+        "Podem ser pedidas informações sobre as condições de conservação aplicáveis através do contacto de privacidade da Vintora."
+      ],
+      "security": [
+        "A Vintora reconhece que proteger as informações pessoais é essencial para um recrutamento, uma comunicação empresarial e uma administração do website responsáveis.",
+        "A Vintora deve aplicar medidas técnicas e organizativas adequadas, tendo em conta a natureza das informações, os riscos envolvidos e os requisitos legais aplicáveis.",
+        "Consoante os sistemas e as circunstâncias em causa, estas medidas podem incluir:",
+        {
+          "list": [
+            "Controlos que limitam o acesso ao pessoal autorizado.",
+            "Procedimentos adequados de autenticação e de gestão de contas.",
+            "Tratamento seguro das comunicações eletrónicas.",
+            "Medidas destinadas a proteger os documentos enviados.",
+            "Monitorização técnica e gestão de incidentes.",
+            "Garantias adequadas para as informações partilhadas com prestadores de serviços.",
+            "Procedimentos internos para o tratamento responsável de dados pessoais.",
+            "Práticas de eliminação ou destruição seguras, quando aplicável."
+          ]
+        },
+        "É dada especial atenção aos documentos de recrutamento, que podem conter informações pessoais e profissionais detalhadas.",
+        "O acesso aos registos dos candidatos é limitado às pessoas envolvidas em atividades de recrutamento legítimas.",
+        "As informações dos pedidos empresariais devem, da mesma forma, ser tratadas de acordo com a sua sensibilidade e a finalidade a que se destinam.",
+        "Embora as garantias adequadas possam reduzir os riscos, nenhum método de comunicação, armazenamento ou transmissão eletrónica pode ser considerado totalmente seguro.",
+        "Recomendamos aos visitantes que evitem enviar informações sensíveis desnecessárias através dos formulários gerais do website.",
+        "Em caso de violação de dados pessoais, a Vintora avaliará o incidente e cumprirá as obrigações de notificação ou de resposta aplicáveis."
+      ],
+      "transfers": [
+        "A Vintora pode recorrer a prestadores de serviços ou comunicar com destinatários autorizados que operam em diferentes países.",
+        "Por conseguinte, determinados dados pessoais podem ser tratados ou consultados fora do país onde foram inicialmente recolhidos.",
+        "Estas situações podem resultar do alojamento do website, das comunicações eletrónicas, dos sistemas de recrutamento, da administração técnica ou das atividades comerciais.",
+        "Quando as transferências internacionais estiverem sujeitas a restrições nos termos da legislação de proteção de dados aplicável, a Vintora deve estabelecer um mecanismo de transferência juridicamente adequado.",
+        "Consoante as circunstâncias e a jurisdição em causa, as garantias podem incluir:",
+        {
+          "list": [
+            "Transferências para países reconhecidos como assegurando um nível de proteção de dados adequado.",
+            "Cláusulas contratuais aprovadas.",
+            "Outros mecanismos de transferência legalmente reconhecidos.",
+            "Medidas adicionais, quando necessário."
+          ]
+        },
+        "A abordagem adequada depende dos países envolvidos, dos destinatários, da natureza das informações e do quadro jurídico aplicável.",
+        "As pessoas podem pedir mais informações sobre as transferências internacionais relevantes através do contacto de privacidade designado."
+      ],
+      "rights": [
+        "Consoante a lei aplicável ao tratamento das suas informações, pode ter determinados direitos relativamente aos seus dados pessoais.",
+        "Estes direitos podem incluir:",
+        {
+          "heading": "Direito de Acesso"
+        },
+        "Pode pedir confirmação de que estão a ser tratadas informações pessoais que lhe dizem respeito e obter acesso aos dados relevantes, nas condições aplicáveis.",
+        {
+          "heading": "Direito de Retificação"
+        },
+        "Pode pedir a correção de informações inexatas ou que os registos incompletos sejam completados.",
+        {
+          "heading": "Direito ao Apagamento"
+        },
+        "Pode pedir a eliminação dos seus dados pessoais quando estiverem reunidas as condições legais relevantes.",
+        "Determinadas informações podem ter de ser conservadas quando exista uma obrigação legal válida ou outra justificação lícita.",
+        {
+          "heading": "Direito à Limitação do Tratamento"
+        },
+        "Em determinadas circunstâncias, pode pedir que o tratamento das suas informações pessoais seja limitado.",
+        {
+          "heading": "Direito de Oposição"
+        },
+        "Pode opor-se a determinadas atividades de tratamento, incluindo o tratamento baseado em interesses legítimos, quando estiverem reunidos os requisitos legais aplicáveis.",
+        {
+          "heading": "Direito de Portabilidade dos Dados"
+        },
+        "Quando legalmente aplicável, pode pedir para receber ou transferir os dados pessoais relevantes num formato estruturado, de uso corrente e de leitura automática.",
+        {
+          "heading": "Direito de Retirar o Consentimento"
+        },
+        "Quando o tratamento se basear no consentimento, pode retirá-lo a qualquer momento.",
+        "A retirada do consentimento não afeta a licitude do tratamento efetuado antes dessa retirada.",
+        {
+          "heading": "Direitos Relativos a Decisões Automatizadas"
+        },
+        "Quando aplicável, as pessoas podem ter direitos relativamente a decisões tomadas exclusivamente com base em tratamento automatizado que produzam efeitos jurídicos ou efeitos igualmente significativos.",
+        {
+          "heading": "Direito de Apresentar Reclamação"
+        },
+        "Pode ter o direito de apresentar uma reclamação à autoridade de controlo de proteção de dados competente se considerar que as suas informações foram tratadas de forma ilícita.",
+        {
+          "heading": "Exercício dos Seus Direitos"
+        },
+        "Os pedidos podem ser enviados através do contacto de privacidade indicado neste Aviso.",
+        "A Vintora pode pedir as informações razoavelmente necessárias para verificar a identidade, identificar os registos relevantes ou avaliar o pedido.",
+        "A Vintora responderá nos prazos exigidos pela legislação aplicável, sem prejuízo das prorrogações ou exceções legais."
+      ],
+      "cookies": [
+        "O website da Vintora pode utilizar cookies e tecnologias semelhantes para suportar a funcionalidade técnica, as preferências do website, a segurança e outras finalidades configuradas.",
+        "Os cookies podem ajudar em funcionalidades como:",
+        {
+          "list": [
+            "Manter as operações essenciais do website.",
+            "Suportar o funcionamento seguro dos formulários.",
+            "Memorizar a escolha de idioma.",
+            "Guardar as preferências de cookies.",
+            "Identificar erros técnicos.",
+            "Avaliar o desempenho do website, quando aplicável."
+          ]
+        },
+        "Podem ser introduzidas tecnologias adicionais quando adequado e legalmente permitido.",
+        "Determinados cookies podem ser necessários para o funcionamento do website, enquanto outros podem exigir o consentimento do visitante.",
+        "Quando a lei aplicável exigir consentimento prévio, as tecnologias não essenciais não devem ser ativadas antes de esse consentimento ser obtido.",
+        "Podem ser disponibilizados aos visitantes controlos para aceitar, rejeitar ou gerir as categorias de cookies opcionais.",
+        "Mais informações sobre as finalidades, as categorias, a duração e os controlos disponíveis dos cookies constam do nosso <cookies>Aviso de Cookies</cookies>."
+      ],
+      "thirdParty": [
+        "O website da Vintora pode conter ligações para websites externos, serviços de recrutamento, plataformas profissionais ou outros recursos.",
+        "Estes serviços podem funcionar de forma independente e aplicar os seus próprios avisos de privacidade, termos e práticas de tratamento de dados.",
+        "Quando os visitantes seguem uma ligação externa, as informações que fornecem ao website de destino podem ser tratadas pelo respetivo operador terceiro.",
+        "A Vintora não controla as práticas de privacidade de terceiros independentes e não pode garantir a forma como os websites externos gerem as informações pessoais.",
+        "Os visitantes devem consultar a documentação de privacidade aplicável antes de enviarem dados pessoais a outro serviço.",
+        "Quando a Vintora contratar diretamente um prestador terceiro para tratar informações por sua conta, devem ser estabelecidas as garantias contratuais e legais adequadas, de acordo com o papel do prestador."
+      ],
+      "children": [
+        "O website da Vintora destina-se principalmente a públicos profissionais, de recrutamento e empresariais.",
+        "O website não foi concebido para recolher informações pessoais de crianças através das suas funcionalidades gerais de pedido de informação empresarial.",
+        "Os requisitos de elegibilidade relacionados com o recrutamento, incluindo eventuais condições de idade mínima, devem cumprir a legislação laboral e de proteção de dados relevante.",
+        "A Vintora não procura intencionalmente obter informações pessoais de crianças quando não exista um fundamento jurídico adequado para as tratar.",
+        "Se for identificado que foram enviadas informações sem um fundamento jurídico válido, estas serão avaliadas e tratadas de acordo com os requisitos aplicáveis.",
+        "Os pais, os tutores ou outras pessoas autorizadas podem contactar a Vintora sobre questões de privacidade relevantes, quando permitido por lei."
+      ],
+      "changes": [
+        "A Vintora pode atualizar este Aviso de Privacidade para refletir alterações no seu website, nas atividades de recrutamento, nos processos empresariais, nos prestadores de serviços, nas tecnologias ou nas obrigações legais.",
+        "Podem ser necessárias atualizações quando forem introduzidas novas funcionalidades no website, quando mudarem as atividades de tratamento ou quando forem exigidas informações de privacidade adicionais.",
+        "Disponibilizaremos a versão revista no website, com a data de entrada em vigor atualizada.",
+        "Quando a legislação aplicável exigir uma notificação ou um consentimento adicionais relativamente a uma alteração significativa do tratamento, serão tomadas as medidas necessárias.",
+        "Recomendamos aos visitantes que consultem este Aviso periodicamente para se manterem informados sobre a forma como as informações pessoais são tratadas.",
+        "As alterações a este Aviso não eliminam os direitos ou as proteções previstos na lei aplicável."
+      ],
+      "contact": [
+        "Se tiver dúvidas sobre este Aviso de Privacidade, pretender exercer os seus direitos de proteção de dados ou precisar de mais informações sobre a forma como as suas informações pessoais são tratadas, contacte a Vintora através do formulário de contacto do nosso website.",
+        "<b>Website:</b> <url>https://vinotoraup.com/</url>",
+        "<b>Formulário de Contacto:</b> <quote>Pedir Orçamento</quote>",
+        "Ao enviar um pedido relacionado com privacidade, forneça informações suficientes para nos ajudar a identificar os registos relevantes e a compreender o seu pedido.",
+        "Poderemos pedir dados adicionais quando for razoavelmente necessário para verificar a sua identidade ou tratar o seu pedido. Todos os pedidos serão tratados de acordo com a legislação de proteção de dados aplicável."
+      ]
+    }
+  },
+  "RefundPage": {
+    "intro": [
+      "A Vintora presta soluções de experiência do cliente e de outsourcing de processos de negócio (BPO) a organizações. Os serviços determinam as condições comerciais acordadas entre a Vintora e cada cliente empresarial."
+    ],
+    "toc": {
+      "scope": "Âmbito Desta Política",
+      "fees": "Preços dos Serviços e Condições de Pagamento",
+      "whenRefund": "Quando Pode Ser Considerado um Reembolso",
+      "provided": "Serviços Já Prestados",
+      "cancellation": "Cancelamento de Serviços",
+      "changesServices": "Alterações aos Serviços Acordados",
+      "incorrect": "Pagamentos Incorretos ou Duplicados",
+      "request": "Apresentação de um Pedido de Reembolso",
+      "review": "Análise e Resolução",
+      "approved": "Reembolsos e Créditos Aprovados",
+      "disputes": "Litígios Relativos a Pagamentos",
+      "changes": "Alterações a Esta Política",
+      "contact": "Contacto"
+    },
+    "sections": {
+      "scope": [
+        "Esta Política aplica-se aos pagamentos dos serviços B2B da Vintora, salvo se forem estabelecidas condições diferentes num contrato de prestação de serviços, orçamento, proposta aceite ou outro documento comercial vinculativo aplicável.",
+        "Quando se aplicarem condições contratuais específicas, estas prevalecem na medida permitida por lei.",
+        "O envio de um pedido através da página <quote>Pedir Orçamento</quote> não cria qualquer obrigação de pagamento.",
+        "As candidaturas a emprego enviadas através do website da Vintora não estão sujeitas a quaisquer encargos ao abrigo desta Política."
+      ],
+      "fees": [
+        "Os preços são definidos de acordo com o acordo comercial aplicável e podem depender do âmbito, da duração e dos requisitos operacionais dos serviços prestados.",
+        "As condições acordadas determinam os calendários de pagamento, os procedimentos de faturação e as restantes condições financeiras.",
+        "Um pagamento não é automaticamente reembolsável apenas porque o cliente decide posteriormente alterar ou interromper um serviço."
+      ],
+      "whenRefund": [
+        "Pode ser considerado um reembolso, um reembolso parcial, um crédito na conta ou uma correção de faturação quando:",
+        {
+          "list": [
+            "Tenha sido recebido um pagamento em duplicado.",
+            "Tenha ocorrido um erro de faturação ou de pagamento.",
+            "Um serviço acordado não tenha sido prestado de acordo com as obrigações contratuais aplicáveis.",
+            "As partes acordem um ajuste adequado.",
+            "O acordo aplicável ou a lei em vigor exijam um reembolso."
+          ]
+        },
+        "Cada pedido é avaliado em função das respetivas circunstâncias."
+      ],
+      "provided": [
+        "Os valores relativos a serviços concluídos são, em regra, tratados de acordo com o acordo comercial aplicável.",
+        "Quando um contrato tenha sido cumprido parcialmente, qualquer ajuste aos valores restantes dependerá dos serviços prestados, das obrigações pendentes e das disposições contratuais relevantes.",
+        "Nada nesta Política elimina direitos ou meios de defesa que não possam ser legalmente excluídos."
+      ],
+      "cancellation": [
+        "Os clientes empresariais podem pedir o cancelamento ou a cessação dos serviços de acordo com os prazos de pré-aviso, os procedimentos e as condições definidos nos respetivos contratos de prestação de serviços.",
+        "O cancelamento não elimina automaticamente as obrigações de pagamento relativas a serviços já prestados nem outros encargos contratuais válidos.",
+        "A Empresa analisará qualquer saldo em dívida, montante pré-pago ou crédito aplicável ao abrigo das condições relevantes."
+      ],
+      "changesServices": [
+        "Os pedidos de alteração do âmbito, da duração ou de outras condições comerciais dos serviços estão sujeitos a acordo entre as partes.",
+        "As alterações podem afetar os valores futuros, mas não dão automaticamente lugar a reembolsos de serviços já prestados.",
+        "Qualquer ajuste financeiro acordado deve ser documentado nos termos comerciais aplicáveis."
+      ],
+      "incorrect": [
+        "Se um cliente identificar um possível erro de faturação, deve informar a Vintora e indicar a fatura ou os dados de pagamento relevantes.",
+        "Analisaremos a informação e determinaremos se é necessária uma correção.",
+        "Quando um erro for confirmado, a resolução adequada pode passar pela emissão de uma fatura retificada, de um crédito na conta ou de um reembolso."
+      ],
+      "request": [
+        "Para pedir a análise de um pagamento, indique:",
+        {
+          "list": [
+            "Nome da empresa.",
+            "Nome e e-mail profissional da pessoa de contacto.",
+            "Referência da fatura ou do pagamento em causa.",
+            "Montante contestado ou pedido.",
+            "Motivo do pedido.",
+            "Informações de suporte, quando aplicável."
+          ]
+        },
+        "Os pedidos devem ser enviados através do canal de contacto empresarial designado ou da página <quote>Pedir Orçamento</quote>, identificando claramente o assunto como um pedido relativo a faturação ou reembolso."
+      ],
+      "review": [
+        "Os pedidos de reembolso são analisados com base no contrato aplicável, no histórico de pagamentos, nos serviços prestados e nas obrigações legais aplicáveis.",
+        "Poderão ser pedidos documentos ou esclarecimentos adicionais, quando razoavelmente necessário.",
+        "A apresentação de um pedido não garante um reembolso."
+      ],
+      "approved": [
+        "Quando for aprovado um reembolso em dinheiro, o método de devolução e as condições aplicáveis serão determinados de acordo com o acordo relevante, as circunstâncias do pagamento e os requisitos legais.",
+        "Quando adequado, pode ser acordado um crédito na conta ou uma correção da fatura em vez de um reembolso em dinheiro.",
+        "Os prazos de processamento podem depender do método de pagamento e das instituições financeiras envolvidas."
+      ],
+      "disputes": [
+        "Recomendamos que os clientes contactem a Vintora se considerarem que uma fatura ou um pagamento está incorreto.",
+        "A Vintora tratará qualquer litígio relativo a pagamentos de acordo com os acordos comerciais aplicáveis, os procedimentos dos prestadores de serviços de pagamento e os requisitos legais.",
+        "Nada nesta Política restringe direitos legais que não possam ser legalmente renunciados."
+      ],
+      "changes": [
+        "A Vintora pode rever esta Política para refletir alterações nas condições comerciais, nas atividades da empresa ou nos requisitos aplicáveis.",
+        "A Vintora publicará as condições atualizadas no website <site>vinotoraup.com</site>. As obrigações contratuais existentes continuam a reger-se pelos acordos aplicáveis e pela lei."
+      ],
+      "contact": [
+        "Para questões sobre pagamentos de serviços, ajustes de faturação, cancelamentos ou reembolsos, contacte a Vintora através da página <quote>Pedir Orçamento</quote>."
+      ]
+    }
+  },
+  "CookiePage": {
+    "intro": [
+      "Explica também as opções de que os visitantes dispõem relativamente aos cookies e às tecnologias relacionadas."
+    ],
+    "toc": {
+      "whatAre": "O Que São Cookies?",
+      "similar": "Tecnologias Semelhantes",
+      "howUse": "Como a Vintora Pode Utilizar Cookies",
+      "essential": "Cookies Essenciais",
+      "preference": "Cookies de Preferências",
+      "analytics": "Cookies de Análise e Desempenho",
+      "marketing": "Cookies de Marketing",
+      "thirdParty": "Cookies Utilizados por Terceiros",
+      "consent": "Consentimento e Preferências de Cookies",
+      "browser": "Gestão de Cookies Através do Navegador",
+      "duration": "Duração dos Cookies",
+      "personalData": "Dados Pessoais e Cookies",
+      "international": "Tratamento Internacional",
+      "changes": "Alterações a Este Aviso",
+      "contact": "Contacto"
+    },
+    "sections": {
+      "whatAre": [
+        "Os cookies são pequenos ficheiros de dados que os websites podem guardar no dispositivo de um visitante ou aos quais podem aceder a partir dele.",
+        "Podem ajudar os websites a funcionar corretamente, memorizar as preferências selecionadas, manter a segurança e suportar determinadas funções técnicas.",
+        "Os cookies podem permanecer ativos apenas durante uma sessão de navegação ou ser guardados por um período mais longo, consoante a sua finalidade e configuração."
+      ],
+      "similar": [
+        "Os websites podem também utilizar armazenamento local, scripts, tags, píxeis e tecnologias comparáveis.",
+        "Quando estas tecnologias guardam ou acedem a informação no dispositivo de um visitante, podem estar sujeitas a requisitos de privacidade e de consentimento semelhantes."
+      ],
+      "howUse": [
+        "Consoante a configuração técnica do website, os cookies podem ser utilizados para:",
+        {
+          "list": [
+            "Suportar funções essenciais do website.",
+            "Manter a segurança e prevenir utilizações abusivas.",
+            "Permitir o funcionamento dos formulários de pedido de informação e de candidatura.",
+            "Memorizar as preferências de idioma.",
+            "Guardar as escolhas de privacidade e de cookies.",
+            "Identificar erros técnicos.",
+            "Avaliar o desempenho do website, quando existam ferramentas de análise.",
+            "Suportar outras funções divulgadas, quando legalmente permitido."
+          ]
+        },
+        "Nem todas as categorias descritas abaixo estão necessariamente ativas no website."
+      ],
+      "essential": [
+        "Os cookies essenciais suportam funções necessárias ao website ou a uma funcionalidade especificamente pedida pelo visitante.",
+        "Podem incluir medidas de segurança, o funcionamento de formulários e mecanismos que memorizam as preferências de cookies.",
+        "Quando permitido pela lei aplicável, os cookies estritamente necessários podem funcionar sem consentimento prévio.",
+        "Desativar estas tecnologias nas definições do navegador pode afetar determinadas funcionalidades do website."
+      ],
+      "preference": [
+        "Os cookies de preferências podem memorizar as definições selecionadas, como o idioma preferido do website.",
+        "Quando implementadas, estas tecnologias podem ajudar a manter uma experiência de navegação consistente entre visitas.",
+        "A utilização de cookies de preferências respeitará os requisitos de consentimento e de isenção aplicáveis."
+      ],
+      "analytics": [
+        "Se forem utilizadas ferramentas de análise, estas podem fornecer informações sobre o tráfego do website, os padrões de navegação, os problemas técnicos e o desempenho das páginas.",
+        "Estas informações podem ajudar a identificar aspetos a melhorar e a compreender como os visitantes interagem com o conteúdo do website.",
+        "Quando for exigido consentimento prévio, as tecnologias em causa permanecerão inativas até ser dado um consentimento válido."
+      ],
+      "marketing": [
+        "Se a Vintora utilizar tecnologias de publicidade ou de medição de campanhas, os cookies relacionados podem ajudar a avaliar atividades promocionais ou suportar funções de publicidade relevantes.",
+        "Estas tecnologias serão divulgadas e estarão sujeitas aos requisitos de consentimento aplicáveis.",
+        "Esta secção não indica que existam atualmente rastreadores de publicidade ativos."
+      ],
+      "thirdParty": [
+        "Algumas funcionalidades do website podem depender de prestadores externos que suportam o alojamento, a segurança, o processamento de formulários, a análise ou outras funções técnicas.",
+        "Quando esses prestadores utilizarem cookies ou tecnologias semelhantes, o seu papel e as finalidades de rastreamento em causa devem ser identificados nas informações sobre cookies do website.",
+        "As tecnologias de terceiros continuam sujeitas aos requisitos de privacidade e de consentimento aplicáveis."
+      ],
+      "consent": [
+        "Quando a lei o exigir, a Vintora pedirá consentimento antes de ativar cookies não essenciais ou tecnologias comparáveis.",
+        "Os visitantes devem poder fazer uma escolha informada relativamente às categorias em causa.",
+        "Quando existir uma ferramenta de preferências de cookies, esta pode permitir aos visitantes aceitar, rejeitar ou gerir as tecnologias opcionais.",
+        "O consentimento pode ser retirado ou alterado através dos controlos de preferências disponíveis."
+      ],
+      "browser": [
+        "A maioria dos navegadores disponibiliza definições que permitem aos utilizadores ver, restringir, bloquear ou eliminar cookies.",
+        "As definições do navegador funcionam de forma independente de quaisquer controlos de consentimento disponibilizados pelo website.",
+        "Bloquear determinadas tecnologias pode afetar as funcionalidades que delas dependem."
+      ],
+      "duration": [
+        "A duração de um cookie depende da sua função e da sua configuração técnica.",
+        "Os cookies de sessão expiram, em regra, quando termina a sessão de navegação. Os cookies persistentes podem permanecer durante um período definido ou até serem eliminados.",
+        "Os nomes, os fornecedores, as finalidades e a duração específicos dos cookies devem constar do inventário de cookies atual do website ou da interface de preferências."
+      ],
+      "personalData": [
+        "As informações recolhidas através de cookies podem constituir dados pessoais nos termos da legislação de proteção de dados aplicável.",
+        "Consoante a tecnologia, podem incluir identificadores do dispositivo, endereços IP, dados do navegador, definições selecionadas ou informações sobre as interações com o website.",
+        "Quando forem tratados dados pessoais, o nosso <privacy>Aviso de Privacidade</privacy> fornece informações adicionais sobre os direitos e as garantias aplicáveis."
+      ],
+      "international": [
+        "Determinadas tecnologias do website podem envolver prestadores que operam em diferentes países.",
+        "Quando forem transferidos internacionalmente dados pessoais relacionados com cookies, devem ser respeitados os requisitos e as garantias de transferência aplicáveis."
+      ],
+      "changes": [
+        "Este Aviso pode ser atualizado quando mudarem as funcionalidades do website, as tecnologias, os prestadores de serviços ou os requisitos legais aplicáveis.",
+        "A versão mais recente será publicada no website da Vintora em <site>vinotoraup.com</site>."
+      ],
+      "contact": [
+        "Se tiver dúvidas sobre cookies, preferências de privacidade ou a forma como são tratados os dados pessoais relacionados, contacte a Vintora através do formulário de contacto da nossa página <quote>Pedir Orçamento</quote>.",
+        "Ao enviar o seu pedido, forneça detalhes suficientes para nos ajudar a compreendê-lo. Analisaremos os pedidos relacionados com privacidade de acordo com os requisitos de proteção de dados aplicáveis."
+      ]
+    }
+  }
+}
